@@ -6,11 +6,116 @@
   "category": "math.PR",
   "complete": false,
   "finalized": false,
-  "data_through": "2026-11-30",
-  "total_submissions": 32,
-  "fetched": 32,
-  "generated_at": "2026-11-30T11:36:46Z",
+  "data_through": "2026-12-01",
+  "total_submissions": 123,
+  "fetched": 123,
+  "generated_at": "2026-12-01T19:18:21Z",
   "entries": [
+    {
+      "id": "2611.39653",
+      "title": "Extremal Behaviour and Geometry of Surviving Rays in Killed Branching Random Walks with Heavy-Tailed Displacements",
+      "abstract": "For branching random walks with heavy-tailed displacements, extremal behaviour is typically determined by a single large jump, with little dependence on its timing. We consider a branching random walk on a supercritical Galton--Watson tree with killing below the superlinear barrier $b_n=a(n/m)$, where $a$ is the inverse-tail scale of the displacement law. While earlier work identified the survival regime, here we investigate how the timings and sizes of successive large jumps determine the extremal behaviour of the alive population and surviving rays. The cost of producing successive large jumps gives rise to two critical quantities $q<Q$, the roots of $r^2-mr+m=0$. A uniform restriction on successive new maxima times gives upper bounds on extremal growth. For the matching lower bounds, we introduce barrier horizons and deficits, and develop a special-chain argument to show that every surviving ray contains infinitely many new maxima edges with bounded deficits. These provide suitable starting configurations for constructing accelerating genealogies. Almost surely on survival, for $m>4$, the cloud and burst speeds on the inverse-tail scale coincide and equal $$ γ(m)=\\frac{1+\\sqrt{1-4/m}}{2}=\\frac{Q}{m}, $$ whereas the sustainable speed equals $1/4$. As a corollary, we obtain the corresponding results for the branching random walk without killing. We further establish almost sure convergence of the normalized alive maximum, determine the exponential growth rate $γ(m)$ of the alive population, and obtain a Gumbel limit for the alive maximum with a random centering. Our assumptions cover regularly varying and a class of log-Weibull right tails",
+      "authors": [
+        "Ramkrishna Jyoti Samanta",
+        "Rishideep Roy"
+      ],
+      "published": "2026-11-29T13:14:00Z",
+      "updated": "2026-11-29T13:14:00Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39653",
+      "pdf_url": "https://arxiv.org/pdf/2611.39653",
+      "score": 7,
+      "matched_keywords": [
+        "branching random walk",
+        "random walk",
+        "survival"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "high"
+    },
+    {
+      "id": "2611.41119",
+      "title": "Transience of a balanced excited random walk with vertical motion on return visits",
+      "abstract": "We prove that the balanced excited random walk $M(3,2,1)$ is transient, as conjectured by Benjamini, Kozma and Schapira. On its first departure from each vertex of $\\mathbb{Z}^3$, the walk takes a planar simple random walk step; on every later departure, it takes a symmetric vertical step. We also show that, almost surely, the range grows linearly in time up to logarithmic factors. These results extend to walks whose first departure is a planar simple random walk step with fixed probability $θ\\in(0,1]$ and a symmetric vertical step otherwise.",
+      "authors": [
+        "Yuval Peres",
+        "Shuo Qin"
+      ],
+      "published": "2026-11-30T13:00:43Z",
+      "updated": "2026-11-30T13:00:43Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41119",
+      "pdf_url": "https://arxiv.org/pdf/2611.41119",
+      "score": 6,
+      "matched_keywords": [
+        "random walk",
+        "transience"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "high"
+    },
+    {
+      "id": "2611.41075",
+      "title": "Transience of overlapping balanced excited random walks in dimensions at least three",
+      "abstract": "We study a walk on $\\mathbb{Z}^3$ whose first departure from each vertex is a simple random walk step in the $xy$-plane and whose later departures are simple random walk steps in the $yz$-plane. We prove that it is at distance $n^{1/2+o(1)}$ from the origin at time $n$, almost surely. The same escape rate holds for two further walks in dimensions three and four. Together with earlier results and applications of a trace criterion, this proves transience for all overlapping balanced excited random walks in dimensions at least three.",
+      "authors": [
+        "Shuo Qin"
+      ],
+      "published": "2026-11-30T12:44:00Z",
+      "updated": "2026-11-30T12:44:00Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41075",
+      "pdf_url": "https://arxiv.org/pdf/2611.41075",
+      "score": 6,
+      "matched_keywords": [
+        "random walk",
+        "transience"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "high"
+    },
+    {
+      "id": "2611.40113",
+      "title": "Hitting times of non-reversible Markov chains via the singular value decomposition",
+      "abstract": "We develop a singular value approach to hitting times for finite non-reversible Markov chains. For an irreducible chain with transition matrix $P$, generator $L=I-P$ and stationary distribution $π$, we write the generalised inverse formula for the hitting times $H_{ij}$ in the singular values and singular vectors of $L$. This gives an exact bilinear expansion in the left and right singular vector bases. It needs no reversibility, normality or diagonalisability, it reduces to the Lovász spectral formula in the reversible case, and its truncation to the slow singular modes has an error that involves no eigenvector condition number. For simple random walk on the directed Erdős-Rényi graph with $\\log(n)\\ll d=np_n$, we prove laws of large numbers with explicit exponential error bounds: Kemeny's constant satisfies $H^i=n(1+o(1))$, and $π_jH_{ij}=1+o(1)$ uniformly over ordered pairs $i\\neq j$. If $d\\geq n^δ$ for some $δ>0$, then $H^i=n-2+o(1)$ in probability. If $\\limsup_n p_n<1$, the empirical distribution of the centred singular values $\\sqrt{2d/(1-p_n)}\\,(σ_k(L)-1)$ converges weakly in probability to the Wigner semicircle law. Although the generator is non-normal and has a complex spectrum, the leading fluctuations of $L^tL-I$ are governed by the Hermitian part of the centred transition matrix, giving rise to the semicircle law.",
+      "authors": [
+        "Thomas M. van Belle",
+        "Anton Klimovsky"
+      ],
+      "published": "2026-11-29T22:20:09Z",
+      "updated": "2026-11-29T22:20:09Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40113",
+      "pdf_url": "https://arxiv.org/pdf/2611.40113",
+      "score": 6,
+      "matched_keywords": [
+        "erdos",
+        "random walk",
+        "renyi"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "high"
+    },
     {
       "id": "2611.37625",
       "title": "Distinguishability and community recovery in the weight-dependent random connection model",
@@ -63,6 +168,141 @@
       "own": false,
       "coauthors": [],
       "bucket": "high"
+    },
+    {
+      "id": "2611.41509",
+      "title": "Co-existence or dominance of types in preferential attachment models with middle-of-three fitness choice",
+      "abstract": "We investigate the interaction between type assignment on preferential attachment graphs as introduced by Antunović, Mossel and Rácz with variants of preferential attachment with condensation phenomena. In particular we show that for a variant of preferential attachment with condensation due to a persistent hub, the evolution of the types is considerably altered by the condensation; in particular for type assignment mechanisms for which this is not trivially impossible we show that when there is condensation due to a persistent hub its type comes to dominate the network.",
+      "authors": [
+        "Ben Andrews",
+        "Jonathan Jordan"
+      ],
+      "published": "2026-11-30T16:09:05Z",
+      "updated": "2026-11-30T16:09:05Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41509",
+      "pdf_url": "https://arxiv.org/pdf/2611.41509",
+      "score": 5,
+      "matched_keywords": [
+        "preferential attachment"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "medium"
+    },
+    {
+      "id": "2611.41078",
+      "title": "Wall-to-wall heat transport by stochastic velocity fields",
+      "abstract": "Inspired by the wall-to-wall optimal transport problem of Hassanzadeh, Chini and Doering (Journal of Fluid Mechanics, 2014), we study heat transport between two isothermal plates by an incompressible velocity field modelled as a transport noise: white in time, coloured in space, and acting on the temperature in the Stratonovich sense. The temperature is treated as a passive scalar, and no momentum equation is imposed on the velocity. Passing to the Itô formulation, the mean temperature solves a deterministic diffusion equation in which the noise induces an additional, spatially inhomogeneous diffusion, and the Nusselt number Nu is expressed directly in terms of the vertical covariance of the velocity field. We prove a general upper bound on the Nu in terms of this covariance near the walls, valid for every admissible noise. The no-slip boundary conditions and incompressibility force the vertical covariance to decay polynomially at the plates. When the intensity of the noise is measured by a covariance budget $Pe^2$ and its correlation structure does not depend on Pe, this decay yields $Nu\\lesssim Pe^{2/3}$, and $Nu\\lesssim Pe^{1/2}$ when vertical and horizontal velocity components are uncorrelated. We will show that this scaling is in fact sharp. Deterministic flows under an energy budget can achieve $Nu\\sim Pe$, while the exponent $2/3$ is the optimal one under an enstrophy budget (Doering, Tobasco, CPAM, 2019). Transport noise thus reaches this exponent from a budget of energy type, the derivative control entering only through the behaviour of the noise at the walls, and the mechanism is the diffusive structure of the Itô-Stratonovich corrector. The present setting in which the velocity is prescribed, is a first step towards stochastic convection in which the noise is coupled to the temperature through buoyancy.",
+      "authors": [
+        "Franco Flandoli",
+        "Theresa Lange",
+        "Camilla Nobili"
+      ],
+      "published": "2026-11-30T12:44:59Z",
+      "updated": "2026-11-30T12:44:59Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math-ph",
+        "math.AP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41078",
+      "pdf_url": "https://arxiv.org/pdf/2611.41078",
+      "score": 4,
+      "matched_keywords": [
+        "inhomogeneous"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "medium"
+    },
+    {
+      "id": "2611.39973",
+      "title": "Adaptivity Gaps for Influence Maximization: Percolation and Depletion",
+      "abstract": "In the influence maximization problem, a set of at most $k$ vertices, called seeds, must be selected in a network where each arc is independently present with a known probability in order to maximize the expected number of vertices that are reached from the seeds. A static policy selects all seeds in advance, while an adaptive policy selects them sequentially and draws on the feedback provided by previous cascades. A major open problem is establishing the adaptivity gap between these two classes. First, for undirected graphs, we prove an adaptivity gap of at most $5\\sqrt{k}$, where $k$ is the seed budget. This is the first nontrivial upper bound that holds independently of the graph. Our proof relies on two connection inequalities from percolation theory. Second, for general directed graphs on $n$ vertices, we obtain an $\\mathcal{O}(\\log n/\\log\\log n)$ bound, improving the previous $\\lceil n^{1/3}\\rceil$ guarantee. Third, we establish a constant bound of $2$ for bi-directed forests, unifying and improving existing constant bounds for various orientations of forests. These two results rely on a depletion approach that bounds the influence remaining after successive rounds of seed selection. Finally, we improve the best known lower bound from $e/(e-1)$ to $1+φ$, where $φ$ is the golden ratio.",
+      "authors": [
+        "Gabriel de Azevedo",
+        "Ulysse Hennebelle"
+      ],
+      "published": "2026-11-29T18:51:18Z",
+      "updated": "2026-11-29T18:51:18Z",
+      "primary_category": "cs.DS",
+      "categories": [
+        "cs.DS",
+        "cs.GT",
+        "cs.SI",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39973",
+      "pdf_url": "https://arxiv.org/pdf/2611.39973",
+      "score": 4,
+      "matched_keywords": [
+        "percolation"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "medium"
+    },
+    {
+      "id": "2611.39857",
+      "title": "Exact structure and metastability in a probabilistic cellular automaton between Wolfram rules 23, 77, 178 and 232",
+      "abstract": "We study a one-dimensional probabilistic cellular automaton that interpolates between Wolfram's elementary rules 23, 77, 178 and 232. Each cell follows its two neighbours with one probability when they agree and keeps its own state with a second probability when they disagree, so the cell itself acts only as a tie-breaker; the four deterministic rules sit at the corners of the parameter square and the noisy majority vote lies on its diagonal. Earlier exact results were limited to rings of at most four cells. We obtain two main results valid for every ring size. First, when ties are broken by a fair coin the model is exactly solvable: the stationary state is an Ising chain along the two interleaved sublattices of the ring, the spectral gap does not depend on the size, and the correlation length and relaxation time diverge only at the boundary of the square, with diffusive scaling, so that the edges behave as zero-noise critical points. Second, the discontinuities at the edges reported earlier are replaced, at small distance from the edge, by a metastable time scale inversely proportional to that distance, with a prefactor obtained in closed form for even sizes through a mapping onto compact directed percolation. Both results rest on the decomposition of the ring into interleaved sublattices, which also selects the singular edges for each size. Exact symmetries, matrix-free linear algebra and phase-type methods extend the analysis to rings of twenty-two cells and show that consensus times grow exponentially with size.",
+      "authors": [
+        "Francisco J. Muñoz",
+        "Juan Carlos Nuño"
+      ],
+      "published": "2026-11-29T16:46:59Z",
+      "updated": "2026-11-29T16:46:59Z",
+      "primary_category": "nlin.CG",
+      "categories": [
+        "nlin.CG",
+        "cond-mat.stat-mech",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39857",
+      "pdf_url": "https://arxiv.org/pdf/2611.39857",
+      "score": 4,
+      "matched_keywords": [
+        "percolation"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "medium"
+    },
+    {
+      "id": "2611.41656",
+      "title": "Corrected mean depths and pairwise score fluctuations in isolation trees",
+      "abstract": "We study complete one-dimensional isolation trees trained on independent observations from a positive Lipschitz density on a compact interval. The mean held-out depth has additive constant $2γ-1/2$ in the interior and $γ$ at or beyond an endpoint, correcting the asymptotes of Zheng et al. Inserting an interior query raises its mean by half a cut asymptotically. On two separated intervals the gap between components also contributes a finite depth term. For a reference pool of size $N$, averaging all size-$m$ subsets and all cuts leaves variance of order $m/N$ for a fixed query and for the depth difference between two fixed distinct interior queries. When $m/N\\to0$ and $m\\to\\infty$, we obtain the leading variance constants from the effect of adding one point to a local Poisson process. Normalizing the depths suppresses absolute fluctuations, while the monotone isolation score retains the same pairwise ordering.",
+      "authors": [
+        "Sehej Jain",
+        "Agastya Seth",
+        "Yash Tomar"
+      ],
+      "published": "2026-11-30T17:13:17Z",
+      "updated": "2026-11-30T17:13:17Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41656",
+      "pdf_url": "https://arxiv.org/pdf/2611.41656",
+      "score": 3,
+      "matched_keywords": [
+        "poisson process"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "medium"
     },
     {
       "id": "2611.37885",
@@ -192,6 +432,1937 @@
       "bucket": "medium"
     },
     {
+      "id": "2611.41824",
+      "title": "Persistence of a first-class particle in the two-species PushASEP",
+      "abstract": "A first-class particle starts to the right of $M=N-1$ second-class particles in the two-species PushASEP on $\\Z$. Let $τ$ be the first time this particle is no longer rightmost. For fixed $N$ and $p\\in[0,1]$, we prove that $\\PP_{Y(t)}(τ>t)\\simκ_Nγ_N(Y(t))t^{-M/2}$ whenever $y_N(t)-y_1(t)=o(\\sqrt t)$. For fixed initial gaps the persistence exponent is $M/2$, and the mean capture time is finite exactly when $M\\ge3$. The factor $γ_N$ is a Pitman--Stanley lattice-point count and a positive harmonic function for the killed process; $κ_N$ is a Gaussian integral independent of $p$. We give a joint local limit for the diffusively rescaled positions conditional on survival. When the second-class particles start at consecutive sites, an auxiliary non-collision process has the same survival probability and the same conditional distribution of the uppermost position at each time. For fixed initial sites the two conditional joint limits agree only for $N=2$. We also obtain crossing probabilities from $12\\cdots2$ and $1\\cdots12$ and tails of successive overtaking times.",
+      "authors": [
+        "Alikhan Aliaidar",
+        "Yuncherl Choi",
+        "Eunghyun Lee",
+        "Tamirlan Mukazhanov"
+      ],
+      "published": "2026-11-30T18:28:27Z",
+      "updated": "2026-11-30T18:28:27Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "cond-mat.stat-mech"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41824",
+      "pdf_url": "https://arxiv.org/pdf/2611.41824",
+      "score": 2,
+      "matched_keywords": [
+        "survival"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41534",
+      "title": "Random Walks on Vertex-Transitive Graphs with Moderate Growth",
+      "abstract": "We study the mixing time of the uniform lazy random walk on a finite vertex-transitive graph, in which the probability of staying put equals the probability of moving to any given adjacent vertex. Diaconis and Saloff-Coste showed that, for Cayley graphs of moderate growth, the mixing time of this walk is quadratic in the diameter of the graph. Their main tools were bounds on the return probability and on the spectral gap of the walk. We extend their result to vertex-transitive graphs of moderate growth.",
+      "authors": [
+        "David Guo"
+      ],
+      "published": "2026-11-30T16:17:36Z",
+      "updated": "2026-11-30T16:17:36Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.CO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41534",
+      "pdf_url": "https://arxiv.org/pdf/2611.41534",
+      "score": 2,
+      "matched_keywords": [
+        "random walk"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41115",
+      "title": "The Asymptotically Sharp logarithmic Sobolev Constant for the All-Transvection Walk on $\\mathrm{GL}_n(\\mathbb F_2)$",
+      "abstract": "Let $T_n$ be the conjugacy class in $\\GL_n(\\mathbb F_2)$ consisting of all nontrivial transvections. This paper studies the logarithmic Sobolev constant of the random walk whose transition distribution is the uniform probability measure on $T_n$. Using column-wise conditional entropy decomposition, the optimal logarithmic Sobolev constant of the loopless complete graph, Hahn--Banach extension, transvection connections between conditional slices, and averaging over left and right translations, we prove that \\[ C_{\\mathrm{LS}}(n)=n^2\\log 2+O(1). \\]",
+      "authors": [
+        "Xumin Wang"
+      ],
+      "published": "2026-11-30T12:59:02Z",
+      "updated": "2026-11-30T12:59:02Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.OA"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41115",
+      "pdf_url": "https://arxiv.org/pdf/2611.41115",
+      "score": 2,
+      "matched_keywords": [
+        "random walk"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40813",
+      "title": "An Explicit Distributional Representation for the SABR Model via Explosive Diffusions",
+      "abstract": "We develop a new probabilistic representation of the asset price distribution in the widely used SABR model. Our approach reduces the original system of stochastic differential equations to an auxiliary one-dimensional diffusion with possible explosion, which is analyzed using techniques developed by Karatzas and Ruf. We first derive explicit formulas for power transforms of the asset price and then invert them to obtain an exact representation of its distribution as an explicit functional of two independent Brownian motions. The resulting characterization leads to a Black--Scholes mixture representation for European call prices, providing both a probabilistic interpretation of the SABR model and a Rao--Blackwellized Monte Carlo method requiring simulation only of a one-dimensional diffusion. We further investigate the explosion time of the auxiliary process and characterize the associated survival probabilities, obtaining explicit formulas in the uncorrelated case. These results yield new analytical and computational insights into the probabilistic structure of the SABR model and its applications to option pricing and implied volatility analysis.",
+      "authors": [
+        "Michał Barski",
+        "Bartłomiej Polaczyk",
+        "Maciej Wiśniewolski"
+      ],
+      "published": "2026-11-30T09:52:32Z",
+      "updated": "2026-11-30T09:52:32Z",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40813",
+      "pdf_url": "https://arxiv.org/pdf/2611.40813",
+      "score": 2,
+      "matched_keywords": [
+        "survival"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40728",
+      "title": "Dimension spectra of escaping sets for one-dimensional random walks with a reflecting boundary",
+      "abstract": "We study the $\\mathbb{N}$-extension of a finite-branch uniformly expanding interval map, whose fibre coordinate evolves as a one-dimensional random walk reflected at the origin by Lindley reflection. For a prescribed escape rate $α$, we compare the infinitely often (i.o.) $α$-escaping set, whose fibre coordinate returns infinitely often to a bounded window around $αn$, with the uniformly $α$-escaping set, whose fibre coordinate never leaves such a window. We show that the Hausdorff dimension spectra of the i.o. and uniform escaping sets do not necessarily coincide. The strict-gain set, where the i.o. spectrum is strictly larger than the uniform one, is a finite union of intervals. The uniform spectrum is real analytic for positive escape rates, while the i.o. spectrum is real analytic away from the boundary points of the strict-gain set, where its phase transitions are characterized explicitly.",
+      "authors": [
+        "Johannes Jaerisch",
+        "Marc Kesseböhmer"
+      ],
+      "published": "2026-11-30T09:06:31Z",
+      "updated": "2026-11-30T09:06:31Z",
+      "primary_category": "math.DS",
+      "categories": [
+        "math.DS",
+        "math-ph",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40728",
+      "pdf_url": "https://arxiv.org/pdf/2611.40728",
+      "score": 2,
+      "matched_keywords": [
+        "random walk"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39617",
+      "title": "Ruin Probabilities under Stochastic Premium Income and Clustered Claims",
+      "abstract": "We investigate ultimate ruin and survival probabilities in insurance risk models with stochastic premium income and clustered claim arrivals. Cluster sizes are represented by multiple iterated Poisson processes (MIPPs), which provide a flexible family of compound-Poisson counting processes. We first derive a renewal-type equation for the survival probability when both premium and claim counts are MIPP-driven, and establish an exponential lower bound through an adjustment-coefficient martingale. We then study the special cases of ordinary Poisson premium arrivals and compound-Poisson premium counts, including transform formulae under exponential aggregate premium assumptions. For models that combine a deterministic premium rate with stochastic premium payments, we obtain an integro-differential equation, a corresponding adjustment-coefficient bound, and a Laplace-transform representation. Finally, we examine three classes of models with bounded claim-cluster sizes and derive explicit survival functions for selected exponential-claim specifications. The examples illustrate how cluster-size distributions and the composition of premium income affect survival probabilities when the mean surplus drift is held fixed.",
+      "authors": [
+        "Dongdong Hu",
+        "Hasanjan Sayit"
+      ],
+      "published": "2026-11-29T12:33:10Z",
+      "updated": "2026-11-29T12:33:10Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39617",
+      "pdf_url": "https://arxiv.org/pdf/2611.39617",
+      "score": 2,
+      "matched_keywords": [
+        "survival"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39479",
+      "title": "Speciation in score-based diffusion as a partition problem",
+      "abstract": "We study \\emph{speciation}---the commitment of reverse-diffusion trajectories to data classes---as a partition problem in $\\R^d$ for a fixed data law, with explicit dimension-free constants. Under an exact score, time reversal identifies reverse-SDE committors with Bayesian posteriors: the resulting Bayes partition is a Voronoi or power diagram for atomic data, whereas probability-flow ODE basins carry the exact class masses. We prove four main results. For $K$ separated compactly supported clusters, an explicit noise window yields exactly $K$ nondegenerate modes, alongside a sharp diameter threshold for unimodality and two-sided clone-agreement bounds. For two convexly separated classes, the Bayes interface is a real-analytic graph at every noise level, converging to the support bisector as noise vanishes, with transition-layer probability given by a coarea formula. For three equally weighted non-collinear atoms, the ODE basins are optimal-transport cells if and only if the triangle is equilateral. For an approximate score stopped at positive noise (with the exact posterior below it), the Bayes partition changes only inside the transition layer, up to the integrated score error. Numerical experiments compute finite-difference committors, layer widths, and ODE basins for interlocking arcs and three atoms.",
+      "authors": [
+        "Farid Bozorgnia"
+      ],
+      "published": "2026-11-29T09:18:47Z",
+      "updated": "2026-11-29T09:18:47Z",
+      "primary_category": "math.ST",
+      "categories": [
+        "math.ST",
+        "math.AP",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39479",
+      "pdf_url": "https://arxiv.org/pdf/2611.39479",
+      "score": 2,
+      "matched_keywords": [
+        "voronoi"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39134",
+      "title": "Infection, Immunity, and Population Dynamics in Midwestern Bat Hibernacula: A Boolean Network Model of White-Nose Syndrome",
+      "abstract": "Since 2006, white-nose syndrome (WNS) has rapidly spread across the continental United States and devastated bat populations. Northern long-eared bats, tricolored bats, and little brown bats have suffered population declines exceeding 90% in affected areas. We develop a stochastic Boolean network model to investigate the effects of WNS on tricolored bat populations in hibernacula in the Midwestern United States. The model incorporates transmission dynamics, host resistance, and environmental fungal persistence. Using sensitivity analyses, invasion scenarios, and parameter phase diagrams, we examine short-term infection dynamics and long-term population outcomes. Our results indicate that transmission parameters strongly influence infection dynamics, while acquired resistance and environmental fungal decay play important roles in long-term population survival. Initial infection levels have relatively little influence on long-term outcomes, and population declines may become apparent only after several years.",
+      "authors": [
+        "Calum Heldt",
+        "Nick Linares",
+        "Mihaela Teodora Velcsov"
+      ],
+      "published": "2026-11-28T22:34:47Z",
+      "updated": "2026-11-28T22:34:47Z",
+      "primary_category": "q-bio.PE",
+      "categories": [
+        "q-bio.PE",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39134",
+      "pdf_url": "https://arxiv.org/pdf/2611.39134",
+      "score": 2,
+      "matched_keywords": [
+        "survival"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38970",
+      "title": "Extremal distributions for $(a:b)$-cuts in hypergraphs and the coupon collector's problem with group drawings",
+      "abstract": "In an independent $(a:b)$-coloring of a hypergraph, the color sets assigned to the vertices are independent samples from a common distribution on the $b$-element subsets of a palette of $a$ colors. An edge is cut if its vertices have no color in common, or equivalently, if the complements of their color sets cover the palette. In the coupon collector's problem with group drawings, each such complement represents a draw of $s=a-b$ coupons. Thus the maximum probability $α_{\\max}(a,b,k)$ of cutting an edge of size $k$ equals the maximum probability of collecting all $a$ coupons within $k$ independent draws. When $b\\mid a$, we give a short direct proof of the known formula for $α_{\\max}$, determine the minimum expected collection time, and characterize all optimal distributions for both criteria. For arbitrary $a$ and $b$, we obtain restrictions on the sizes of the components of the support of an optimal distribution. When $s\\mid a$, choosing a block uniformly at random from a fixed partition into blocks of size $s$ maximizes the probability of complete collection for every number of draws and minimizes the expected collection time. For $b=2$ and for $s=2$, we characterize all optimal distributions for both criteria. When $s=2$ and $a$ is odd, for each distribution $y$ on drawn pairs we can choose a distribution $y^*$ on the edges of a triangle and a perfect matching on the remaining vertices such that collecting all coupons within $k$ draws is at least as likely under $y^*$ as under $y$ for every $k$. The choice of $y^*$ is independent of $k$. In particular, we prove the conjectures on the optimality of partitions when $s\\mid a$ and on the distributions that minimize the expected collection time when $s=2$.",
+      "authors": [
+        "N. I. Zderzhikov",
+        "D. A. Shabanov"
+      ],
+      "published": "2026-11-28T16:47:09Z",
+      "updated": "2026-11-28T16:47:09Z",
+      "primary_category": "math.CO",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38970",
+      "pdf_url": "https://arxiv.org/pdf/2611.38970",
+      "score": 2,
+      "matched_keywords": [
+        "hypergraph"
+      ],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41877",
+      "title": "Finite-Order Independence: Stability, Lifting, and Strong Convergence",
+      "abstract": "We study when two subalgebras of a tracial von Neumann algebra that are nearly $n$-independent in Popa's sense can be perturbed to be $n$-independent. For finite-dimensional subalgebras of a II$_1$ factor without small minimal projections, a small unitary conjugation of one suffices, with a power-law bound uniform in the factor. Hence, in ultraproducts of II$_1$ factors over countably cofinal ultrafilters, separable hyperfinite $n$-independent subalgebras lift to finite-dimensional ones, $n$-independent at every coordinate. Houdayer and Ioana asked whether unitaries generating orthogonal, i.e., $1$-independent, subalgebras of an ultrapower lift to unitaries that do so at every coordinate. We show that the answer is yes for II$_1$ factors and no in general. Hence orthogonality can replace $2$-independence in their theorem on commuting Haar unitaries in ultrapowers of a non-Gamma factor. For fixed $n$, we show that free unitaries in an ultrapower of any tracial von Neumann algebra lift to unitaries generating $n$-independent algebras at every coordinate, a result obtained independently by Patchell and Shiner. For strongly convergent matrix models with free limits, under a dimension condition, conjugation by unitaries tending to $1$ in norm makes the joint moments those of a free product through degrees tending to infinity, of optimal order $\\log N$ for independent GUE matrices. We obtain irreducible representations of free groups in $U(N)$ converging strongly to the regular representation, following Collins and Male, but with trace zero on nontrivial words of length $\\le c\\log N$. We construct Gaussian matrices converging strongly to finite mixed $q$-Gaussian families for all parameters in $(-1,1)$. Hence these families generate MF $C^*$-algebras, with Ext not a group for $q$-Gaussian families with at least two generators, extending the range $|q|<\\sqrt2-1$ treated by Caspers and Chen.",
+      "authors": [
+        "Ethan Davis"
+      ],
+      "published": "2026-11-30T18:50:06Z",
+      "updated": "2026-11-30T18:50:06Z",
+      "primary_category": "math.OA",
+      "categories": [
+        "math.OA",
+        "math.FA",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41877",
+      "pdf_url": "https://arxiv.org/pdf/2611.41877",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41875",
+      "title": "Invariant subsets and invariable generation of Ewens random permutations and cyclations",
+      "abstract": "A permutation fixes a set of size \\(k\\) if and only if some of its cycle lengths sum to \\(k\\). We study these sums for Ewens permutations of parameter \\(θ\\) and for random cyclations, whose loop-length profile has the Ewens law at \\(θ=1/2\\). At \\(θ_c=1/(2\\log 2)\\), two independent Poisson cycle profiles almost surely have infinitely many common positive sums, even after all lengths through any fixed cutoff are deleted. At this parameter, two independent Ewens permutations invariably generate \\(S_n\\) with probability of order \\((\\log n)^{-1/2}\\) as \\(n\\to\\infty\\), whereas three do so with a positive limiting probability. For every \\(θ>0\\), the least number of samples giving a positive limit inferior agrees with the corresponding Poisson sumset threshold. We determine the limiting generation probabilities in both strict ranges and give the precise scope of earlier bounds for the Ewens law. We also determine the order of the probability of fixing a \\(k\\)-set at every fixed \\(θ>0\\), uniformly for \\(1\\le k\\le n/2\\). Below \\(θ_c\\), conditioning on one prescribed \\(k\\)-set being invariant gives an approximation to the number of invariant \\(k\\)-sets by exchanges between two Poisson profiles. The error decreases as a power of \\(k\\) in total variation. The difference \\(n-2k\\) accounts for invariant sets near the complement of the prescribed set.",
+      "authors": [
+        "Charles Burnette"
+      ],
+      "published": "2026-11-30T18:49:37Z",
+      "updated": "2026-11-30T18:49:37Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.CO",
+        "math.GR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41875",
+      "pdf_url": "https://arxiv.org/pdf/2611.41875",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41850",
+      "title": "Fixed-point-free involution factorizations (and the permutations that admit them)",
+      "abstract": "A permutation is a product of two fixed-point-free involutions if and only if all its cycle multiplicities are even. We call such permutations \\emph{acme} and study their number of fixed-point-free involution factorizations. An explicit coefficient expansion gives the proportion of the class of acme permutations within the symmetric group. For an acme permutation chosen uniformly at random from the permutations of degree $2n$, we remove the two cycles whose common length exceeds $n/2$, when such cycles are present. The numbers of cycles of each length that remain, divided by two, converge jointly to independent random variables. We obtain a sharp total variation expansion for the convergence rate. This yields an explicit discrete limit law for the factorization count divided by $n$. The factorization count has unique median $n$ for every positive $n$ except $n=3$, whose median is $2$. Its moments display several distinct regimes: fractional moments below order 1 converge on the typical scale, the first moment has order $n^{3/2}$, each fixed order between 1 and 2 admits a full saddle-point equivalent, the second contains a partition-type exponential factor, and every fixed moment above order 2 is asymptotically carried by the identity permutation. The proofs combine cycle pairing, the Shepp--Lloyd model, hybrid Darboux--singularity analysis, and saddle-point estimates with explicit control of the complementary arcs.",
+      "authors": [
+        "Charles Burnette"
+      ],
+      "published": "2026-11-30T18:41:01Z",
+      "updated": "2026-11-30T18:41:01Z",
+      "primary_category": "math.CO",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41850",
+      "pdf_url": "https://arxiv.org/pdf/2611.41850",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41795",
+      "title": "Higher-order Yurinskii coupling",
+      "abstract": "Yurinskii's coupling is a popular and widely applicable result establishing Gaussian strong approximations for sums of independent random vectors. We present a higher-order generalization of Yurinskii's method, approximately matching all moments up to order $k \\in \\mathbb{N}$ rather than solely the mean and covariance. The resulting couplings permit non-Gaussian target distributions and sharpen classical bounds on the $\\ell_p$-coupling error. A principal motivation for our work is to study nonparametric and multiplier bootstrap procedures for statistical inference. Our approximate moment matching framework is well suited to such analyses because both of these bootstrap schemes reproduce certain empirical moments, thereby enabling refined coupling bounds. We use our main results to construct strong approximations for empirical processes, obtaining explicit bootstrap coupling rates in VC-type classes. As an application, we establish the asymptotic validity of uniform bootstrap confidence bands for local polynomial estimators under weaker bandwidth conditions than those required by existing second-order Yurinskii results. A detailed literature survey compares a wide range of couplings, and we identify settings in which our bounds are the best available. Further contributions include Prokhorov metric bounds, distributional approximations for maximum statistics and anti-concentration inequalities for Gaussian process suprema.",
+      "authors": [
+        "Matias D. Cattaneo",
+        "Ricardo P. Masini",
+        "William G. Underwood"
+      ],
+      "published": "2026-11-30T18:20:39Z",
+      "updated": "2026-11-30T18:20:39Z",
+      "primary_category": "math.ST",
+      "categories": [
+        "math.ST",
+        "math.PR",
+        "stat.ME"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41795",
+      "pdf_url": "https://arxiv.org/pdf/2611.41795",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41741",
+      "title": "Deterministic Approximate Counting Beyond Bounded Degree",
+      "abstract": "We develop a method for deterministic approximate counting on graphs without degree restrictions. For the hardcore and zero-field Ising models, our method improves the previous deterministic running-time bounds from quasipolynomial to polynomial time on general graphs. In their tree-uniqueness regimes with any fixed slack $δ\\in(0,1)$, our algorithms achieve relative error $ε$ in $(n/ε)^{O_δ(1)}$ time on any $n$-vertex graph. The same bound also holds for proper $q$-colorings when $q\\ge(2+δ)Δ$, where the maximum degree $Δ$ may grow with $n$. For the monomer-dimer model at fixed activity, our method improves the previous subexponential bound to quasipolynomial time. Our method first gives a deterministic FPTAS under a general high-temperature condition by expanding the vertex-deletion recursion as geometric series and compressing the resulting sums of products. We then rely on zero-freeness of the partition functions to extend these estimates to the target regimes by analytic extrapolation.",
+      "authors": [
+        "Yitong Yin",
+        "Xinyuan Zhang"
+      ],
+      "published": "2026-11-30T17:50:08Z",
+      "updated": "2026-11-30T17:50:08Z",
+      "primary_category": "cs.DS",
+      "categories": [
+        "cs.DS",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41741",
+      "pdf_url": "https://arxiv.org/pdf/2611.41741",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41657",
+      "title": "The exact null distribution of the discrete total variation",
+      "abstract": "The discrete total variation (DTV) $d=\\sum_i|X_{i+1}-X_i|$ of a multinomial histogram, and its version $d_{\\mathbf r}$ centered at a specified rational null $\\mathbf r$, have exact null laws that can be computed by dynamic programming. We describe the recurrence for both nulls in one generic form, give a running-sum version that needs $O(nN^3)$ arithmetic operations for $d$ instead of $O(nN^4)$ (and $O(nLN^3)$ for $d_{\\mathbf r}$), and prove an error bound for its floating-point version. We then determine the lattice on which the exact law lives: for $r_i=q_i/L$ ($q_i$ positive integers with $\\gcd_iq_i=1$), $d_{\\mathbf r}=0$ is possible if and only if $L\\mid N$; for $n\\ge3$ the support lies on a lattice of step $s/L$, with $s$ an explicit gcd that depends on $N$ modulo $L$, and this is the exact step for all large $N$, though not always for small $N$; we also give the parity law and the maximum. For three cells the uniform law has a permanent period-$3$ sawtooth, which we describe by a local limit theorem, and in general the masses of the residue classes of $L\\,d_{\\mathbf r}$ modulo $L$ converge, along each class of $N$ modulo $L$, to sums of Gaussian orthant probabilities. The exact cumulants agree numerically with the limits of the companion paper. Finally we calibrate continuous approximations against exact tables. With exact finite-sample moments, a gamma-based Cornish--Fisher quantile with a half-span lattice shift gives the exact critical value in five illustrative uniform cases, but not uniformly on a wider grid; under general nulls it is exact in only $39$--$53\\%$ of $182$ tables (the normal-based Cornish--Fisher quantile is exact more often at the levels $1\\%$ and $0.1\\%$), and it can fail completely when some expected counts are small. We therefore recommend the exact law, or at least an exact check of the tail, whenever the level must be controlled.",
+      "authors": [
+        "Nikola Banić",
+        "Neven Elezović"
+      ],
+      "published": "2026-11-30T17:13:26Z",
+      "updated": "2026-11-30T17:13:26Z",
+      "primary_category": "cs.DM",
+      "categories": [
+        "cs.DM",
+        "math.PR",
+        "math.ST"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41657",
+      "pdf_url": "https://arxiv.org/pdf/2611.41657",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41637",
+      "title": "Stochastic Evolutionary Stability under Random Payoffs: Beyond First-Order Invasion Tests",
+      "abstract": "Environmental fluctuations can change invasion resistance beyond predictions based on mean fitness. In this paper, we consider competition between a resident and a rare mutant in an infinite, well-mixed population with discrete generations. Each phenotype uses a fixed pure or mixed strategy in a symmetric matrix game, and the fitness matrices are independent and identically distributed across generations. We complete the classification of stochastic Nash equilibria in terms of their best replies and determine which equilibria are stochastically evolutionarily stable. We show that an equilibrium always exists and that its best replies are exactly those strategies whose realized fitness against the resident equals the resident's own almost surely. To characterize stability, we resolve the case in which both the invasion exponent and the first frequency-dependent coefficient vanish. In this case, the second-order fitness coefficient and environmental fluctuations distinguish local attraction, almost-sure local escape, and exact neutrality. For each attracting regime, we determine the rate at which mutant frequency tends to zero on trajectories that remain sufficiently close to resident fixation: exponential decay, inverse-time decay, or slower. For tied mutants that escape when the first frequency-dependent coefficient vanishes, we identify the threshold separating finite from infinite mean exit times.",
+      "authors": [
+        "Dhaker Kroumi"
+      ],
+      "published": "2026-11-30T17:02:50Z",
+      "updated": "2026-11-30T17:02:50Z",
+      "primary_category": "q-bio.PE",
+      "categories": [
+        "q-bio.PE",
+        "math.DS",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41637",
+      "pdf_url": "https://arxiv.org/pdf/2611.41637",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41584",
+      "title": "Convergence in Distribution of Random Fields Taking Values in Sobolev Spaces",
+      "abstract": "The aim of this paper is to develop a general formalism for establishing convergence in distribution of random fields taking values in Sobolev spaces. In particular, the formalism is applied to proving the convergence in distribution of random measures to Gaussian Multiplicative Chaos.",
+      "authors": [
+        "Alexander I. Bufetov"
+      ],
+      "published": "2026-11-30T16:38:48Z",
+      "updated": "2026-11-30T16:38:48Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.DS",
+        "math.FA"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41584",
+      "pdf_url": "https://arxiv.org/pdf/2611.41584",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41575",
+      "title": "Mean-square stability of multidimensional stochastic differential equations with delayed diffusion",
+      "abstract": "We give a spectral characterisation of mean-square asymptotic stability for a multidimensional stochastic delay differential equation with instantaneous drift and delayed diffusion. A variation-of-constants formula reduces the stochastic equation to an exact deterministic matrix Volterra equation for the second moments. Its kernel has an explicit Laplace transform, and the associated characteristic matrix is related, on the symmetric tensor space, to the characteristic matrix of a classical retarded differential equation. This relation yields a dominant asymptotic expansion of the second-moment matrix, including polynomial factors arising from higher-order resolvent poles and explicit dependence on the initial history. We identify an accessibility condition under which a dominant characteristic mode is excited, and show that simultaneous cancellation of all dominant modes is non-generic. Under this condition we obtain a necessary and sufficient criterion for mean-square asymptotic stability. The sufficient stability conclusion also holds for independent random initial histories with finite second moments. The accessibility condition is automatic when the delayed diffusion matrix is nonsingular.",
+      "authors": [
+        "John A. D. Appleby",
+        "Wilson Tai"
+      ],
+      "published": "2026-11-30T16:36:48Z",
+      "updated": "2026-11-30T16:36:48Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41575",
+      "pdf_url": "https://arxiv.org/pdf/2611.41575",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41375",
+      "title": "puma$\\cdot$ai: Poomsae Uncertainty-Aware Movement Alignment",
+      "abstract": "Recognized Taekwondo Poomsae consists of prescribed forms whose ordered movements provide a natural reference for video analysis. A pose trajectory, however, can be ambiguous because of a missed track, an obscured joint, a segmentation error, or an ambiguity in how a performance aligns to the reference. We propose Poomsae Uncertainty-Aware Movement Alignment (puma$\\cdot$ai), a shared video-analysis method with an expert-curated, versioned reference for each form. Movement-level edit alignment allows unmatched observed segments and unmatched reference occurrences. A set of near-optimal paths represents alternative alignments, and a separate visibility test determines whether the video supports a movement-level assessment. We derive an exact forward--backward test for individual edge support and bound its sensitivity to cost perturbations on a fixed edit graph. Exhaustive enumeration of an abstract example shows how a possible extra movement can be localized to an interval while its attribution to a particular segment remains ambiguous. The proposed evaluation starts with Taegeuk Il Jang and combines athlete-disjoint testing, a paired camera comparison, and a controlled reader study with qualified judges. The intended outputs are reviewable clips and auditable coaching or education prompts. The framework yields a testable hypothesis: at comparable decision coverage under matched observation conditions, retaining plausible alignments will reduce unsupported movement assertions relative to single-best alignment under the same evidence gate. The paper develops the formulation and proposed tests. Empirical performance and benefits to users remain to be measured.",
+      "authors": [
+        "Keivan Shariatmadar",
+        "Kambiz R. Ali"
+      ],
+      "published": "2026-11-30T15:15:57Z",
+      "updated": "2026-11-30T15:15:57Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "math.PR",
+        "stat.ML"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41375",
+      "pdf_url": "https://arxiv.org/pdf/2611.41375",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41368",
+      "title": "A Difference Operator Method for Partitions with Respect to the Gelfand Measure",
+      "abstract": "Stanley proved Han's polynomiality conjecture for Plancherel averages. We develop a difference-operator method for the corresponding single-tableau sums. Pointwise nilpotence and explicit highest differences give generating functions \\(P(x)e^{x+x^2/2}\\), with \\(P(x)\\) polynomial, for every fixed inner diagram. We determine all coefficients of the factorial content and hook polynomials and prove integrality of their derivatives. From the same difference-operator identities, we derive the limit shape and joint Gaussian fluctuations for fixed inner diagrams, recovering the classical Gelfand laws when the inner diagram is empty. For fixed-prefix Gelfand measures, we obtain uniform moment error bounds and the first two content-variance corrections.",
+      "authors": [
+        "Guo-Niu Han",
+        "Huan Xiong"
+      ],
+      "published": "2026-11-30T15:12:46Z",
+      "updated": "2026-11-30T15:12:46Z",
+      "primary_category": "math.CO",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41368",
+      "pdf_url": "https://arxiv.org/pdf/2611.41368",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41266",
+      "title": "$G^{+}$ Method and Černý Conjecture",
+      "abstract": "We revisit and extend the $G^{+}$ method --- some results for the sum-positive matrices are improved; the $a$-sum-positive matrices are introduced, with theory and applications; some combinatorial problems are proposed. The Černý conjecture is a combinatorial conjecture for the synchronizable deterministic finite automata on the length of reset words. Besides this conjecture, we consider other two combinatorial conjectures, the extended Černý conjecture and more extended Černý conjecture --- the extended Černý conjecture holds if and only if the Černý conjecture holds. To prove the Černý conjecture for classes of automata, several methods are used, two of them being the compression method and extension method --- these two are submethods of the $ G^{+}$ method, and, to illustrate this thing, we give two examples.",
+      "authors": [
+        "Udrea Păun"
+      ],
+      "published": "2026-11-30T14:21:09Z",
+      "updated": "2026-11-30T14:21:09Z",
+      "primary_category": "math.CO",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41266",
+      "pdf_url": "https://arxiv.org/pdf/2611.41266",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41258",
+      "title": "Volume asymptotics of Schatten ball intersection and difference",
+      "abstract": "We establish the first order high dimensional asymptotics for the volumes of intersection and difference of the Schatten p-ball and q-ball, quantifying the 0-1 law obtained by Kabluchko, Prochno, and Thäle in 2020. The analogous question for classical \\ell_p^n balls was originally asked by Milman and was considered by Schechtman and Zinn in 1990. At the technical level, our approach to difference volumes can be applied to improve the large deviation principle of empirical measure moment of beta-ensembles due to Augeri in 2018 from even integer monomial potential with convex perturbation to any continuous potential equivalent to power function at infinity. Our solution to the noncommutative problem relies primarily on logarithmic potential theory.",
+      "authors": [
+        "Siyu Wang",
+        "Qiang Zeng"
+      ],
+      "published": "2026-11-30T14:18:45Z",
+      "updated": "2026-11-30T14:18:45Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41258",
+      "pdf_url": "https://arxiv.org/pdf/2611.41258",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41242",
+      "title": "Lower tail large deviations of the extreme eigenvalue of beta-ensembles",
+      "abstract": "We consider large deviations of beta-ensembles and Coulomb gases. We start with a general large deviation principle for the empirical spectral measure when the external potential is defined on a closed subset of the whole space. This result covers in particular some `corner cases' overlooked in the mathematical literature and allows us to derive precise rate functions for the lower tail large deviation probabilities of the largest eigenvalue of beta-ensembles and that of the spectral radius of Coulomb gases. Then we provide a unified mathematical treatment for the lower tail large deviations of the largest eigenvalue of the Hermite, Laguerre, and Jacobi ensembles that have appeared in the physics literature. Although our focus is on the lower tail probabilities, we also prove complementary results for the upper tail. Our approach relies primarily on logarithmic potential theory.",
+      "authors": [
+        "Siyu Wang",
+        "Qiang Zeng"
+      ],
+      "published": "2026-11-30T14:10:06Z",
+      "updated": "2026-11-30T14:10:06Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41242",
+      "pdf_url": "https://arxiv.org/pdf/2611.41242",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41211",
+      "title": "A simple proof of the Slicing Theorem via Gaussian transport",
+      "abstract": "We give a simple short proof of Bourgain's Slicing Problem, resolved by Klartag and Lehec, by using optimal transport from the Gaussian measure. Our argument yields the (non-sharp) explicit bound $L_μ< 1$ for the isotropic constant of any even log-concave measure $μ$, and $L_K < \\sqrt{2}/e$ for any convex body $K$. The proof is entirely self-contained, and does not use any tools from asymptotic geometric analysis such as (reverse) Blaschke-Santaló, (reverse) Brunn-Minkowski, the equivalence to small-ball estimates, a reduction from Thin-Shell, nor the existence of the moment map, Eldan's Stochastic Localization or Klartag's refined Lichnerowicz estimate. The idea is the same recurring theme as in the recent proofs of the sharp thin-shell estimate and the log-Brunn-Minkowski conjecture - all the information is already contained in the second derivative of the change-of-variables formula of optimal transport. While the resolutions of the latter two problems used the moment-map method, the idea to use a source Gaussian measure is borrowed from OpenAI's recent solution of the strong Slicing Problem, which is based on much more convoluted arguments and computations.",
+      "authors": [
+        "Christian Kipp",
+        "Emanuel Milman"
+      ],
+      "published": "2026-11-30T13:52:32Z",
+      "updated": "2026-11-30T13:52:32Z",
+      "primary_category": "math.FA",
+      "categories": [
+        "math.FA",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41211",
+      "pdf_url": "https://arxiv.org/pdf/2611.41211",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41130",
+      "title": "Global well-posedness and backward uniqueness of stochastic 3D Burgers equation with randomized $\\mathbb L^2$ initial data",
+      "abstract": "Global well-posedness for 3D deterministic Burgers equation with $\\mathbb{L}^{2}(\\mathbb{T}^{3};\\mathbb{R}^{3})$-valued initial data is unknown. Here, by a suitable randomization for the initial data, we prove almost-sure global existence and pathwise uniqueness for the stochastic 3D Burgers equation with the randomization of each fixed deterministic initial data in $\\mathbb{L}^{2}(\\mathbb{T}^{3};\\mathbb{R}^{3})$. Furthermore, we establish the backward uniqueness for the stochastic 3D Burgers equation.",
+      "authors": [
+        "Zdzisław Brzeźniak",
+        "Zhao Dong",
+        "Shijia Zhang",
+        "Guoli Zhou"
+      ],
+      "published": "2026-11-30T13:05:57Z",
+      "updated": "2026-11-30T13:05:57Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41130",
+      "pdf_url": "https://arxiv.org/pdf/2611.41130",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41126",
+      "title": "Extreme Value Theory for discrete time samplings of weakly dissipative SDEs by classical operator perturbation theory",
+      "abstract": "We establish an extreme value law for discrete-time observations of stochastic differential equations (SDEs) on $\\mathbb{R}^d$ driven by additive Brownian noise. We consider bounded, globally Lipschitz drifts satisfying $\\langle b(x),x\\rangle\\leq-κ|x|$ outside a bounded region, with $κ>0$. For stationary initial data and any fixed sampling interval $h>0$, we prove that the probability of avoiding a shrinking target ball $B_n$ during the first $n$ observations converges to $e^{-τ}$ whenever $nμ(B_n)\\toτ>0$, where $μ$ is the invariant probability measure. Equivalently, logarithmic distance observables satisfy an extreme value law with extremal index one. Our approach exploits the smoothing action of the noise to apply classical spectral perturbation theory on a Banach space of continuously differentiable densities with exponentially weighted integrability. On this space, the unperturbed transfer operator has a spectral gap, and the killed transfer operators, which remove mass in the target before evolving the remaining density, form a continuously differentiable family in operator norm when parameterized by target volume. An exponential Lyapunov estimate and bounds on the transition density and its spatial derivatives provide the required spectral and regularity properties. The extreme value law follows from the resulting first-order expansion of the leading eigenvalue.",
+      "authors": [
+        "Antonio Marinucci",
+        "Stefano Galatolo"
+      ],
+      "published": "2026-11-30T13:04:13Z",
+      "updated": "2026-11-30T13:04:13Z",
+      "primary_category": "math.DS",
+      "categories": [
+        "math.DS",
+        "math-ph",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41126",
+      "pdf_url": "https://arxiv.org/pdf/2611.41126",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41098",
+      "title": "Covariance Structures and Transport Regimes in Stochastic Convection",
+      "abstract": "We study the scaling of the Nusselt number Nu in wall-bounded thermal convection at infinite Prandtl number from a new, physically motivated point of view. Within a stochastic framework, instead of forcing the system externally, we model the internal temperature fluctuations by a noise that is white in time and coloured in space: these fluctuations drive the velocity field through the Stokes equations, and the resulting velocity field transports the temperature. The noise is therefore not an external perturbation, but a parametrisation of the turbulent fluctuations of the system itself, in the spirit of decoupling approaches to turbulent transport. Within this model, we identify conditions on the spatial covariance $q_S$ of the fluctuations under which the two prominent scaling laws are recovered: if the horizontal correlation length is of order one up to the plates, we obtain the Kraichnan-Spiegel bound $Nu \\lesssim Ra^{1/2}$; if, instead, the fluctuations have a boundary layer of thickness $η$, possibly depending on $Ra$, in which the correlation length shrinks to zero at the plates, we obtain $Nu \\lesssim Ra^{1/3}+(Ra\\,η)^{1/2}$; in particular, the Malkus scaling $Ra^{1/3}$ holds as soon as this boundary layer is no thicker than the thermal one, $η\\lesssim Ra^{-1/3}$. All bounds are uniform in the aspect ratio. The proof combines sharp estimates on the explicit half-space kernel with an energy estimate for the correction induced by the upper plate.",
+      "authors": [
+        "Franco Flandoli",
+        "Theresa Lange",
+        "Camilla Nobili"
+      ],
+      "published": "2026-11-30T12:53:20Z",
+      "updated": "2026-11-30T12:53:20Z",
+      "primary_category": "math.AP",
+      "categories": [
+        "math.AP",
+        "math-ph",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41098",
+      "pdf_url": "https://arxiv.org/pdf/2611.41098",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41087",
+      "title": "Large Powers of Ginibre Matrices: Singular-Value Statistics via Eigenvalue Traces",
+      "abstract": "Repeated multiplication by a single nonnormal $n\\times n$ matrix $\\mathbf W$ governs many recurrent systems, including recurrent neural networks, state-space models, and linear dynamical systems. Signal amplification and stability in such systems depend on the singular values of the powers $\\mathbf{W}^k$, yet theory for singular values of large powers of random matrices remains comparatively sparse. We study the average squared singular value $Z_{k,n} = \\frac1n\\sum_{j=1}^n s_j(\\mathbf{W}^k)^2$ for normalized complex Ginibre $\\mathbf W$ when $k=k(n)$ grows with the dimension $n$. This joint limit lies between two classical asymptotic settings: fixed $n$ and growing $k$, common in dynamical systems, and fixed $k$ with growing $n$, common in random matrix theory. Although $Z_{k,n}$ has no evident samplewise relation to the eigenvalues of $\\mathbf W$, we show that its moments of every fixed order $p\\in\\mathbb N$ are comparable to those of the eigenvalue-trace statistic $Y_{k+1,n}=(k+1)^{-1}|\\operatorname{tr}|(\\mathbf{W}^{k+1})|^2$. The resulting joint $(n,k)$-asymptotics reveal distinct scales for mean amplification and relative fluctuations of $Z_{k,n}$. The mean $\\mathbb{E}[Z_{k,n}]$ first departs from the classical fixed-$k$, large-$n$ prediction when the power scales as $k\\asymp\\sqrt n$. On the other hand, for each fixed integer $p\\geq2$, the excess moment $\\mathbb{E}[Z^p_{k,n}]/\\mathbb{E}^p[Z_{k,n}] -1 $ becomes order one only when $k^2=\\frac n p (\\log n-\\log\\log n+O(1))$. In particular, when $\\sqrt n\\ll k\\ll\\sqrt{n\\log n}$, the mean diverges while relative fluctuations vanish: $Z_{k,n}/\\mathbb{E} Z_{k,n}\\to1$ in $L^p$ for every fixed $p\\geq2$.",
+      "authors": [
+        "Mariia Seleznova",
+        "Nina Dörnemann"
+      ],
+      "published": "2026-11-30T12:49:02Z",
+      "updated": "2026-11-30T12:49:02Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "cs.LG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41087",
+      "pdf_url": "https://arxiv.org/pdf/2611.41087",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.41035",
+      "title": "Hot Spots on Simply Connected Lipschitz Domains",
+      "abstract": "Using the smooth-domain theorem of OpenAI (see also \\cite{BanuelosSmooth2026}) we prove strict boundary attainment of the extrema of every first positive Neumann eigenfunction on a bounded simply connected planar Lipschitz domain. No simplicity assumption is imposed. The proof selects a prescribed eigendirection by a thin-strip perturbation and then uses conformal exhaustion and a critical-set argument. We also give polygonal simplifications and explicit nonconvex starlike example",
+      "authors": [
+        "Rodrigo Bañuelos"
+      ],
+      "published": "2026-11-30T12:26:08Z",
+      "updated": "2026-11-30T12:26:08Z",
+      "primary_category": "math.AP",
+      "categories": [
+        "math.AP",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.41035",
+      "pdf_url": "https://arxiv.org/pdf/2611.41035",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40994",
+      "title": "A subharmonicity principle with applications to product inequalities",
+      "abstract": "This paper establishes a subharmonicity principle with a probabilistic formulation in terms of commuting Markov operators and hitting times. The resulting monotonicity of conditional product moments yields a proof of the real Wishart product inequality conjecture in arbitrary dimension, as well as product inequalities for complex and quaternionic Gaussian and Wishart distributions. Further functional product inequalities and non-Gaussian extensions are also obtained.",
+      "authors": [
+        "Haoming Wang"
+      ],
+      "published": "2026-11-30T12:04:55Z",
+      "updated": "2026-11-30T12:04:55Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.CA"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40994",
+      "pdf_url": "https://arxiv.org/pdf/2611.40994",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40872",
+      "title": "Non-Hermitian Random Matrices: Study of Beta-Ensembles and Symmetry Classes",
+      "abstract": "This doctoral thesis studies non-Hermitian random matrices with complex eigenvalues in a plenty of situations. We start with a review on Hermitian matrices, and discuss relations to the Dyson gas with inverse temperature $β>0$ as well as techniques used in the literature. We use this insight to study a tridiagonal matrix-valued process with stochastic resetting for arbitrary Dyson index $β$. Afterwards, we turn to non-Hermitian matrices. We discuss the difficulties of the construction of a Coulomb gas model in two dimensions compared to the situation for Hermitian matrices. We strengthen the importance of the random matrix model in demand by presenting a novel application onto the study of the distribution of nests of birds of prey in the Teutoburger Wald. Next, we define and analyse three non-Hermitian tridiagonal matrices such that we find a Coulomb-type interaction of the eigenvalues, plus additional terms. Among all 38 non-Hermitian symmetry classes it is conjectured that only three kinds of universal bulk statistics exist, which can be simplest represented by the classes A (complex Ginibre), AI$^\\dagger$ (complex symmetric) and AII$^\\dagger$ (complex self-dual). We find numerically an effective description of classes AI$^\\dagger$ as a two-dimensional Coulomb gas at $β= 1.4$ and AII$^\\dagger$ at $β=2.6$ due to comparison of (next-to-)nearest-neighbour spacing. As an alternative (numerical) tool for the study of the universal statistics, we discuss the complex spacing ratio and investigate the three classes in the bulk and at the edge of the spectrum. Additionally, we study the characteristic polynomials of those classes analytically and find distinct behaviour. We present the model of a quantum spin chain with dissipative disorder as one application of the non-Hermitian random matrix statistics.",
+      "authors": [
+        "Patricia Päßler"
+      ],
+      "published": "2026-11-30T10:25:44Z",
+      "updated": "2026-11-30T10:25:44Z",
+      "primary_category": "cond-mat.stat-mech",
+      "categories": [
+        "cond-mat.stat-mech",
+        "math-ph",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40872",
+      "pdf_url": "https://arxiv.org/pdf/2611.40872",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40764",
+      "title": "Viscosity solutions of systems of second-order integral-partial differential equations with nonlinear jump terms without monotonicity conditions under infinite L{é}vy measures",
+      "abstract": "This paper studies viscosity solutions of a system of second-order integral-partial differential equations with nonlinear jump terms, in which the jump increments are first transformed by a Lipschitz continuous function and then integrated against the L{é}vy measure. In contrast to the classical setting, no monotonicity conditions are imposed on the generator with respect to the jump component, and this function is allowed to have nonmonotone components and a nonzero value at the origin. We construct a viscosity solution by means of the connection between integral-partial differential equations and backward stochastic differential equations with Poisson jumps. When the L{é}vy measure is infinite, the jump component of the associated backward stochastic differential equation cannot be represented directly in terms of the constructed solution, and this difficulty is overcome by first truncating the L{é}vy measure to a finite measure and then passing to the limit. On this basis, we introduce an auxiliary integral-partial differential equation driven by a prescribed continuous field and thereby prove the existence and uniqueness of viscosity solutions to the original system. This result extends the known one for linear jump terms to the case of nonlinear jump terms. Specific types of these equations are the Hamilton-Jacobi-Bellman equations satisfied by value functions of firms which face Poisson shocks in an asymmetric manner.",
+      "authors": [
+        "Said Hamadène",
+        "Hongyu Shi",
+        "Zhen Wu"
+      ],
+      "published": "2026-11-30T09:28:55Z",
+      "updated": "2026-11-30T09:28:55Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40764",
+      "pdf_url": "https://arxiv.org/pdf/2611.40764",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40727",
+      "title": "Metropolis Adjusted Implicit Midpoint Langevin Algorithm: A fully implicit ergodic MCMC method",
+      "abstract": "We study the implicit midpoint Langevin algorithm (IMLA) and its Metropolis-adjusted variant (MAIMLA) for sampling probability distributions, possibly with non-Gaussian tails. The Metropolis--Hastings acceptance rate formula for the implicit midpoint proposal does not require the computation of determinants. We establish geometric ergodicity of IMLA under dissipativity and polynomial growth conditions on the gradient; the hypotheses accommodate potentials with superlinearly growing gradients. For MAIMLA, we prove geometric ergodicity for convex potentials in two settings. The first corresponds to superlinear gradients with radially symmetric leading-order behaviour; this includes targets for which MALA is not geometrically ergodic. The second deals with globally Lipschitz gradients with a suitable decay condition on the third derivatives of the potential. We also derive high-dimensional optimal-scaling limits for MAIMLA on targets that are products of independent copies, both for identically distributed and scaled factors. A number of numerical experiments illustrate the improved sampling efficiency of MAIMLA over MALA in some settings.",
+      "authors": [
+        "Paul Dobson",
+        "Antony Harrison",
+        "Tereza Klatzer",
+        "Gareth O. Roberts",
+        "Jesus María Sanz-Serna",
+        "Konstantinos C. Zygalakis"
+      ],
+      "published": "2026-11-30T09:06:30Z",
+      "updated": "2026-11-30T09:06:30Z",
+      "primary_category": "math.NA",
+      "categories": [
+        "math.NA",
+        "math.PR",
+        "stat.ME"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40727",
+      "pdf_url": "https://arxiv.org/pdf/2611.40727",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40635",
+      "title": "On integral equations in the ruin theory with risky investments",
+      "abstract": "We consider the ruin problem for an insurance company investing in a risky asset with the price given by a geometric Brownian motion and with the business process evolving as a Lévy process with one-sided jumps and having trajectories of bounded variation. We consider the cases of non-life insurance and annuity payments and find, under rather mild assumptions on the Lévy measure, the exact asymptotics of the ruin probabilities when the initial capital tends to infinity. Our note is complementary to the recent papers by Promyslov and Antipov--Kabanov, where the business processes were modeled by compound Poisson processes with drift. The arguments use the approach based on a verification theorem.",
+      "authors": [
+        "Viktor Antipov",
+        "Yuri Kabanov"
+      ],
+      "published": "2026-11-30T08:01:17Z",
+      "updated": "2026-11-30T08:01:17Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "q-fin.MF"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40635",
+      "pdf_url": "https://arxiv.org/pdf/2611.40635",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40613",
+      "title": "On the stochastic thermomechanical Cucker-Smale model with structure preserving noises",
+      "abstract": "We construct a stochastic thermomechanical Cucker-Smale model from the entropy-based exchange structure of multivelocity, multitemperature gas mixtures. Noise acts on pairwise exchanges of momentum and total energy, preserving both conservation laws pathwise. For a prescribed Onsager mobility and reference measure, requiring reversibility of the Einstein distribution determines the noise covariance. With constant coefficients and connected exchange graphs, we establish a sharp necessary and sufficient condition for strictly positive constituent temperatures, expressed through the heat capacities of a coarse-graining cell. If it fails, at least one temperature reaches zero in finite time almost surely. In the positive regime, the Einstein distribution is the unique reversible equilibrium and relaxation is exponential, with a rate bound independent of the noise scale. The linearised stochastic and deterministic systems share the same relaxation rates, whose inverses are the classical momentum and thermal relaxation times for binary mixtures. We also prove Galilean covariance and identify the resulting correlation between momentum and energy fluctuations in moving frames.",
+      "authors": [
+        "Seung-Yeal Ha",
+        "Ruimeng Hu",
+        "Tommaso Ruggeri",
+        "Xu Yang"
+      ],
+      "published": "2026-11-30T07:40:48Z",
+      "updated": "2026-11-30T07:40:48Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40613",
+      "pdf_url": "https://arxiv.org/pdf/2611.40613",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40559",
+      "title": "Optimal $\\ell_p$ Row Sparsification",
+      "abstract": "Let $S_p(r,ε)$ be the worst-case number of reweighted original rows needed to preserve $\\|Ax\\|_p^p$ within a factor $1\\pmε$ for every query $x$ on a rank-$r$ matrix $A$. Write $L:=\\log(2/ε)$ and take $0<ε\\le1/2$. We obtain optimal $S_p(r, ε)$ up to constant, in several regimes. - For each fixed $0<p<2$, we prove the tight bound $S_p(r,ε)=Θ_{p,a}(r/ε^2)$ throughout polynomial accuracy $r^{-a}\\leε\\le1/2$ for every fixed $a>0$. - For even $p$ the bounds match over the full accuracy range. At $p=2$ the classical count is $Θ(\\min\\{r/ε^2,r^2\\})$. For each fixed even integer $p\\ge4$, we prove $S_p(r,ε)=Θ_p(\\min \\{ ε^{-2} r^{p/2}, ε^{-1} r^{(p+1)/2} ,r^p \\})$. - For each fixed $p>0$ outside the even integers and sufficiently large $r$, the tight bound at very high accuracy $L\\ge C_p r\\log(2r)$ is $ S_p(r,ε)=Θ_p( (ε^{-2}r^{1/2-p}\\log(2r))^{(r-1)/(r+2p)}) $. We further provide some improved upper bound results on row count. For $1\\leq p<2$ we prove an $O(r/ε^2)$ upper bound, recovering that of Reis--Rothvoss at $p=1$ and removing a factor of $\\log(2r)$ for $1<p<2$. For $0<p<1$ we show $O(ε^{-2}r\\min\\{1/p,\\log(2r)\\})$ rows suffice. For any non-even $p>2$ and $L\\leq c_pr$, we show that the count is $r^{p/2}/ε^2$ up to polylogarithmic factors in $r, 1/ε$.",
+      "authors": [
+        "Zhao Song",
+        "Lichen Zhang"
+      ],
+      "published": "2026-11-30T06:41:08Z",
+      "updated": "2026-11-30T06:41:08Z",
+      "primary_category": "math.MG",
+      "categories": [
+        "math.MG",
+        "cs.DS",
+        "math.FA",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40559",
+      "pdf_url": "https://arxiv.org/pdf/2611.40559",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40552",
+      "title": "Fluctuations in uniform one-dimensional tropical sandpile",
+      "abstract": "The primary study object of this note is fluctuations in a uniformly perturbed tropical sandpile on a segment. As the number of perturbations tends to infinity, the centered odometer, normalized by the square root of their number, has as its limit a Gaussian field with an explicitly computed covariance. By an elementary analytic derivation supported numerically, this covariance is a two-variable piecewise quartic function on the square, cubic in each of the variables, failing to be smooth along the diagonal. Seen as a kernel of an integral operator, it is interpreted as the Green function for a fourth-order linear differential equation describing the vertical deflection of an Euler-Bernoulli prismatic slender beam under a given transverse load.",
+      "authors": [
+        "Mikhail Shkolnikov",
+        "Alexander Varypaev"
+      ],
+      "published": "2026-11-30T06:33:10Z",
+      "updated": "2026-11-30T06:33:10Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math-ph",
+        "math.AP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40552",
+      "pdf_url": "https://arxiv.org/pdf/2611.40552",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40540",
+      "title": "Greedy Spatial Matching Creates Supply Deserts",
+      "abstract": "We study the performance of Greedy, a widely used matching algorithm, in the classical fully dynamic spatial matching model. There are $m$ supply units on a circle of unit circumference, and demands arrive sequentially at independent, uniformly distributed locations. Greedy matches each arriving demand to its nearest available supply unit. The matched supply unit then leaves the system and is replaced by a new supply unit at an independent uniform location. Despite the simplicity of both the model and the algorithm, the steady-state performance of Greedy has remained open. Existing results in the literature give reason to expect this distance to be of order $\\operatorname{polylog}(m)/m$. We establish a surprisingly different result: in steady state, the matching distance of a random demand exceeds $m^{-1+η}$ for some constant $η>0$ with probability approaching one as $m\\to\\infty$. Thus, Greedy performs polynomially worse than previously anticipated. Interestingly, a directional nudge toward the nearest clockwise supply, applied to even a vanishing fraction of arrivals, suffices to restore the $\\operatorname{polylog}(m)/m$ scaling. We conduct extensive numerical experiments to complement our theoretical findings. Our results reveal the substantial long-run inefficiency of Greedy matching and how little intervention is needed to overcome it.",
+      "authors": [
+        "Yilun Chen",
+        "Pengyu Qian"
+      ],
+      "published": "2026-11-30T06:21:23Z",
+      "updated": "2026-11-30T06:21:23Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "cs.DS",
+        "econ.TH",
+        "math.OC"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40540",
+      "pdf_url": "https://arxiv.org/pdf/2611.40540",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40529",
+      "title": "Metastability for Diffusions Driven by Metric Projections onto Disjoint Convex Sets",
+      "abstract": "Let $C$ be a finite union of disjoint compact convex sets in $\\R^d$. We study the diffusion whose drift pulls the state towards its nearest point in $C$, with noise intensity $T$, as $T\\to0$ and as time grows. Let $δ_i$ be the distance from $C_i$ to the nearest other component. The exit time from the basin of $C_i$ is $\\exp((δ_i^2/8+o(1))/T)$ in probability. Up to times $\\exp(c/T)$ with $c<\\min_iδ_i^2/8$, the basin weights are frozen and inside each basin the state behaves as for a single convex set. After a time $\\exp(c/T)$, with an explicit $c$, the law of the state is close to the Gibbs state in total variation. For two and three components any $c$ larger than the largest $δ_i^2/8$ works. For two components this is sharp. At zero temperature the Gibbs state charges only the components of largest dimension, in proportion to their volumes. In the associated control problem, the two limits of the value function commute for every bounded Lipschitz terminal cost exactly when $C$ is convex. The proofs use results of a companion paper.",
+      "authors": [
+        "Narayana Darapaneni"
+      ],
+      "published": "2026-11-30T06:09:52Z",
+      "updated": "2026-11-30T06:09:52Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.FA"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40529",
+      "pdf_url": "https://arxiv.org/pdf/2611.40529",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40512",
+      "title": "The random $k$-SAT threshold is at most the survey propagation prediction",
+      "abstract": "We prove that the random $3$-SAT threshold is at most $4.26678429403$. More generally, we prove that for every $k\\ge3$, the random $k$-SAT threshold is at most the value predicted by Survey Propagation. For all $k\\ge 3$ and $b \\ge 2$, we show how to compute an interval of width $10^{-b}$ containing this value in $O(k^2b^{10})$ bit operations.",
+      "authors": [
+        "Dimitris Achlioptas",
+        "Fedor Vorobyev"
+      ],
+      "published": "2026-11-30T05:56:43Z",
+      "updated": "2026-11-30T05:56:43Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "cs.DM",
+        "math-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40512",
+      "pdf_url": "https://arxiv.org/pdf/2611.40512",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40466",
+      "title": "Large deviation principle for occupation measures of the 2D stochastic Boussinesq equations with highly degenerate noise",
+      "abstract": "We study large deviations for occupation measures of the two-dimensional stochastic Boussinesq equations on the torus, driven by additive white noise acting only on four Fourier modes of the temperature equation. First, we establish a multiplicative ergodic theorem for Feynman-Kac semigroups with bounded continuously differentiable potentials having bounded derivatives. The proof combines weighted energy estimates and approximate controllability with a uniform Feller estimate. For the latter, conditional Malliavin estimates give residual decay sufficient to offset the growth of the Feynman-Kac weights. Next, we prove a large deviation principle for occupation measures in the weak topology, uniformly over initial distributions with a common exponential moment bound, using pressure convergence, exponential tightness and uniqueness of equilibrium states for smooth potentials. In particular, the good rate function vanishes only at the unique invariant measure. Finally, a Wiener small-ball argument gives a probability measure with finite, strictly positive rate supported in each closed ball centered at the origin with radius in $(0,1]$.",
+      "authors": [
+        "Xue Wang",
+        "Jianhua Huang",
+        "Jiangwei Zhang"
+      ],
+      "published": "2026-11-30T05:21:33Z",
+      "updated": "2026-11-30T05:21:33Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40466",
+      "pdf_url": "https://arxiv.org/pdf/2611.40466",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40367",
+      "title": "Absolute monotonicity of Topsøe's entropy ratio",
+      "abstract": "For $p\\in(0,1)$, let $H(p):=-p\\ln p-(1-p)\\ln(1-p)$ and consider Topsøe's entropy ratio $$ R(p):=\\frac{\\ln\\bigl(H(p)/\\ln 2\\bigr)}{\\ln\\bigl(4p(1-p)\\bigr)}, $$ with $R(1/2)$ interpreted by continuity. We show that all coefficients in the even-power expansion of $R(p)$ about its symmetry point $p=1/2$ are strictly positive. This implies the absolute monotonicity of $R(p)$ in the variable $x=1-2p\\in[0,1)$, as well as Topsøe's conjectured convexity of $R$. The proof is an elementary alternative to van de Graaf's recent proof of a strengthening of Topsøe's conjecture using a Pick-function representation.",
+      "authors": [
+        "Iosif Pinelis"
+      ],
+      "published": "2026-11-30T03:56:19Z",
+      "updated": "2026-11-30T03:56:19Z",
+      "primary_category": "cs.IT",
+      "categories": [
+        "cs.IT",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40367",
+      "pdf_url": "https://arxiv.org/pdf/2611.40367",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40263",
+      "title": "Asymptotic Variance and Quantitative Central Limit Theorem for Underdamped Langevin Dynamics on Riemannian Manifolds",
+      "abstract": "For the underdamped Langevin dynamics with the damping rate $γ$ on a complete Riemannian manifold, we study the convergence of the time averages of test functions of the position. We assume a Poincaré inequality with the constant $m$ and a lower bound $-K$ of the sum of the Ricci curvature and the Hessian of the potential, and we prove the following results. First, the semigroup decays in $L^2$ with a rate $λ$, which satisfies \\begin{equation*} λ\\geqslant \\frac{mγ}{γ^2 + 2 \\sqrt{\\frac{\\sqrt5 - 1}{2}} γ\\sqrt m + \\frac{3 + \\sqrt5}{2} m + K}. \\end{equation*} Second, we define the normalized variance $\\mathbb V(γ)$ as the largest ratio of the asymptotic variance to the variance of the test function. The normalized variance bounds the mean-square error of the time averages, and we bound $\\mathbb V(γ)$ from below and from above. Third, the mixing time $t_{\\mathrm{mix}}(γ)$ of the dynamics is equivalent to $\\mathbb V(γ) + γ^{-1}$ up to universal constants. Finally, we establish a quantitative central limit theorem: the Wasserstein-1 distance between the law of the normalized time average and its Gaussian limit decays at the rate $t^{-\\frac12}$ in the time $t$.",
+      "authors": [
+        "Xuda Ye",
+        "Yuliang Wang",
+        "Zhihan Zhang"
+      ],
+      "published": "2026-11-30T01:46:59Z",
+      "updated": "2026-11-30T01:46:59Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40263",
+      "pdf_url": "https://arxiv.org/pdf/2611.40263",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40209",
+      "title": "Diffusion limit of the 2PL model",
+      "abstract": "Item response theory specifies accuracy probabilities without a response process or timing mechanism. We show that thresholding at zero the stationary state of a diffusion with a logistic invariant distribution recovers the two-parameter logistic (2PL) probability for every starting value. A two-boundary response rule gives a logistic diffusion IRT model for accuracy and response time. Through the connection between the diffusion's forward equation and the Pöschl--Teller potential, we derive explicit exit probabilities, Laplace transforms, densities and means of first passage times, and the joint density of decision time and response. Item difficulty and discrimination have different roles from evidence thresholds and time scales. The model predicts how accuracy varies with response time above and below item difficulty. In simulations, response times improved ability estimates, and lowering the evidence threshold reduced their accuracy more than halving test length. In PISA 2018 mathematics data, the model identified different time demands for similarly difficult items, predicted withheld answers nearly as accurately as the hierarchical model, and identified where its account of accuracy and response time failed.",
+      "authors": [
+        "Sourav Majumdar",
+        "Nivedita Bhaktha"
+      ],
+      "published": "2026-11-30T00:46:59Z",
+      "updated": "2026-11-30T00:46:59Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40209",
+      "pdf_url": "https://arxiv.org/pdf/2611.40209",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40185",
+      "title": "Sampling colourings of $G(n,d/n)$ down to non-reconstruction",
+      "abstract": "A tantalising conjecture for many canonical random CSPs is that sampling solutions uniformly is as easy as finding a solution. For the search problem in particular, there has been a long line of works connecting tractability with the non-reconstruction threshold; yet, sampling algorithms that match the non-reconstruction threshold have remained elusive. We resolve this for proper colourings of $G(n,d/n)$. For all sufficiently large $d$ and any integer $q\\ge d/\\log d$, we give a randomised algorithm for sampling $q$-colourings of $G(n,d/n)$, matching the best known condition on $q$ for finding a single proper colouring. Whp over $G$, the algorithm returns a colouring in expected time at most $n^{8/5}$ whose distribution is within $n^{-ω(1)}$ in total variation of the uniform distribution over colourings of $G$. The algorithm inserts edges in a random order and repairs the colouring in a local neighbourhood utilising the tree-like structure. The main difficulty is that local repairs introduce bias and the weights correcting this bias can accumulate large fluctuations. To bound the latter, for each edge insertion we simultaneously update a ``helper'' pair of vertices to obtain an exact weighted update whose mean weight over the edges is independent of the resampling neighbourhood. To control the accumulated weight, we study the marginals at the endpoints of the inserted edge and the helper pair. Starting from Sly's non-reconstruction results, we derive higher-order moment bounds that strengthen concentration of the root marginal on Poisson trees. We then transfer these bounds to graph neighbourhoods containing polynomially many excess edges (beyond the tree) using new stability estimates. Together with partition function estimates of Bapst, Coja-Oghlan, and Efthymiou, these bounds allow us to control the accumulated weight and make the final rejection step efficient.",
+      "authors": [
+        "Andreas Galanis",
+        "Xusheng Zhang"
+      ],
+      "published": "2026-11-30T00:06:39Z",
+      "updated": "2026-11-30T00:06:39Z",
+      "primary_category": "cs.DM",
+      "categories": [
+        "cs.DM",
+        "cs.DS",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40185",
+      "pdf_url": "https://arxiv.org/pdf/2611.40185",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40129",
+      "title": "Real-rootedness of $\\sum_{k=0}^n\\binom nk^γz^k$ and $\\sum_{k=0}^{\\infty}\\frac{z^k}{(k!)^γ}$",
+      "abstract": "We prove that for every real $γ\\ge2$ and every integer $n\\ge1$, the polynomial \\[ P_{n,γ}(z)=\\sum_{k=0}^n\\binom nk^γz^k \\] has $n$ simple negative zeros. Moreover, the zeros of $P_{n,γ}$ and $P_{n+1,γ}$ strictly interlace. In contrast, for each fixed $γ\\in(0,2)\\backslash\\{1\\}$, the number of nonreal zeros of $P_{n,γ}$ tends to infinity as $n\\to\\infty$. We also show that for $γ\\ge2$, the Le Roy function \\[ \\mathcal{L}_γ(z)=\\sum_{k=0}^{\\infty} \\frac{z^k}{(k!)^γ} \\] has infinitely many zeros, all simple and negative. On the other hand, for $γ\\in(0,2)\\backslash\\{1\\}$ the function $\\mathcal{L}_γ$ has infinitely many nonreal zeros. Furthermore, we show that for a real number $s$, the sequence $(1/(k!)^s)_{k\\ge0}$ is a multiplier sequence if and only if $s\\in\\{0\\}\\cup[1,\\infty)$.",
+      "authors": [
+        "Zakhar Kabluchko",
+        "Alexander Marynych"
+      ],
+      "published": "2026-11-29T22:45:24Z",
+      "updated": "2026-11-29T22:45:24Z",
+      "primary_category": "math.CV",
+      "categories": [
+        "math.CV",
+        "math.CA",
+        "math.CO",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40129",
+      "pdf_url": "https://arxiv.org/pdf/2611.40129",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40095",
+      "title": "The Adamczak--Prochno--Strzelecka--Strzelecki conjectures",
+      "abstract": "We settle the two conjectures of Adamczak, Prochno, Strzelecka and Strzelecki concerning the expected norms of finite Gaussian matrices and the almost sure boundedness of infinite Gaussian matrices acting from $\\ell_p$ to $\\ell_q$, for all $1\\le p,q\\le\\infty$.",
+      "authors": [
+        "Daniel M. Pellegrino",
+        "Eduardo V. Teixeira"
+      ],
+      "published": "2026-11-29T22:00:30Z",
+      "updated": "2026-11-29T22:00:30Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.FA"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40095",
+      "pdf_url": "https://arxiv.org/pdf/2611.40095",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40043",
+      "title": "From Affine Transformations to Orthogonal Orbits: A Radon-CDT Metric on Affine Classes",
+      "abstract": "Normalized Radon cumulative distribution transforms (NR-CDTs) provide affine-invariant image features, but aggregation over projection directions can assign identical features to distinct affine classes. We ensure injectivity by whitening each measure and representing its Radon-CDT through its orthogonal orbit. For planar probability measures with finite second moments and positive definite covariance, we prove that these orbits characterize affine equivalence. Optimal orthogonal alignment then defines a sliced Wasserstein metric on affine classes, yielding separation margins and perturbation guarantees for finite template families. Numerical experiments demonstrate improved nearest-neighbor classification, comparable accuracy with about half as many projection angles, and accurate recovery of affine transformations.",
+      "authors": [
+        "Christos Sonis",
+        "Jonas Bresch",
+        "Gitta Kutyniok"
+      ],
+      "published": "2026-11-29T20:17:40Z",
+      "updated": "2026-11-29T20:17:40Z",
+      "primary_category": "math.OC",
+      "categories": [
+        "math.OC",
+        "math.NA",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40043",
+      "pdf_url": "https://arxiv.org/pdf/2611.40043",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.40025",
+      "title": "On the growth of Sobolev norms of solutions to linear Schrödinger equations with a random potential",
+      "abstract": "We study a linear Schrödinger equation with a random real-valued potential on $\\mathbb{T}^d$. Given an arbitrarily large fixed parameter $\\mathcal{K}$, we construct the random potential in such a way that there exists a sequence of times $(t_j)$ tending to infinity with the property that the expectation of the $H^1$ norm squared of the solution to the Schrödinger equation grows at least of the order of $t_j^{\\mathcal{K}}$. This problem was first studied by Bourgain when $d=1$, where a random potential was constructed that yields the existence of solutions with growth rate corresponding to $\\mathcal{K}=1$. Our proof is based on an iteration bound coming from a Duhamel expansion up to order two and from decomposing the solution into high and low frequencies. The terms obtained from this iteration bound are analyzed according to a \\emph{dichotomy}: either we can inductively use the growth from a term coming from the conservation of mass or we can deduce the averaged Sobolev norm growth from the growth of the error terms. By considering potentials whose frequency support grows with time in a suitable way, we are able to obtain solutions of arbitrarily large growth rate.",
+      "authors": [
+        "Amirali Hannani",
+        "Vedran Sohinger",
+        "Gigliola Staffilani"
+      ],
+      "published": "2026-11-29T19:59:50Z",
+      "updated": "2026-11-29T19:59:50Z",
+      "primary_category": "math.AP",
+      "categories": [
+        "math.AP",
+        "math-ph",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.40025",
+      "pdf_url": "https://arxiv.org/pdf/2611.40025",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39912",
+      "title": "Logarithmic variance of the number of real zeros of generalized Kac polynomials",
+      "abstract": "Let $N_n$ be the number of real zeros of the random polynomial $P_n(x)=\\sum_{j=0}^nξ_jv_jx^j$, where the random coefficients $ξ_j$ are independent, centered, with unit variance and uniformly bounded $(2+\\varepsilon_0)$-moments, and the deterministic weights satisfy $|v_j|\\asymp(1+j)^τ$ with $τ>-1/2$, uniformly in $n$ and $j$. No further regularity of the weights is assumed. We prove that $\\operatorname{Var} N_n\\asymp\\log n$. Consequently, the variance hypothesis in the central limit theorem of O.~Nguyen and Vu holds for all such weights, so $N_n$ satisfies a central limit theorem. After a reduction to Gaussian coefficients on a core region near $\\pm1$, the upper bound follows from Jensen's formula and the decorrelation of the two-point zero density at large hyperbolic distance, and the lower bound from the projection of $N_n$ onto the second Wiener chaos, tested on Mellin-modulated vectors. Using the comparison principles of Do, Nguyen, and O'Rourke, we extend the variance bounds and the central limit theorem to $\\sum_{j=0}^n(μ_j+ξ_j)v_jx^j$ with bounded $μ_j$, under suitable domination conditions on the mean.",
+      "authors": [
+        "Nhan Du Vi Nguyen"
+      ],
+      "published": "2026-11-29T17:35:15Z",
+      "updated": "2026-11-29T17:35:15Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39912",
+      "pdf_url": "https://arxiv.org/pdf/2611.39912",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39828",
+      "title": "Stationary harmonic functions on lattices are constant",
+      "abstract": "We prove that a random harmonic function on $\\mathbb Z^d$ whose law is invariant under translations is constant. The proof reduces the problem to a deterministic estimate: a harmonic function that crosses the interval $(-1,1)$ along a positive fraction of the edges of a box is exponentially large on a positive fraction of a larger box. Both results extend to periodic networks. For uniformly elliptic conductances, the theorem holds in dimension two but fails in higher dimensions, even when the conductances and the function are jointly stationary.",
+      "authors": [
+        "Ahmed Bou-Rabee"
+      ],
+      "published": "2026-11-29T16:22:54Z",
+      "updated": "2026-11-29T16:22:54Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.AP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39828",
+      "pdf_url": "https://arxiv.org/pdf/2611.39828",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39821",
+      "title": "Accumulating diffusion zeros and long-time dynamics of one-dimensional stochastic differential equations",
+      "abstract": "We study scalar Itô equations $dX_t=f(X_t)\\,dt+σ(X_t)\\,dW_t$ with locally Lipschitz coefficients whose diffusion coefficient may vanish on an arbitrary closed set. A common zero of $f$ and $σ$ is an equilibrium: it is never reached and it separates the line. A zero of $σ$ alone is a one-way gate: it is crossed at most once, in the direction of the drift. A path may cross infinitely many accumulating gates in finite time. Between consecutive equilibria, or out to $\\pm\\infty$, almost every path either converges to an outer endpoint or eventually stays in a single recurrent component. We characterize all stationary probabilities. When there is an interior diffusion zero, we also determine the weak limit of the law and the almost-sure limit of the empirical measures. We bound passage times across blocks independently of the number of zeros and give an exact mean-passage criterion for the stage between a repelling equilibrium and its first outward gate.",
+      "authors": [
+        "Tuan Anh Phan",
+        "Jinqiao Duan",
+        "Jianjun Paul Tian"
+      ],
+      "published": "2026-11-29T16:13:11Z",
+      "updated": "2026-11-29T16:13:11Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39821",
+      "pdf_url": "https://arxiv.org/pdf/2611.39821",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39797",
+      "title": "Constructing Lyapunov functions of stochastic differential equations by solving the Feynman--Kac equation",
+      "abstract": "The Lyapunov function, which is often constructed on an ad hoc basis, plays a central role in proving the stochastic stability of stochastic differential equations (SDEs). In this paper, we present a systematic approach for constructing the Lyapunov function for a class of \"driving--driven\" SDEs. By assuming that the Lyapunov function has a product form, we show that the prefactor function associated with the driving variables must satisfy a Feynman--Kac equation. We establish sufficient conditions under which this equation has a strictly positive solution and construct the Lyapunov function based on it. We discuss several special cases in which these conditions can be relaxed. In addition, we solve the Feynman-Kac equation numerically, integrating its probabilistic representation with a deep learning approach. We develop a neural network solver for high-dimensional Feynman--Kac equations and demonstrate its effectiveness through numerical experiments.",
+      "authors": [
+        "Weiqi Chu",
+        "Ning Jiang",
+        "Yao Li"
+      ],
+      "published": "2026-11-29T15:52:44Z",
+      "updated": "2026-11-29T15:52:44Z",
+      "primary_category": "math.DS",
+      "categories": [
+        "math.DS",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39797",
+      "pdf_url": "https://arxiv.org/pdf/2611.39797",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39677",
+      "title": "Algorithmic Stability I: Concentration in Hilbert Space",
+      "abstract": "We study concentration for sums of $n$ dependent random variables taking values in a separable Hilbert space and constructed from independent observations. Under two conditional centering conditions, we show that the $L_p$ norm of their sum is bounded by $15p\\|Ω\\|_F$ for every $p\\ge2$, where $Ω$ is the matrix of coordinate sensitivities. We establish lower bounds matching this estimate up to universal constants for every sensitivity matrix at $p=2$ and for uniform sensitivities throughout $2\\le p\\le n$. For deterministic uniformly stable algorithms with bounded losses, we establish matching moment and tail bounds. We derive generalization bounds for losses and gradients that remove the factor $\\log n$ from the stability term of previous bounds and replace population second moments by variances in the sampling term. For randomized algorithms under mean square uniform stability, the same improvements hold for the conditional root mean square of the generalization gap, with high probability over the training sample. For Lipschitz losses, we remove the factor $\\log n$ from existing excess-risk bounds for approximate strongly convex empirical minimization and extend these bounds to empirical quadratic growth relative to the minimizer set, without assuming stability of the selected minimizers. Separately, under empirical Polyak--Łojasiewicz conditions, we establish bounds for all smooth empirical minimizers without requiring population strong convexity, population gradient domination, or stability of the selected minimizers. These bounds yield an excess-risk rate of $O(1/n^2)$ at fixed confidence in the low-noise regime.",
+      "authors": [
+        "Thanh Nguyen-Cung",
+        "Binh T. Nguyen"
+      ],
+      "published": "2026-11-29T13:49:34Z",
+      "updated": "2026-11-29T13:49:34Z",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.FA",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39677",
+      "pdf_url": "https://arxiv.org/pdf/2611.39677",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39589",
+      "title": "From non-Markovian random flights and non-local linear Boltzmann equations to anomalous diffusion",
+      "abstract": "This paper deals with two models of random flights in $\\mathbb{R}^d \\times \\mathcal{S}^{d-1}$ exhibiting non-Markovian features. Both of them are governed by non-local counterparts of the linear Boltzmann equation; emphasis is placed on their hydrodynamic limits. The first model falls in the class of semi-Markov random flights; in [RT23] the authors prove that if the distribution of the flight times lies in the domain of attraction of a stable law, the hydrodynamic limit yields a superdiffusion with ballistic behaviour. A unique characterization is given of such flight times; this result is of independent interest in theory of semi-Markov processes. We prove that the law of such limiting anomalous diffusion solves $\\int_{\\mathcal{S}^{d-1}} \\left( \\left( \\partial_t + cv \\cdot \\nabla_x \\right)^αρ(x,t) - \\frac{t^{-α}}{Γ(1-α)}\\, δ_0(x - cvt) \\right) μ(dv) = 0$. The second model yields, instead, a subdiffusion; Hilbert expansion techniques are used to recover the well-known fractional heat equation $\\partial_t^αρ(x,t) = Δρ(x,t)$ and its kinetic derivation as low-density limit of a Lorentz-type model is proved.",
+      "authors": [
+        "Lorenzo Facciaroni"
+      ],
+      "published": "2026-11-29T11:58:45Z",
+      "updated": "2026-11-29T11:58:45Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39589",
+      "pdf_url": "https://arxiv.org/pdf/2611.39589",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39565",
+      "title": "Cutoff for the random transposition-3-cycle shuffle",
+      "abstract": "In this paper, we introduce a new card-shuffling model called the random transposition-3-cycle shuffle, which is a modification of the random transposition shuffle. At each step, three positions $i$, $j$, and $k$ are chosen independently and uniformly at random from $\\{1,2,\\ldots,n\\}$. If $i$, $j$, and $k$ are all distinct, the three cards at these positions are rearranged so that none of them remains in its original position. There are exactly two such rearrangements, corresponding to the two possible 3-cycles, each of which is chosen with equal probability. If exactly two of $i$, $j$, and $k$ coincide, the cards at the two distinct positions are swapped, corresponding to a transposition. If $i=j=k$, no change is made. We prove that this shuffle exhibits cutoff at time $\\frac13 n\\log n$ with a window of order $n$ and explicitly determine its limit profile. Furthermore, we establish cutoff and determine the limit profile for a biased version of the shuffle, in which the relative probabilities of transpositions and 3-cycles are varied.",
+      "authors": [
+        "Soma Ishikawa"
+      ],
+      "published": "2026-11-29T11:30:42Z",
+      "updated": "2026-11-29T11:30:42Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39565",
+      "pdf_url": "https://arxiv.org/pdf/2611.39565",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39500",
+      "title": "Probabilistic Weak Contraposition",
+      "abstract": "We study Weak Contraposition in a probabilistic framework. While Contraposition is not valid in nonmonotonic reasoning and probability logic, Weak Contraposition preserves nonmonotonicity and provides a more plausible inference pattern. Using a coherence-based approach to probability, we provide a probabilistic semantics for Weak Contraposition and derive probability propagation rules for the conclusion given the premises. We study both precise and interval-valued probability assessments and consider cases with and without background knowledge. We also extend the framework to iterated conditionals using conditional random quantities and coherent previsions.",
+      "authors": [
+        "Lydia Castronovo",
+        "Niki Pfeifer",
+        "Giuseppe Sanfilippo"
+      ],
+      "published": "2026-11-29T09:52:11Z",
+      "updated": "2026-11-29T09:52:11Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "math.LO",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39500",
+      "pdf_url": "https://arxiv.org/pdf/2611.39500",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39476",
+      "title": "Inference in High-Dimensional Time Series Regression Models",
+      "abstract": "High-dimensional regression with temporally dependent observations arises in a variety of applications. While the sparse setting has been extensively studied, the dense-signal regime remains comparatively poorly understood. We study ridge regression under a row-dependent design in which different groups of covariates evolve according to distinct autoregressive processes, allowing the number of features and the sample size to grow at comparable rates without imposing sparsity on the underlying signal. Using tools from random matrix theory, we derive a precise characterization of the asymptotic estimation risk. We then address the bias induced by ridge regularization by constructing a debiased estimator and establishing its joint asymptotic normality for any fixed collection of coordinates. We characterize the corresponding limiting variances and estimate them through joint estimation of the blockwise signal energies and the observation-noise variance, thereby enabling valid statistical inference. Furthermore, we establish a correspondence between our deterministic-equivalent equations and the Bayesian fixed-point equations under a Gaussian prior, providing a direct proof of the Gaussian specialization of a previously conjectured MMSE formula. Our results thus provide a frequentist counterpart to recent Bayesian and information-theoretic analyses of the same model and extend the proportional asymptotic theory of regularized regression beyond row-independent designs.",
+      "authors": [
+        "Samriddha Lahiry",
+        "Daria Tieplova"
+      ],
+      "published": "2026-11-29T09:15:48Z",
+      "updated": "2026-11-29T09:15:48Z",
+      "primary_category": "math.ST",
+      "categories": [
+        "math.ST",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39476",
+      "pdf_url": "https://arxiv.org/pdf/2611.39476",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39428",
+      "title": "Failure of quasi-infinite divisibility for modified Riemann zeta distributions",
+      "abstract": "We prove that, for every $0<θ<1$, the normalized Riemann zeta function $t\\mapstoζ(θ-it)/ζ(θ)$ is not a quotient of infinitely divisible characteristic functions. Consequently no quasi-infinitely divisible characteristic factor makes Nakamura's modified zeta law quasi-infinitely divisible. The proof combines the Lévy-Khintchine formula, Voronin's universality theorem, and the functional equation. We also give an obstruction for characteristic factors with a finite exponential moment at one point. If $θ$ exceeds the supremum $Θ$ of the real parts of the nontrivial zeros of $ζ$, we derive an improper Lévy-Khintchine-type representation with atoms at logarithms of prime powers and explicit continuous terms. This hypothesis is sharp except possibly at $θ=Θ$: if the improper integral converges at a single $t\\neq0$, then $θ\\ge1/2$ and $ζ(s)\\neq0$ for $\\mathrm{Re}\\,s>θ$.",
+      "authors": [
+        "Oscar López-Alfonso"
+      ],
+      "published": "2026-11-29T07:45:07Z",
+      "updated": "2026-11-29T07:45:07Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.NT"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39428",
+      "pdf_url": "https://arxiv.org/pdf/2611.39428",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39365",
+      "title": "Uniform doubling for nilpotent Lie groups",
+      "abstract": "A connected Lie group $G$ is said to be uniformly doubling if there is a uniform upper bound on the volume doubling constants of all its left-invariant Riemannian metrics. We show that this property holds for every nilpotent Lie group $G$. We also discuss extensions to homogeneous spaces for nilpotent Lie groups, including nilmanifolds.",
+      "authors": [
+        "Nathaniel Eldredge",
+        "Maria Gordina",
+        "Laurent Saloff-Coste"
+      ],
+      "published": "2026-11-29T05:43:30Z",
+      "updated": "2026-11-29T05:43:30Z",
+      "primary_category": "math.DG",
+      "categories": [
+        "math.DG",
+        "math.AP",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39365",
+      "pdf_url": "https://arxiv.org/pdf/2611.39365",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39278",
+      "title": "Radially reducing random tensors for non-melonic cumulants and melonic factorization",
+      "abstract": "We study $U(N)^D$-invariant random tensors of rank $D\\geq3$, given by a Gaussian measure perturbed by interactions. At large $N$ the dominant graphs are the melonic ones, a tree-like family that plays the role of planar maps for matrices. We prove two results. First, for the Gaussian measure, we find the leading large-$N$ term of the joint cumulant of any connected invariant, melonic or not, with any number of connected melonic invariants. The melonic invariants enter only through their numbers of vertices, as if each were a power of the squared norm of the tensor. The leading coefficient is the number of dominant Wick pairings of the first invariant times an explicit polynomial in these numbers. Second, order by order and for arbitrary interactions and scalings, if each Taylor coefficient of the two-point function stays bounded in $N$, then at leading order the expectations of products of melonic invariants are powers of the two-point function, so melonic invariants factorize. This applies to enhanced models whose large-$N$ limit is not melonic. Both proofs rest on a radial reduction: each melonic invariant is replaced by a power of the squared norm, which for a Gaussian tensor is a Gamma variable independent of the direction of the tensor. An appendix treats real tensors with $O(N)^D$ symmetry, including the tetrahedral model.",
+      "authors": [
+        "Brayden Smith"
+      ],
+      "published": "2026-11-29T03:21:18Z",
+      "updated": "2026-11-29T03:21:18Z",
+      "primary_category": "math-ph",
+      "categories": [
+        "math-ph",
+        "hep-th",
+        "math.CO",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39278",
+      "pdf_url": "https://arxiv.org/pdf/2611.39278",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39213",
+      "title": "Pachinko: Inferring founder-level outcomes of biological interventions from aggregate counts",
+      "abstract": "Biological evolution is not merely movement through a landscape of possibilities; it is a process through which each successful transition may reshape the landscape of subsequent possibilities. Measuring these changes requires distinguishing outcomes of original founders from counts of their descendants. We develop a mathematical foundation for recovering founder outcome distributions from aggregate counts with calibrated references. One identity uses a reference proportional to latent founder intensity under conditional Poisson seeding; a second uses a reference proportional to actual founder number and permits arbitrary seeding distributions. Both allow outcomes within a founder's lineage to be dependent but require independence between founders and a common outcome distribution that does not change with exposure. Joint outcome probabilities can be recovered even when marginal event frequencies are unchanged. Across 5,800 synthetic two-arm experiments we examine finite-sample performance, alternative seeding, within-lineage selection, exposure-dependent response and reference mismatch. We distinguish information supplied by direct founder counts, reference channels and lineage tracking, and derive calibration sensitivity and a sharp bound on viable fate switching. Exact examples clarify why increased conditional competence need not increase founder-level success and why complete passive observations need not identify a response to challenge. The identities use classical generating-function and size-bias arguments. The contribution is a calibrated measurement framework for defined outcome laws, not a universal dynamical theory or empirical demonstration of a biological mechanism.",
+      "authors": [
+        "Shuoshuo Wang"
+      ],
+      "published": "2026-11-29T01:27:19Z",
+      "updated": "2026-11-29T01:27:19Z",
+      "primary_category": "physics.bio-ph",
+      "categories": [
+        "physics.bio-ph",
+        "math.PR",
+        "q-bio.PE",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39213",
+      "pdf_url": "https://arxiv.org/pdf/2611.39213",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39212",
+      "title": "Forward-Backward Stochastic Differential Equations with Time-Delayed Generators under an Osgood Condition",
+      "abstract": "We study a class of forward-backward stochastic differential equations in which the forward coefficients and the backward driver depend on delayed segments $X_t$ of the forward state, while $Y(t)$ and $Z(t)$ remain current arguments of the driver. The forward coefficients satisfy an integral Osgood condition on the path space, while the backward driver satisfies a one-sided Osgood condition in the backward state and a Lipschitz condition in the martingale integrand. The system is decoupled in the forward direction, but the backward equation retains the full delayed forward history. We establish delay estimates, a Bihari--Osgood lemma, existence by successive approximation for the forward equation, pathwise uniqueness, and quantitative stability. Backward existence is obtained from the theory of weakly monotone BSDEs after verifying its local integrability requirements. The assumptions contain the globally Lipschitz case, but also allow weakly monotone drivers and moduli such as $r\\mapsto r\\log(1/r)$ near the origin. The distinction between this decoupled Osgood framework and the fully coupled Lipschitz theory is made explicit.",
+      "authors": [
+        "Harouna Coulibaly"
+      ],
+      "published": "2026-11-29T01:26:43Z",
+      "updated": "2026-11-29T01:26:43Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39212",
+      "pdf_url": "https://arxiv.org/pdf/2611.39212",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39189",
+      "title": "Near-Diagonal Lower Bounds Do Imply Sub-Gaussian Upper Bounds for Heat Kernels: Where Analysis Meets Probability",
+      "abstract": "We prove that a near-diagonal lower bound for the heat kernel of a local regular Dirichlet form on a metric measure space with a lower $α$-regular measure implies a full sub-Gaussian upper bound. This settles a conjecture posed by Grigor'yan, Hu, and Lau in \\emph{Comm. Pure Appl. Math.} (2008). We provide two proofs. One is analytic, and the other is probabilistic. In the analytic proof, we use locality to compare resolvent potentials across separating annuli and iterate the comparison to obtain off-diagonal resolvent decay. In the probabilistic proof, we sample continuous paths on deterministic time grids and use the Markov property to derive an exponential bound on the probability of reaching a prescribed radius within a short time.",
+      "authors": [
+        "Bo Li",
+        "Yuhua Sun"
+      ],
+      "published": "2026-11-29T00:48:55Z",
+      "updated": "2026-11-29T00:48:55Z",
+      "primary_category": "math.AP",
+      "categories": [
+        "math.AP",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39189",
+      "pdf_url": "https://arxiv.org/pdf/2611.39189",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39175",
+      "title": "Peak intensities of general Gaussian fields on Riemannian surfaces: trace reduction, singular jet laws, and stability",
+      "abstract": "We compute peak intensities, expected numbers of peaks, and local peak height distributions for smooth Gaussian fields on a Riemannian surface with general mean and covariance functions, and prove that local peak height laws are stable across the singular limits of the covariance structure. Splitting the covariant Hessian into trace and traceless parts reduces the Kac--Rice conditional determinant weight to a Gaussian trace average of a bivariate Gaussian norm moment, which is evaluated through noncentral chi square distribution functions. For a nondegenerate Hessian law, diagonalizing the determinant makes a spectral trace independent of the norm and reduces the weight to a single integral against one fixed distribution function. Assuming that height and gradient, and gradient and Hessian, are separately nondegenerate, we classify all singular laws of the jet formed by height, gradient and Hessian. For a singular jet law, given the height, the Hessian lies on an affine plane; the signature of its constraint operator makes the peak height support a half line or the whole real line, and its type (definite, rank-one or indefinite) determines the canonical weight. A singular jet law at a point means exactly that the field satisfies a linear second-order relation there almost surely, elliptic, parabolic or hyperbolic according to that type. Local peak height laws are stable under perturbations of the mean and covariance jets, even across degeneracy: they are Lipschitz continuous in total variation, with explicit rates for expected regional counts, and Hölder continuous of the optimal order $3/4$ in the uniform norm. Examples in the plane, on the sphere and on an ellipsoid illustrate the formulas in nondegenerate cases and realize all three constraint types in singular ones.",
+      "authors": [
+        "Dan Cheng",
+        "Zhou Yu",
+        "Guofeng Cao"
+      ],
+      "published": "2026-11-29T00:20:22Z",
+      "updated": "2026-11-29T00:20:22Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39175",
+      "pdf_url": "https://arxiv.org/pdf/2611.39175",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39163",
+      "title": "Invariant measures and uniform small-forcing limits for radially stabilized Hamiltonian transport equations",
+      "abstract": "We study invariant measures and small-forcing limits for inviscid stochastic transport equations whose deterministic drifts arise from Hamiltonian, Lie--Poisson, or Euler--Poincaré dynamics. A common scalar Itô noise acts radially on the state, while an independent additive noise has amplitude $η$. Since the quadratic transport drift may lose one spatial derivative, we develop a two-space well-posedness theory in which trajectories are controlled in a strong Hilbert space and stability is measured in a weaker space. A structure-preserving regularization recovers the high-order energy identity, and a concave fractional energy yields global bounds uniform in $η$. For every positive forcing amplitude, invariant measures exist and every such measure satisfies the same stationary scaling estimate. When the additive covariance is nonzero, the entire family of rescaled invariant measures converges, with an explicit rate, to a Gaussian-ratio Cauchy law. We also prove convergence of fractional moments, fractional Wasserstein distances, and stationary path laws. The results apply to active scalars, including two-dimensional Euler and surface quasi-geostrophic equations, ideal magnetohydrodynamics, smoothing-inertia EPDiff equations, and the Camassa-Holm, Degasperis-Procesi, and Hunter-Saxton equations.",
+      "authors": [
+        "Yong Chen",
+        "Hongjun Gao"
+      ],
+      "published": "2026-11-28T23:31:16Z",
+      "updated": "2026-11-28T23:31:16Z",
+      "primary_category": "math.AP",
+      "categories": [
+        "math.AP",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39163",
+      "pdf_url": "https://arxiv.org/pdf/2611.39163",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39126",
+      "title": "Central limit theorems for conic intrinsic volumes and Wiener chaos analysis of convex cones",
+      "abstract": "Every closed convex cone $C\\subseteq\\mathbb R^d$ has associated conic intrinsic volumes $\\upsilon_0(C),\\ldots,\\upsilon_d(C)$, which are nonnegative and sum to one. They therefore define an integer-valued random variable $V_C$ with distribution $\\mathbb P\\{V_C=k\\}=\\upsilon_k(C)$. For a sequence of such cones $C_n\\subseteq\\mathbb{R}^{d_n}$, write $V_n=V_{C_n}$. We prove that, if $\\operatorname{Var}(V_n)>0$ eventually, then \\[ \\frac{V_n-\\mathbb{E}V_n}{\\sqrt{\\operatorname{Var}(V_n)}} \\xrightarrow{\\mathrm d}\\mathcal{N}(0,1) \\quad\\Longleftrightarrow\\quad \\operatorname{Var}(V_n)\\longrightarrow\\infty. \\] When the variance diverges, we also establish a uniform local central limit theorem. This improves a central limit theorem of Goldstein, Nourdin and Peccati (Ann. Appl. Probab., 2017), which assumed additionally that the mean diverges and that the variance-to-mean ratio stays bounded away from zero. Let $Π_C$ be the metric projection to $C$. The proof identifies the first two nonconstant Wiener-chaos components of $x\\mapsto\\|Π_C(x)\\|^2$ and incorporates the subtraction of the second component into the master Steiner formula through an exponential change of variables. We also introduce the $L^2$-$Π$-metric \\[ d_{Π,2}(C,D)= \\bigl(\\mathbb{E}\\|Π_C(g)-Π_D(g)\\|^2\\bigr)^{1/2}, \\] where $g$ is a standard Gaussian vector in $\\mathbb{R}^d$. The resulting metric space of closed convex cones embeds isometrically into a Hilbert-space sphere of radius $\\sqrt{d}/2$, with polarity acting as the antipodal map. Moreover, if $\\mathsf{LS}_d$ denotes the family of linear subspaces of $\\mathbb{R}^d$, then \\[ \\operatorname{Var}(V_C)\\asymp \\|\\mathbb{E}Π_C(g)\\|^2 \\asymp d_{Π,2}(C,\\mathsf{LS}_d)^2 \\asymp d_{Π,2}(C,-C)^2, \\] with comparison constants independent of the cone and the ambient dimension.",
+      "authors": [
+        "Zakhar Kabluchko"
+      ],
+      "published": "2026-11-28T22:17:07Z",
+      "updated": "2026-11-28T22:17:07Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.MG"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39126",
+      "pdf_url": "https://arxiv.org/pdf/2611.39126",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39087",
+      "title": "Near-clairvoyant dynamic two-sided matching on the line",
+      "abstract": "Suppose $m$ supply units are available on the unit interval. At each time unit, a demand unit arrives at a uniformly random location on the interval, and must be matched to one of $m$ available supply units, incurring a cost equal to the distance between the demand and supply locations. A new supply unit then arrives at an independent uniformly random location on the interval, bringing the total number of supply units back to $m$. The goal is to minimize the long run expected average match distance. We compare achievable cost against that achievable under perfect foresight; the latter is known to scale as $Ω(\\log m/m)$. Previously, an $O(\\sqrt{\\log m})$-factor online approximation to the clairvoyant cost was known. We construct an efficient online policy for this problem which approximates the clairvoyant cost to within an $O(1)$ factor, by managing stochastic fluctuations in supply inventory at all length scales, while enabling cancellation across scales.",
+      "authors": [
+        "Yash Kanoria"
+      ],
+      "published": "2026-11-28T20:43:08Z",
+      "updated": "2026-11-28T20:43:08Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "cs.GT"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39087",
+      "pdf_url": "https://arxiv.org/pdf/2611.39087",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39064",
+      "title": "Allocation under unknown overlaps: from resource consistency to maximum entropy",
+      "abstract": "A divisible resource is associated with several agents. Often only the individual proportions are known but not their overlaps, as in O'Neill's (1982) simple claims problem, credit attribution, and the museum-pass problem. How should the resource be divided based on the individual proportions, when the full-information benchmark divides each unit equally among its associated agents? In bankruptcy problems, Aumann and Maschler (1985) derived the Talmud rule by bilateral consistency, which reduces the population. In allocation under unknown overlaps problems, we propose resource consistency, which reduces the resource: each association cuts the resource into two parts, and the other associations are reconstructed proportionally on each part while preserving their total sizes. The allocations on the two parts, weighted by their sizes, must reproduce the original allocation. We prove that there exists a unique efficient, symmetric, null rule that satisfies resource consistency. It is the Shapley value of the game induced by the admissible overlap model of maximum entropy, with an explicit formula for the allocation in terms of the overlap factor, calculated as a root of a polynomial. When some agent has total association, the rule coincides with Diskin's (1902) division and O'Neill's (1982) method of random claims. The maximum-entropy model preserves the prescribed proportions, and thus it repairs the flaw identified by O'Neill in the method of random claims.",
+      "authors": [
+        "Michael Abraham",
+        "Nachi Avraham-Re'em"
+      ],
+      "published": "2026-11-28T19:44:42Z",
+      "updated": "2026-11-28T19:44:42Z",
+      "primary_category": "econ.TH",
+      "categories": [
+        "econ.TH",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39064",
+      "pdf_url": "https://arxiv.org/pdf/2611.39064",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.39042",
+      "title": "Anisotropic lattice Yang-Mills: mass gap at semi-strong couplings",
+      "abstract": "The mass gap problem for the lattice Yang--Mills model at any inverse couplings $β$ is so far an open problem. For dimensions three or higher, it was proved only in the strong coupling regime, namely for $β\\ge 0$ small. In this paper we introduce the anisotropic lattice Yang--Mills model, with a parameter $β_{ij}\\ge 0$ for each plaquette direction $i<j$. We first show that in 3D, mass gap holds for any $β_{12}$, and small $β_{13},β_{23}$ whose smallness condition does not depend on the value of $β_{12}$. The proof easily extends to higher dimensions, when $β_{12}$, $β_{34}$, etc. are arbitrary and the other $β_{ij}$ are small. We then show uniqueness of the infinite-volume Gibbs measure. Finally, in 3D, we discuss a special case where $β_{12}$ is arbitrary and ``half'' of the plaquette-dependent $β_{13},β_{23}$ are arbitrary, in an alternating or staggered pattern, for which we can also prove the mass gap.",
+      "authors": [
+        "Hao Shen"
+      ],
+      "published": "2026-11-28T18:59:56Z",
+      "updated": "2026-11-28T18:59:56Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.39042",
+      "pdf_url": "https://arxiv.org/pdf/2611.39042",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38979",
+      "title": "Exact Bridges for Sticky Reflected Brownian Motion",
+      "abstract": "We construct exact samplers for sticky reflected Brownian motion and its local time at zero. Given the position and local time at both ends of an interval, we sample the resulting bridge at intermediate times in any order. The gain in local time between the endpoints determines the occupation time at zero. When the gain is positive, we draw the first and last zeros of the bridge. The position follows a Bessel(3) bridge on each outer interval of positive length, and the entire gain in local time occurs between the two zeros. To sample inside the middle bridge, we draw the local time at a query time by inverting an explicit distribution function. We then sample the position by rejection with an acceptance probability bounded below uniformly in the parameters. The construction also gives an exact forward sampler. Both samplers avoid time discretization, and we count inversion of an explicit continuous distribution function at a uniform draw as one exact operation. Finally, we prove that the sampled values and recorded zeros determine the conditional law of the remaining path. We can therefore refine the same path in any order.",
+      "authors": [
+        "Christopher Mount",
+        "Ibrahim Fatkullin"
+      ],
+      "published": "2026-11-28T17:10:23Z",
+      "updated": "2026-11-28T17:10:23Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38979",
+      "pdf_url": "https://arxiv.org/pdf/2611.38979",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38845",
+      "title": "Consumption and Wealth Tails in Heterogeneous-Agent Models: The Pareto Trap",
+      "abstract": "Household wealth is more concentrated at the top than household consumption. In weighted surveys for Australia, Germany, Italy, and the Netherlands, the fitted consumption tail index exceeds the wealth index, and three of four index gaps survive a prespecified multiple-comparison adjustment. Benchmark heterogeneous-agent models cannot reproduce this ranking: whenever optimal consumption remains above a fixed positive fraction of wealth, a Pareto-type wealth tail keeps the consumption tail at least as heavy, a Pareto trap. The restriction extends to a finitely lived overlapping-generations economy. Calibrated to each eligible wealth index, the benchmark's untargeted consumption predictions miss all four point estimates.",
+      "authors": [
+        "Shu Hu"
+      ],
+      "published": "2026-11-28T14:17:59Z",
+      "updated": "2026-11-28T14:17:59Z",
+      "primary_category": "econ.TH",
+      "categories": [
+        "econ.TH",
+        "math.PR",
+        "q-fin.ST"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38845",
+      "pdf_url": "https://arxiv.org/pdf/2611.38845",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38827",
+      "title": "On the Second Moment of the Maximum of Fractional Brownian Motion",
+      "abstract": "Let \\(B_H\\) be standard fractional Brownian motion and \\(M_H=\\sup_{0\\leq t\\leq1}B_H(t)\\). Motivated by Spitzer's identities for the maximum of partial sums with exchangeable increments, we propose a one-dimensional integral approximation for \\(\\langle M_H^2\\rangle\\). The expression is exact at \\(H=1/2\\) and \\(H=1\\), agrees closely with numerical simulations for intermediate \\(H\\), and yields a correction near \\(H=1/2\\) close to that obtained by perturbative methods. We also briefly discuss the limiting behavior as \\(H\\downarrow0\\). The unexpected accuracy of an exchangeability-based construction for a process with generally nonexchangeable increments points to a structural connection that remains to be understood. It also suggests that identities derived under exchangeability may provide a useful source of candidate approximations for extremal quantities of fractional Brownian motion when exact methods are unavailable.",
+      "authors": [
+        "Safari Mukeru",
+        "Mmboninseni P. Mulaudzi"
+      ],
+      "published": "2026-11-28T13:45:11Z",
+      "updated": "2026-11-28T13:45:11Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38827",
+      "pdf_url": "https://arxiv.org/pdf/2611.38827",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38764",
+      "title": "The mass of the critical C$β$E chaos",
+      "abstract": "We study the maximum of the logarithm of the modulus of the characteristic polynomial of the circular beta ensemble C$β$E, taken over the unit circle. In earlier work, it was shown that this maximum, after subtracting an explicit deterministic centering, converges in distribution. The limit is the sum of three terms: a deterministic constant, a scaled Gumbel random variable, and an independent random variable arising from a critical multiplicative chaos (a derivative martingale) built from the characteristic polynomial. In this paper we identify the law of this critical chaos: its logarithm is a Gumbel random variable plus an explicit constant. We do this by showing that the critical chaos coming from the C$β$E is a deterministic multiple of the critical Gaussian multiplicative chaos on the circle, whose total mass has a known law. Consequently, the limiting law of the recentered maximum is a shifted and scaled sum of two independent Gumbel variables. Similar results hold for the imaginary part of the logarithm of the characteristic polynomial. This completes the proof of the random matrix part of the Fyodorov-Hiary-Keating conjecture.",
+      "authors": [
+        "Gaultier Lambert",
+        "Joseph Najnudel",
+        "Elliot Paquette",
+        "Ofer Zeitouni"
+      ],
+      "published": "2026-11-28T11:57:45Z",
+      "updated": "2026-11-28T11:57:45Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38764",
+      "pdf_url": "https://arxiv.org/pdf/2611.38764",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38737",
+      "title": "Sticky Walsh Diffusions with General Spinning Measures",
+      "abstract": "We study sticky Walsh diffusions with a general, possibly non-atomic, spinning measure and ray-dependent drift and diffusion coefficients. Stickiness is encoded by an occupation-time/local-time relation and the angular dynamics by a local-time splitting property, leading to an integral Wentzell boundary condition at the vertex. We characterize these diffusions through a de-stickifying time change and establish existence and uniqueness in distribution under suitable assumptions. Using the generalized Freidlin--Sheu formula, we obtain the associated martingale problem and a local Dynkin formula. Under additional global regularity and uniform ellipticity assumptions, we identify the full infinitesimal-generator domain on a Banach space of uniformly tree-continuous functions vanishing at radial infinity and derive an explicit resolvent formula. We also study small-radius exits from the vertex, obtaining first-order asymptotics for the mean exit time and expected vertex occupation time. We derive an exact joint Laplace transform of the exit time, vertex occupation time, and outgoing direction. This shows that the vertex occupation time is exponentially distributed and independent of the outgoing direction, and yields an explicit scale-function formula for the angular exit distribution. As the exit radius $δ$ tends to zero, this distribution converges to the spinning measure in total variation at rate $O(δ)$, while the normalized exit time and direction converge jointly in distribution.",
+      "authors": [
+        "Wajdi Touhami"
+      ],
+      "published": "2026-11-28T11:00:10Z",
+      "updated": "2026-11-28T11:00:10Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38737",
+      "pdf_url": "https://arxiv.org/pdf/2611.38737",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38488",
+      "title": "Area law for three-dimensional U(1) lattice gauge theory with the Wilson action at every coupling",
+      "abstract": "We prove that three-dimensional U(1) lattice gauge theory with the Wilson action confines static charges at every coupling: rectangular Wilson loops obey an area law, uniformly in the finite box, with an explicit lower bound on the string tension at weak coupling. For the Villain action, confinement at every coupling is the theorem of Göpfert and Mack; for the Wilson action the question had remained open. The Wilson weight is a mixture of Villain weights, so Ginibre's inequality bounds the Wilson loop by an average of Villain loops at a coupling larger by a fixed factor, in which a sparse random set of plaquettes is frozen at angle zero; after this set is regularized, the multiscale analysis of Göpfert and Mack, made uniform in it, and a Peierls estimate give the area law. As corollaries, the area law holds at every coupling for all closed subgroups of U(n) containing the scalars, also with a Higgs field blind to the centre of U(n), and for the Georgi--Glashow model at infinite Higgs coupling.",
+      "authors": [
+        "Tejasvi Singh Tomar"
+      ],
+      "published": "2026-11-28T03:52:22Z",
+      "updated": "2026-11-28T03:52:22Z",
+      "primary_category": "math-ph",
+      "categories": [
+        "math-ph",
+        "cond-mat.stat-mech",
+        "hep-lat",
+        "hep-th",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38488",
+      "pdf_url": "https://arxiv.org/pdf/2611.38488",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38478",
+      "title": "Long-Time Error Bounds for the Sinkhorn Wasserstein Gradient Flow",
+      "abstract": "We study the long-time behavior of the Wasserstein gradient flow of the Sinkhorn divergence on $\\Pt$. In the absence of general convergence guarantees, we investigate how closely the flow approximates the target law at large times. For initial and target laws $q_0,p\\in\\Pc$ with $q_0\\ll\\mathcal L^d$, we establish the bounds $\\limsup_{T\\to\\infty}T^{-1}\\int_0^T W_2^2(q_t,p)\\,dt\\leq\\varepsilon d$ and $\\limsup_{t\\to\\infty}W_2^2(q_t,p)\\leq C\\varepsilon d$, where $\\varepsilon$ is the entropic regularization parameter and $C<5.013$ is a universal constant. In deriving these estimates, we establish a general inequality bounding the quadratic Wasserstein distance in terms of the Sinkhorn divergence for arbitrary probability measures in $\\Pt$.",
+      "authors": [
+        "Alice Xuming Feng"
+      ],
+      "published": "2026-11-28T03:31:57Z",
+      "updated": "2026-11-28T03:31:57Z",
+      "primary_category": "math.OC",
+      "categories": [
+        "math.OC",
+        "math.PR",
+        "stat.ML"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38478",
+      "pdf_url": "https://arxiv.org/pdf/2611.38478",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38354",
+      "title": "Improved Almost-Periodicity Bounds and the Bogolyubov--Ruzsa Lemma",
+      "abstract": "The celebrated work of Sanders (\\textit{Analysis \\& PDE}, 2012), building on the almost-periodicity argument of Croot and Sisask (\\textit{GAFA}, 2010), showed that if $A\\subseteq\\mathbb{F}_2^n$ has density $α>0$, then $2A-2A$ contains a linear subspace of codimension $O(\\log(2/α)^4)$. In this paper, we improve this upper bound on the codimension to $O(\\log(2/α)^3)$. The main conceptual idea behind our proof is to maintain a distribution of almost-periods, instead of a set of almost-periods, in the argument of Croot and Sisask. This leads to a martingale structure in the subsequent convolution bootstrapping step, and the ``unbiased'' nature of the martingale saves a factor of $\\log(2/α)$ in the codimension bound.",
+      "authors": [
+        "Yumou Fei"
+      ],
+      "published": "2026-11-27T23:07:58Z",
+      "updated": "2026-11-27T23:07:58Z",
+      "primary_category": "math.CO",
+      "categories": [
+        "math.CO",
+        "cs.DM",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38354",
+      "pdf_url": "https://arxiv.org/pdf/2611.38354",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38241",
+      "title": "Stochastic completeness at infinity in terms of $α$-superharmonic functions",
+      "abstract": "We discuss criteria for stochastic completeness at infinity via $α$-superharmonic functions. In particular, we show that the existence of a uniformly positive $α$-superharmonic function for $α<0$ implies stochastic incompleteness. On the other hand, the existence of a $α$-superharmonic function going to infinity for $α>0$ is equivalent to stochastic completeness at infinity. For weakly spherically symmetric graphs, stronger versions of both statements in terms of $α$-harmonic functions become characterizations. This does not hold for general graphs.",
+      "authors": [
+        "Emily Shteynberg",
+        "Radosław K. Wojciechowski"
+      ],
+      "published": "2026-11-27T19:58:57Z",
+      "updated": "2026-11-27T19:58:57Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.FA"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38241",
+      "pdf_url": "https://arxiv.org/pdf/2611.38241",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
       "id": "2611.37827",
       "title": "Reoptimization in the dynamic and stochastic knapsack problem: from near-optimality to distributional equivalence",
       "abstract": "We study a dynamic and stochastic knapsack problem in which a decision maker is sequentially presented with $T$ items with unit rewards and independent weights drawn from a nonnegative distribution satisfying mild regularity conditions near zero. The decision maker seeks to maximize the expected number of selected items while satisfying a capacity constraint and making terminal decisions as soon as each item's weight is revealed. We study a reoptimized heuristic and compare its total number of selections with that of the optimal dynamic programming policy. We show that the two totals converge to the same normal limiting distribution, after standard centering and scaling. By contrast, another asymptotically optimal heuristic considered in the literature has strictly larger asymptotic variance and a different, non-Gaussian limiting distribution. These results give a finer, distributional basis for comparing policies that are otherwise first-order indistinguishable asymptotically.",
@@ -211,6 +2382,28 @@
       ],
       "abs_url": "https://arxiv.org/abs/2611.37827",
       "pdf_url": "https://arxiv.org/pdf/2611.37827",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-11-30",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38123",
+      "title": "The BlackwellCover Guessing Strategy for Arbitrary Probability Spaces",
+      "abstract": "The BlackwellCover Guessing Strategy is well known in the case where the guesser is confronted with two envelopes containing different sums of money. Guesser is allowed to open one and count the money in it and can then use a random variable to guess with success probability greater than one half which envelope contains the larger amount. It is less well known in the case where the guesser is trying to guess which of two coins has the greater heads probability. Guesser flips one, if it land heads guess that it has the larger heads probability, if it lands tails guess that the other coin has the larger heads probability. Both of these entail a single observation. We show that there is a similar BlackwellCover Guessing Strategy for arbitrary probability spaces, which enables guesser to guess which of two subsets in a σ-field has the larger probability based on the observation of a random point in the sample space, thus potentially greatly expanding the range of applications of the Blackwell-Cover Guessing Strategy. We extend this result to the case where we are trying to guess which of N subsets in a σ-field has the largest probability based on the observation of a random point in the sample space; we can guess correctly with probability > 1/N. We also examine two different well known two observation strategies in the case where we are trying to guess which of two subsets in the σ-field has the larger probability. One yields exactly the same probability of a successful guess as the single observation guessing strategy. The other neither dominates nor is dominated by the single observation guessing strategy. As a result, there is no inherent advantage in making two observations rather than one.",
+      "authors": [
+        "James D. Stein"
+      ],
+      "published": "2026-11-27T16:21:34Z",
+      "updated": "2026-11-27T16:21:34Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38123",
+      "pdf_url": "https://arxiv.org/pdf/2611.38123",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-11-30",
@@ -281,6 +2474,28 @@
       ],
       "abs_url": "https://arxiv.org/abs/2611.37551",
       "pdf_url": "https://arxiv.org/pdf/2611.37551",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-11-30",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38122",
+      "title": "Exact Finite-Horizon Difference Prophet Inequalities for Randomized Single-Threshold Rules",
+      "abstract": "Consider the sequential selection of one of several independent and identically distributed observations from a known law on $[0,1]$. Before the final observation, a single-threshold rule accepts the first value above the threshold and randomizes at equality. If no such acceptance occurs, it takes the last observation. Goldenshluger, Malinovsky and Zeevi express the sharp worst-case difference between the expected maximum and the best expected reward of such a rule as the value of an infinite zero-sum game. We solve this game for every horizon of at least two observations. One scalar equation determines a minimax-optimal quantile, and the unique least-favorable distribution has three atoms. The sharp constants increase strictly to $0.1736372853\\ldots$. We derive their leading logarithmic finite-horizon correction and give an explicit quantile rule that guarantees the limiting bound at every horizon.",
+      "authors": [
+        "Igor Kleiner"
+      ],
+      "published": "2026-11-27T14:35:28Z",
+      "updated": "2026-11-27T14:35:28Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38122",
+      "pdf_url": "https://arxiv.org/pdf/2611.38122",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-11-30",
@@ -504,6 +2719,29 @@
       ],
       "abs_url": "https://arxiv.org/abs/2611.37117",
       "pdf_url": "https://arxiv.org/pdf/2611.37117",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-11-30",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2611.38116",
+      "title": "MBUR Generated Exponential Distribution: A New Generalization of Exponential Distribution",
+      "abstract": "The unit distribution can serve as a foundation for adding a new parameter to continuous distributions and generating a generalized form with new properties. In this paper, the Median-Based Unit Rayleigh Distribution (MBUR) is used as a generator to create a generalized forms of the exponential distribution. The new MBUR-generated exponential distribution has a well-closed cumulative distribution function and quantile function. The PDF depicts a severe form of right-sided skewness with a long right tail. The moments are not expressed in a closed form and require the special function, the gamma function. The Hazard rates exhibit an initial increasing or decreasing pattern then a constant profile. The new distribution inherits the initial pattern from the MBUR that could be increasing or decreasing and inherits the latter constant profile from the exponential distribution. The limitation of this new distribution is that it does not show a bathtub hazard rate. The author discussed real data and deployed a distributional fit for this new MBUR-generated exponential distribution. The author also adopted the T-X{Y} procedure to create the MBUR exponential {Kumaraswamy} and MBUR exponential {Topp Loene} distributions.",
+      "authors": [
+        "Iman Mohamed Attia"
+      ],
+      "published": "2026-11-27T08:57:07Z",
+      "updated": "2026-11-27T08:57:07Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.38116",
+      "pdf_url": "https://arxiv.org/pdf/2611.38116",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-11-30",
