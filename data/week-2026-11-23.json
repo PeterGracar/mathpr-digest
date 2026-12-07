@@ -7,9 +7,9 @@
   "complete": true,
   "finalized": false,
   "data_through": "2026-11-27",
-  "total_submissions": 219,
-  "fetched": 219,
-  "generated_at": "2026-12-04T03:12:14Z",
+  "total_submissions": 220,
+  "fetched": 220,
+  "generated_at": "2026-12-07T11:34:56Z",
   "entries": [
     {
       "id": "2611.27354",
@@ -3939,6 +3939,42 @@
       "bucket": "other"
     },
     {
+      "id": "2611.31322",
+      "title": "Ranking honeybee breeder colonies: a probabilistic method using vine copulas to consider multiple criteria",
+      "abstract": "Ranking honeybee colonies according to multiple performance criteria is central to selection in bee breeding, but deterministic scores provide limited information about how a selected colony compares with the population of available colonies. We propose a population-calibrated probabilistic score based on a weighted Euclidean distance to an ideal colony and an estimation of the joint distribution of the data. For a candidate colony, the probability-score is the probability that a colony drawn from a reference population outperforms the candidate. We estimate the dependence structure among criteria using a vine copula after apiary-specific rank transformations, allowing different marginal distributions while modelling a common dependence structure. Importantly, the joint distribution calibrates the distance into a probability but does not change the ordering induced by a fixed distance and weight vector. We apply the method to 265 observations from eight French and Italian apiaries during the 2024 and 2025 seasons. Dependence among the four criteria is weak in this dataset, and the vine-copula and independence probability-scores are therefore similar. A simulation study evaluates probability-score estimation under a range of dependence structures, while bootstrap and apiary-subset analyses quantify sensitivity to sampling and study composition. We additionally assess preference robustness by evaluating the proportion of admissible weight vectors for which a colony belongs to the top ranking. The framework provides an interpretable and reproducible population-relative score for multi-criteria colony selection.",
+      "authors": [
+        "Christophe Reype",
+        "Thomas Opitz",
+        "Eleanora Bassi",
+        "Benjamin B. Basso",
+        "Charlène Dumas",
+        "Massimiliano Gotti",
+        "Giovanni Guido",
+        "Guillaume Kairo",
+        "Coline Kouchner",
+        "Pascal Jourdan",
+        "Pierre-Alban Mochet",
+        "Michele Tagliabue",
+        "Fanny Mondet"
+      ],
+      "published": "2026-11-23T08:46:07Z",
+      "updated": "2026-12-03T13:26:06Z",
+      "primary_category": "q-bio.PE",
+      "categories": [
+        "q-bio.PE",
+        "math.PR",
+        "stat.AP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2611.31322",
+      "pdf_url": "https://arxiv.org/pdf/2611.31322",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-11-24",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
       "id": "2611.30256",
       "title": "How long must an honest confidence interval be after causal discovery? Benign and malignant weak edges",
       "abstract": "After causal discovery, a confidence interval for a total effect valid uniformly over the model class must pay for structural uncertainty. We measure this price by the worst-case ratio of expected length to that of the efficient interval knowing the graph, for linear Gaussian models with a known superset of the adjacencies and k-triangle faithfulness. The global price is of order sqrt(n) once one edge can be malignant, so we study it locally, near a generic distribution with one edge absent. Our main result classifies this weak edge by Meek closures. It is benign if deleting it leaves the effect identifiable in the resulting MPDAG and Markov equivalent explanations agree; the local price is then bounded, and otherwise, for small k, of order sqrt(n). At benign edges the price is of order R+K, with R a ratio of efficient lengths and K a cross-model constant. It equals one, so that honesty is free, exactly when K = 0, generically decided by a d-separation. For two Markov classes it is determined within a factor 3.40, and its upper bound is approached without knowing the base point or the weak edge. A further graphical condition gives the rate uniformly in a second edge's margin.",
@@ -5047,12 +5083,12 @@
     {
       "id": "2611.27777",
       "title": "A sharp dimension barrier for uniform Gaussian approximations",
-      "abstract": "We establish a universal dimension barrier for Gaussian approximations based on $n$ i.i.d. random vectors $X_1,...,X_n$ in $\\mathbb{R}^d$. Fix $m\\in(2,\\infty)$ and consider mean-zero distributions with coordinate variances bounded from below by a fixed positive constant and coordinatewise $m$th absolute moments bounded from above by a fixed constant. We show that \\begin{equation*} \\log d=o\\left(n^{(m-2)/(3m-2)}\\right) \\end{equation*} is necessary for any sequence of statistics to admit a Gaussian approximation to its distribution uniformly over this distribution class and all hyperrectangles. Here, the centered Gaussian target is required to have the covariance or correlation matrix of the observations. The obstruction includes randomized procedures and already holds for coordinate maxima. Conversely, for $m\\in(2,4]$, we establish that this growth condition on $d$ is sufficient for the distribution of a vector of centered and scaled quantile-winsorized means to obey a Gaussian approximation with covariance target without further restrictions on the covariances of the observations or knowledge of $m$. Thus, the dimension barrier is sharp in this moment range. For $m\\in(4,\\infty)$, the same statistic attains the barrier up to a power of $\\log n$.",
+      "abstract": "We establish a universal dimension barrier for Gaussian approximations based on $n$ i.i.d. random vectors $X_1,...,X_n$ in $\\mathbb{R}^d$. Fix $m\\in(2,\\infty)$ and consider mean-zero distributions with coordinate variances bounded from below by a fixed positive constant and coordinatewise $m$th absolute moments bounded from above by a fixed constant. We show that \\begin{equation*} \\log (d)=o\\left(n^{(m-2)/(3m-2)}\\right) \\end{equation*} is necessary for any sequence of statistics to admit a Gaussian approximation to its distribution uniformly over this distribution class and all hyperrectangles. Here, the centered Gaussian target is required to have the covariance or correlation matrix of the observations. The obstruction includes randomized procedures and already holds for coordinate maxima. Conversely, for $m\\in(2,4]$, we establish that this growth condition on $d$ is sufficient for centered and scaled quantile-winsorized means and their suitably studentized counterparts to admit uniform Gaussian approximations with covariance and correlation targets, respectively, without further restrictions on the covariance or knowledge of $m$. Thus, the dimension barrier is sharp in this moment range. For $m\\in(4,\\infty)$, both procedures attain the barrier up to the same power of $\\log (n)$.",
       "authors": [
         "Anders Bredahl Kock"
       ],
       "published": "2026-11-20T16:07:37Z",
-      "updated": "2026-11-20T16:07:37Z",
+      "updated": "2026-12-03T13:38:46Z",
       "primary_category": "math.ST",
       "categories": [
         "math.ST",

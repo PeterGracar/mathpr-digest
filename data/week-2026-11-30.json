@@ -4,12 +4,12 @@
   "iso_year": 2026,
   "iso_week": 49,
   "category": "math.PR",
-  "complete": false,
+  "complete": true,
   "finalized": false,
   "data_through": "2026-12-04",
-  "total_submissions": 233,
-  "fetched": 233,
-  "generated_at": "2026-12-04T03:12:16Z",
+  "total_submissions": 244,
+  "fetched": 244,
+  "generated_at": "2026-12-07T11:34:58Z",
   "entries": [
     {
       "id": "2612.05323",
@@ -364,6 +364,30 @@
       "own": false,
       "coauthors": [],
       "bucket": "high"
+    },
+    {
+      "id": "2612.06261",
+      "title": "From the Parasymmetric to the Half-Space Airy Sheet",
+      "abstract": "In this work, we show that the half-space Airy sheet at the critical boundary parameter is a measurable function of an extended full-space Airy sheet. Furthermore, we construct a measurable bijection between a coupled pair of half-space Airy line ensembles and an extended half-space Airy sheet at criticality. This coupling allows us to prove convergence of half-space geometric and exponential last passage percolation (LPP) through their full-space counterparts. Our construction avoids directly analysing exact formulas for the half-space KPZ fixed point or its prelimiting models. Instead, we first prove that a version of this bijection holds for geometric and exponential LPP. Then, using geodesic watermelon estimates, we transfer this coupling to the limit.",
+      "authors": [
+        "Fardin Syed"
+      ],
+      "published": "2026-12-03T18:48:04Z",
+      "updated": "2026-12-03T18:48:04Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.06261",
+      "pdf_url": "https://arxiv.org/pdf/2612.06261",
+      "score": 4,
+      "matched_keywords": [
+        "percolation"
+      ],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "medium"
     },
     {
       "id": "2612.04987",
@@ -953,6 +977,223 @@
       "matched_keywords": [
         "survival"
       ],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.06210",
+      "title": "Well-posedness and particle approximation for a stochastic heat equation with density-dependent branching noise",
+      "abstract": "We establish existence and uniqueness in law of nonnegative weak solutions to the stochastic heat equation \\[ \\partial_t u=\\frac12\\partial_{xx}u+\\sqrt{uG(x,u)}\\,\\dot W \\] on $\\mathbb{R}$, where $\\dot W$ is space-time white noise and $G$ is bounded, continuous, strictly positive, and locally Lipschitz in space uniformly on bounded density intervals. We construct nonnegative weak solutions by approximation with interacting critical branching random walks. To prove uniqueness in law, we construct auxiliary diffusions on finite lattices and obtain derivative estimates for their backward equations, uniformly in the lattice spacing. These estimates yield common lower and upper bounds for the joint Laplace transforms of arbitrary weak solutions; spatial rescaling and short-time semigroup estimates then show that these bounds coincide.",
+      "authors": [
+        "Pei-Sen Li",
+        "Jie Xiong",
+        "Xu Yang"
+      ],
+      "published": "2026-12-03T18:19:52Z",
+      "updated": "2026-12-03T18:19:52Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.06210",
+      "pdf_url": "https://arxiv.org/pdf/2612.06210",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.06030",
+      "title": "Flow-based Slice Sampling",
+      "abstract": "We consider slice sampling for approximate sampling from probability distributions that are known only up to a normalizing constant, as they occur, for instance, in Bayesian inference. In slice sampling we need to draw (again approximately) from restrictions of a reference or prior distribution to superlevel sets of the density or likelihood. This is a computational bottleneck of the method. We propose and analyze flow-based slice sampling (FB-SS) where conditional flow matching, a promising method in generative learning, is used to learn and sample from the family of slice distributions. Once trained, the resulting sampler requires only a single likelihood evaluation per transition - in sharp contrast to many hybrid slice sampling algorithms. We study and bound the effect of the bias introduced by the flow matching approximation of the slice distributions on the invariant measure of FB-SS using a perturbation result for Markov chains. Furthermore, we consider an adjusted variant of FB-SS based on a Metropolis-Hastings correction that restores invariance with respect to the target distribution and illustrate the performance of the novel algorithms compared to common hybrid slice samplers in numerical experiments.",
+      "authors": [
+        "Anne Gierich",
+        "Paul Hagemann",
+        "Björn Sprungk"
+      ],
+      "published": "2026-12-03T16:37:03Z",
+      "updated": "2026-12-03T16:37:03Z",
+      "primary_category": "stat.CO",
+      "categories": [
+        "stat.CO",
+        "cs.LG",
+        "math.NA",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.06030",
+      "pdf_url": "https://arxiv.org/pdf/2612.06030",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.05957",
+      "title": "Sharp Berry-Esseen bounds for weakly dependent sums under Bartlett studentization",
+      "abstract": "In this paper, we study normal approximation for sums of centered, weakly dependent random variables studentized by the Bartlett variance estimator, allowing for nonstationarity and two-sided dependence. Suppose that the third absolute moments are uniformly bounded and that the variances of block sums admit a common lower bound that grows linearly with block length. If the physical dependence coefficients are summable with weight $1+|h|$ at lag $h$, we obtain a Berry-Esseen bound of order $n^{-1/2}$ for the bandwidth $\\lfloor\\sqrt{n}\\rfloor$. The proof combines $m$-dependent approximation and Stein's method with a randomized concentration inequality approach. We also show that the exponent $1$ in the dependence condition is sharp. For every variance estimator based only on the observations, we construct a stationary Gaussian process with an unknown mean for which the studentized sum fails to attain the $n^{-1/2}$ rate, although the dependence condition holds with weight $(1+|h|)^{a}$ for every $0\\le a<1$.",
+      "authors": [
+        "Zhi-Jun Cai",
+        "Chao Lu",
+        "Zhuo-Song Zhang"
+      ],
+      "published": "2026-12-03T15:47:48Z",
+      "updated": "2026-12-03T15:47:48Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05957",
+      "pdf_url": "https://arxiv.org/pdf/2612.05957",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.05944",
+      "title": "Limit-Cycle Statistics on GFF/GMC-Driven Random Surfaces",
+      "abstract": "For an overdamped particle on annular graphs with Gaussian or Liouville slopes, we obtain local-time limits for cycle-counting measures in the Gaussian and weak-amplitude subcritical Liouville regimes. For $\\sqrt2\\leγ<2$, fixed-radius one-turn limits are deterministic, while weak-amplitude attracting and repelling cycle counts diverge. At natural amplitude and nonzero bias, the occupied-cell exponent is $1-\\frac12(γ/2-1/γ)^2$ for $\\sqrt2\\leγ<2$.",
+      "authors": [
+        "Chunhao Cai"
+      ],
+      "published": "2026-12-03T15:43:51Z",
+      "updated": "2026-12-03T15:43:51Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math-ph",
+        "math.DS"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05944",
+      "pdf_url": "https://arxiv.org/pdf/2612.05944",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.05941",
+      "title": "Proving the Spielman-Teng bound for Rademacher matrices",
+      "abstract": "Let $\\sB$ be an $n\\times n$ matrix whose entries are independent and uniformly distributed on $\\{-1,1\\}$, and let $\\smin(\\sB)$ be its least singular value. We prove that $\\Prob(\\sqrt n\\,\\smin(\\sB)\\le x)\\le x+e^{-cn}$ for all $n\\ge1$ and $x\\ge0$, where $c>0$ is an absolute constant. This is the bound conjectured by Spielman and Teng.",
+      "authors": [
+        "Shuyang Gong"
+      ],
+      "published": "2026-12-03T15:42:53Z",
+      "updated": "2026-12-03T15:42:53Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math.CO"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05941",
+      "pdf_url": "https://arxiv.org/pdf/2612.05941",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.05905",
+      "title": "On propagation of (strong-)convexity by real martingale diffusions",
+      "abstract": "Martingale diffusions on the real line propagate convexity: the expected value of a convex function of the process at a given time is a convex function of its starting point. This well-known fact is for instance important in mathematical finance, as it leads to comparison results for option prices and strategies. In this article we recover this propagation of convexity result via an elementary probabilistic approach based on Erlang's method of stages. In fact, for regular functions the same arguments allow us to compute the second derivative of the expected value with respect to the starting point, in turn yielding various propagation of strong convexity results which seem to be novel.",
+      "authors": [
+        "Julio Backhoff",
+        "Armand Ley",
+        "Clara Unterberger"
+      ],
+      "published": "2026-12-03T15:27:05Z",
+      "updated": "2026-12-03T15:27:05Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "q-fin.MF"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05905",
+      "pdf_url": "https://arxiv.org/pdf/2612.05905",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.05812",
+      "title": "On the unique Markovian selection of integral curves of a vector field singular over a countable set of times",
+      "abstract": "Let $D\\subset\\mathbb{R}$ be a closed countable set, and let $\\mathbf{b}$ be a divergence-free vector field which satisfies a growth hypothesis at infinity. Assume that $\\mathbf{b}\\in L^1_{loc}(\\mathbb{R}\\setminus D;BV_{loc}(\\mathbb{R}^d;\\mathbb{R}^d))$. We prove that there exists a unique incompressible measure concentrated on integral curves of $\\mathbf{b}$ which satisfies the Markov property. As a consequence, we obtain a new selection principle for the associated continuity equation. Let $β:\\mathbb{R}\\to[0,+\\infty)$ be strictly convex with $β(0)=0$. For every bounded initial datum $\\barρ$ with $\\intβ(\\barρ)\\,dx<+\\infty$, the continuity equation admits a unique bounded solution whose total entropy $\\intβ(ρ_t)\\,dx$ is non-increasing in time. This solution does not depend on $β$, and it is transported by the Markovian measure. In particular, monotonicity of a single entropy, such as the square of the $L^2$ norm, selects a unique solution. We also provide an example of a vector field in $L^1_{loc}(\\mathbb{R}\\setminus\\{0\\};BV_{loc}(\\mathbb{R}^2;\\mathbb{R}^2))$ admitting an incompressible measure on its integral curves that is not Markovian.",
+      "authors": [
+        "Jules Pitcho"
+      ],
+      "published": "2026-12-03T14:33:04Z",
+      "updated": "2026-12-04T11:18:18Z",
+      "primary_category": "math.AP",
+      "categories": [
+        "math.AP",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05812",
+      "pdf_url": "https://arxiv.org/pdf/2612.05812",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.05782",
+      "title": "Pathwise nonuniqueness for fractional Volterra equations in the subcritical regime",
+      "abstract": "We prove pathwise nonuniqueness for nonnegative stochastic Volterra equations with kernel $K_a(t)=t^{a-1}/Γ(a)$, affine drift $b+βx$, and diffusion coefficient $σx^γ$ throughout the strictly subcritical range $0<γ<1/(2a)$, where $1/2<a<1$. The result holds for $x_0,b\\ge0$ with $x_0+b>0$, $β\\in\\mathbb R$, and $σ>0$, and includes the square-root case. Combined with the known pathwise uniqueness results, this establishes the sharpness of the regularity threshold $γ_c=1/(2a)$ under the common assumptions, away from the endpoint. The proof uses conditional probability kernels to couple an interacting immigrant clan approximation to a given weak solution under a common Brownian driver. A drift-adjusted resolvent allows us to compare newborn clan mass with the restarted mass of the given solution. Exponential tests control the historical contribution, while size biasing and a Bessel time change yield lower bounds for clan mass. Mass-ratio estimates and aggregation over clans give a positive-probability separation estimate uniform in the approximation parameter. A joint limit preserves this separation and produces two global nonnegative continuous solutions driven by the same Brownian motion.",
+      "authors": [
+        "Jie Xiong",
+        "Jiayu Zheng"
+      ],
+      "published": "2026-12-03T14:20:13Z",
+      "updated": "2026-12-03T14:20:13Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05782",
+      "pdf_url": "https://arxiv.org/pdf/2612.05782",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-04",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.05685",
+      "title": "Quantitative Blow-Up and Maximal Solutions for McKean--Vlasov Diffusions",
+      "abstract": "We study maximal solutions, blow-up, and well-posedness for McKean--Vlasov diffusions. Under a local Lyapunov condition, we construct maximal weak solutions in a prescribed Lyapunov moment class by introducing a concatenation argument for local martingale solutions, while preserving consistency between the processes and the time marginal laws. Then we develop a unified framework to study the blow-up of the Lyapunov moment and derive explicit two-sided bounds on the maximal lifetime. These estimates determine the sharp blow-up rate when the growth exponents agree. Moreover, in the case with matching coefficients, they also yield the exact blow-up time. We also establish strong and weak well-posedness in two settings, one with a decoupled local Lipschitz condition and the other with a fully local Lipschitz condition and a factorized drift. In the latter setting, the dependence on the law is measured by a polynomially weighted Lipschitz distance that metrizes the $L^p$-Wasserstein topology. For the associated nonlinear Fokker--Planck equations, we establish the existence of maximal measure-valued solutions and obtain corresponding blow-up and well-posedness results. We apply our results to a mean-field model that includes Stein variational gradient descent and its stochastic variant. For this model, we establish a transition between moment blow-up and global existence, which also indicates that additive noise can accelerate blow-up in mean-field dynamics. This contrasts with the regularization by noise observed in classical SDEs. Further applications include the ensemble Kalman sampler and consensus-based optimization in machine learning.",
+      "authors": [
+        "Wei Hong",
+        "Wei Liu",
+        "Wilhelm Stannat"
+      ],
+      "published": "2026-12-03T13:36:46Z",
+      "updated": "2026-12-03T13:36:46Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.05685",
+      "pdf_url": "https://arxiv.org/pdf/2612.05685",
+      "score": 0,
+      "matched_keywords": [],
       "announced": "2026-12-04",
       "own": false,
       "coauthors": [],
@@ -1694,13 +1935,13 @@
     {
       "id": "2612.03644",
       "title": "Langevin versus Kalman--Langevin: Fisher-information decay beyond quadratic targets",
-      "abstract": "We study Kalman--Langevin dynamics, whose diffusion matrix is the covariance of the current probability density, establish their well-posedness, and compare their convergence property at large time with that of ordinary Langevin dynamics. For $π\\propto e^{-U}$ with $U\\in C^2(\\R^d)$ and $0<α\\Id\\preceq\\nabla^2U\\preceqβ\\Id$, both the covariance-weighted and the classical relative Fisher information decay exponentially along Kalman--Langevin dynamics at an explicit rate $2μ(Σ_π)$, where \\[ μ(Σ):=\\inf_{x\\in\\R^d} λ_{\\min}\\bigl(Σ^{1/2}\\nabla^2U(x)Σ^{1/2}\\bigr), \\qquad Σ_π=\\Cov(π), \\] is affine invariant and satisfies $α/β\\leqμ(Σ_π)\\leq1$. Compared with the rate $2α$ for ordinary Langevin, these curvature-based guarantees favor Kalman--Langevin when $β<1$ and ordinary Langevin when $α>1$. In the regime $α<1<β$, particle experiments show that either dynamics can dominate the other depending on the initial distribution of the dynamics.",
+      "abstract": "We study Kalman--Langevin dynamics, whose diffusion matrix is the covariance of the current probability density, establish their well-posedness, and compare their convergence property at large time with that of ordinary Langevin dynamics. For $π\\propto e^{-U}$ with $U\\in C^2(\\mathbb{R}^d)$ and $0<α\\mathbf{I}_d\\preceq\\nabla^2U\\preceqβ\\mathbf{I}_d$, both the covariance-weighted and the classical relative Fisher information decay exponentially along Kalman--Langevin dynamics at an explicit rate $2μ(Σ_π)$, where $$ μ(Σ):=\\inf_{x\\in\\mathbb{R}^d} λ_{\\min}\\bigl(Σ^{1/2}\\nabla^2U(x)Σ^{1/2}\\bigr), \\qquad Σ_π=\\operatorname{Cov}(π), $$ is affine invariant and satisfies $α/β\\leqμ(Σ_π)\\leq1$. Compared with the rate $2α$ for ordinary Langevin, these curvature-based guarantees favor Kalman--Langevin when $β<1$ and ordinary Langevin when $α>1$. In the regime $α<1<β$, particle experiments show that either dynamics can dominate the other depending on the initial distribution of the dynamics.",
       "authors": [
         "Ibrahim Ekren",
         "Qi Feng"
       ],
       "published": "2026-12-02T11:28:40Z",
-      "updated": "2026-12-02T11:28:40Z",
+      "updated": "2026-12-03T16:48:24Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -4968,12 +5209,12 @@
     {
       "id": "2611.38737",
       "title": "Sticky Walsh Diffusions with General Spinning Measures",
-      "abstract": "We study sticky Walsh diffusions with a general, possibly non-atomic, spinning measure and ray-dependent drift and diffusion coefficients. Stickiness is encoded by an occupation-time/local-time relation and the angular dynamics by a local-time splitting property, leading to an integral Wentzell boundary condition at the vertex. We characterize these diffusions through a de-stickifying time change and establish existence and uniqueness in distribution under suitable assumptions. Using the generalized Freidlin--Sheu formula, we obtain the associated martingale problem and a local Dynkin formula. Under additional global regularity and uniform ellipticity assumptions, we identify the full infinitesimal-generator domain on a Banach space of uniformly tree-continuous functions vanishing at radial infinity and derive an explicit resolvent formula. We also study small-radius exits from the vertex, obtaining first-order asymptotics for the mean exit time and expected vertex occupation time. We derive an exact joint Laplace transform of the exit time, vertex occupation time, and outgoing direction. This shows that the vertex occupation time is exponentially distributed and independent of the outgoing direction, and yields an explicit scale-function formula for the angular exit distribution. As the exit radius $δ$ tends to zero, this distribution converges to the spinning measure in total variation at rate $O(δ)$, while the normalized exit time and direction converge jointly in distribution.",
+      "abstract": "We study sticky Walsh diffusions with a general, possibly non-atomic, spinning measure and ray-dependent drift and diffusion coefficients. Stickiness is encoded by an occupation-time/local-time relation and the angular dynamics by a local-time splitting property, leading to an integral Wentzell boundary condition at the vertex. We characterize these diffusions through a de-stickifying time change and establish existence and uniqueness in distribution under suitable assumptions. Using the generalized Freidlin--Sheu formula, we establish the martingale identities associated with the integral Wentzell boundary condition and derive a local Dynkin formula. Under additional global regularity and uniform ellipticity assumptions, we identify the full infinitesimal-generator domain on a Banach space of uniformly tree-continuous functions vanishing at radial infinity and derive an explicit resolvent formula. We also study small-radius exits from the vertex, obtaining first-order asymptotics for the mean exit time and expected vertex occupation time. We derive an exact joint Laplace transform of the exit time, vertex occupation time, and outgoing direction. This shows that the vertex occupation time is exponentially distributed and independent of the outgoing direction, and yields an explicit scale-function formula for the angular exit distribution. As the exit radius $δ$ tends to zero, this distribution converges to the spinning measure in total variation at rate $O(δ)$, which is sharp in general. The normalized exit time and outgoing direction converge jointly to independent limits, with an exponential law of mean $η$ and the spinning measure, respectively.",
       "authors": [
         "Wajdi Touhami"
       ],
       "published": "2026-11-28T11:00:10Z",
-      "updated": "2026-11-28T11:00:10Z",
+      "updated": "2026-12-04T16:43:07Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
@@ -5105,6 +5346,30 @@
       ],
       "abs_url": "https://arxiv.org/abs/2611.37827",
       "pdf_url": "https://arxiv.org/pdf/2611.37827",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-11-30",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.07048",
+      "title": "The Real and the Symmetric Doubly Stochastic Inverse Eigenvalue Problems Are Different for All $n \\ge 4$",
+      "abstract": "Let $\\mathrm{RDIEP}_n$ and $\\mathrm{SDIEP}_n$ denote the sets of real $n$-tuples that occur as the spectrum of an $n \\times n$ doubly stochastic matrix and of an $n \\times n$ symmetric doubly stochastic matrix, respectively. While $\\mathrm{RDIEP}_n = \\mathrm{SDIEP}_n$ for $n \\le 2$ (trivially) and for $n = 3$ (Mourad et al., 2013), Mourad (2012) posed as an open problem whether $\\mathrm{RDIEP}_n$ and $\\mathrm{SDIEP}_n$ are equal for $n \\ge 4$, asking for the doubly stochastic analogue of the separation between the real and symmetric nonnegative inverse eigenvalue problems. We resolve this problem completely for every dimension: $\\mathrm{RDIEP}_n = \\mathrm{SDIEP}_n$ if and only if $n \\le 3$, and $\\mathrm{RDIEP}_n \\neq \\mathrm{SDIEP}_n$ for every integer $n \\ge 4$. For all even $n \\ge 4$, we give a completely self-contained elementary proof using an explicit $4 \\times 4$ rational doubly stochastic matrix $D_4$ (with denominator $20$), a trace-cube inequality reduced to a positive homogeneous quartic on the unit $3$-simplex, and block direct sums with the $2 \\times 2$ reversal matrix. For $n = 5$ and every $n \\ge 7$, we exhibit an explicit $5 \\times 5$ trace-zero rational doubly stochastic matrix $D_5$ (with denominator $16$) whose spectrum violates the McDonald--Neumann / Loewy--McDonald necessary condition $λ_2 + λ_5 \\le 0$ for trace-zero $5 \\times 5$ symmetric nonnegative matrices, establishing the stronger separation $\\mathrm{RDIEP}_n \\not\\subseteq \\mathrm{SNIEP}_n$ for $n = 5$ and all $n \\ge 7$.",
+      "authors": [
+        "Sen Cao"
+      ],
+      "published": "2026-11-27T16:40:09Z",
+      "updated": "2026-11-27T16:40:09Z",
+      "primary_category": "math.RA",
+      "categories": [
+        "math.RA",
+        "math.PR",
+        "math.SP"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.07048",
+      "pdf_url": "https://arxiv.org/pdf/2612.07048",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-11-30",
