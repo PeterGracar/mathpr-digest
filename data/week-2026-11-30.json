@@ -7,9 +7,9 @@
   "complete": true,
   "finalized": false,
   "data_through": "2026-12-04",
-  "total_submissions": 244,
-  "fetched": 244,
-  "generated_at": "2026-12-07T11:34:58Z",
+  "total_submissions": 246,
+  "fetched": 246,
+  "generated_at": "2026-12-08T13:14:32Z",
   "entries": [
     {
       "id": "2612.05323",
@@ -512,6 +512,36 @@
         "phase transition"
       ],
       "announced": "2026-12-03",
+      "own": false,
+      "coauthors": [],
+      "bucket": "medium"
+    },
+    {
+      "id": "2612.00447",
+      "title": "Shared Reusable Protection in Household Networks: Exact Epidemic Persistence Exponents",
+      "abstract": "We study SIS epidemics on household networks where members share reusable protective units. Each unit protects one member at a time, and members decide when to take or release it through log-linear learning, coupling protection occupancy to epidemic dynamics. For arbitrary connected household graphs with fewer units than members in each household, we derive an exact persistence exponent $b$, measuring the difficulty of escaping the endemic phase, and characterize long-run infection regimes in a specified joint rare-event limit. The key mechanism is a voluntary hand-off that isolates a household's last unprotected infection without waiting for recovery. A bound on every escape path and an attaining construction show that the gain over fixed assignment is determined by the largest set of pairwise nonadjacent households with units. This yields an exact capacity design rule: opening a new pool can provide twice the exponent reduction of adding a unit to an existing pool. We characterize the minimum equal-cost investment and prove that budget feasibility is NP-complete. Count-chain computations show when sharing and nonadjacent placement shorten outbreaks at fixed epidemic rates, and identify regimes where degree-first placement performs better.",
+      "authors": [
+        "Abbasali Koochakzadeh",
+        "Joseph G. Makin"
+      ],
+      "published": "2026-11-30T22:11:58Z",
+      "updated": "2026-11-30T22:11:58Z",
+      "primary_category": "cs.GT",
+      "categories": [
+        "cs.GT",
+        "cs.SY",
+        "math.PR",
+        "physics.soc-ph",
+        "q-bio.PE"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.00447",
+      "pdf_url": "https://arxiv.org/pdf/2612.00447",
+      "score": 5,
+      "matched_keywords": [
+        "epidemic",
+        "sis"
+      ],
+      "announced": "2026-12-02",
       "own": false,
       "coauthors": [],
       "bucket": "medium"
@@ -2234,7 +2264,7 @@
     {
       "id": "2612.02887",
       "title": "Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics",
-      "abstract": "Multi-period multi-asset martingale optimal transport (MOT) fixes the one-dimensional risk-neutral marginals of each asset at each date but leaves cross-asset and intertemporal dependence largely unspecified. We augment this framework with finitely many statically traded observables for robust pricing and hedging. This observable-augmented MOT (OA-MOT) adds linear pricing constraints to one-dimensional marginal calibration, with multipliers that are static positions enlarging the static hedge space beyond separable vanilla portfolios. Under continuous separable integrable growth bounds and a relative-interior condition on observable prices, we prove augmented duality and show that an optimal martingale law and optimal observable multipliers exist, including for barrier payoffs and observables with marginal-null discontinuities. Under irreducibility of the marginal sequences, we also obtain a limiting global hedge with the contact-set property, whose individual static potentials need not be integrable. We then construct the corresponding sparse linear programs, whose optimal row duals are explicit super- and sub-hedging certificates. We test the method on a three-date SPX/NDX worst-of autocallable on grids with $10^{12}$ paths. When the marginals and 30 observable prices come from a synthetic martingale law and are imposed exactly, the prices narrow the robust interval by 47%-66% across four dependence scenarios. When the marginals, the 30 prices and an autocall price come from an independent benchmark pricing library and the observable prices are imposed in $\\pm5\\%$ bands, the interval narrows by 48% and contains the benchmark autocall price.",
+      "abstract": "Multi-period multi-asset martingale optimal transport (MOT) fixes the one-dimensional risk-neutral marginals of each asset at each date but leaves cross-asset and intertemporal dependence largely unspecified. We augment this framework with finitely many statically traded observables for robust pricing and hedging. This observable-augmented MOT (OA-MOT) adds linear pricing constraints to one-dimensional marginal calibration, with multipliers that are static positions enlarging the static hedge space beyond separable vanilla portfolios. Under continuous separable integrable growth bounds and a relative-interior condition on observable prices, we prove augmented duality and show that an optimal martingale law and optimal observable multipliers exist, including for barrier payoffs and observables with marginal-null discontinuities. Under irreducibility of the marginal sequences, we also obtain a limiting global hedge with the contact-set property, whose individual static potentials need not be integrable. We then construct the corresponding sparse linear programs, whose optimal row duals are explicit super- and sub-hedging certificates. We test the method on a three-year SPX/NDX worst-of autocallable with annual observation dates, on grids with $10^{12}$ paths. When the marginals and 30 observable prices come from a synthetic martingale law and are imposed exactly, the prices narrow the robust interval by 47%-66% across four dependence scenarios. When the marginals, the 30 prices and an autocall price come from an independent benchmark pricing library and the observable prices are imposed in $\\pm5\\%$ bands, the interval narrows by 48% and contains the benchmark autocall price.",
       "authors": [
         "Charlie Che",
         "Pradeepta Das",
@@ -2242,7 +2272,7 @@
         "Yue Sun"
       ],
       "published": "2026-12-01T23:21:35Z",
-      "updated": "2026-12-01T23:21:35Z",
+      "updated": "2026-12-05T03:01:57Z",
       "primary_category": "q-fin.MF",
       "categories": [
         "q-fin.MF",
@@ -2331,13 +2361,13 @@
     },
     {
       "id": "2612.02204",
-      "title": "Spectral gap, stability, and $\\mathbb{Z}_2$ topological order for triangular-lattice Rokhsar-Kivelson and Moessner-Sondhi quantum dimer models",
-      "abstract": "We prove that the standard Moessner-Sondhi quantum dimer model $H_{\\rm MS}(t,V)$ on the triangular lattice has a gapped $\\mathbb{Z}_2$ topological liquid phase. On even-area tori of bounded aspect ratio, at the Rokhsar-Kivelson point $V=t$, every topological sector contains exactly one non-frozen component of the 4-cycle flip graph, of uniform weight $1-O(e^{-cN})$; all other components are frozen staggered singletons. The 4-cycle RK dynamics has a volume-independent spectral gap on each liquid branch, and the liquid RK states inherit local topological quantum order and the $\\mathrm{Rep}\\,D(\\mathbb{Z}_2)$ sector structure. For every fixed small $λ=(t-V)/t>0$ and large volume, $H_{\\rm MS}$ has four ground states split by $O(te^{-cL})$, a gap $t\\min\\{g,aλN\\}$ above them, and a uniformly gapped quasi-local path to the $\\{4,6,8\\}$ reference liquid. These results combine an analytic theory of the $\\{4,6,8\\}$-cycle Kenyon-Remila RK Hamiltonian with exact integer/SAT certificates. For the $\\{4,6,8\\}$ model with general positive flip rates we prove, without computer assistance, a uniform torus gap, fourfold degeneracy and LTQO, a gap on fat domains, open-ball perturbative stability, and a complete classification of strict-cone superselection sectors as $\\mathrm{Rep}\\,D(\\mathbb{Z}_2)$, excluding the double-semion phase. Code and certificates: doi:10.5281/zenodo.24704072.",
+      "title": "Spectral gap, stability, and $\\mathbb{Z}_2$ topological order for isotropic and anisotropic triangular-lattice quantum dimer models",
+      "abstract": "We prove that the standard pure $4$-cycle Moessner-Sondhi (MS) quantum dimer model $H_{\\mathrm{MS}}(t,V)$ on large bounded-aspect-ratio even-area triangular tori has a gapped $\\mathbb{Z}_2$ topological liquid phase for $V<t$ near the Rokhsar-Kivelson (RK) point $V=t$, and extend both the $\\{4,6,8\\}$- and $4$-cycle gap and off-RK stability theories across $(1,1,z)$, $z\\in(0,1]$, toward the critical square-lattice limit $z\\downarrow 0$. At $z=1,V=t$, each sector has a unique non-frozen pure-lozenge component of weight $1-O(e^{-cN})$ (all others are period-$4$ frozen singletons, $\\dim\\ker H^{(4)}\\le 16$), with uniform liquid-branch gap $g_*>0$, liquid-state local topological quantum order (LTQO), and infinite-plane $\\mathrm{Rep}\\,D(\\mathbb{Z}_2)$ order. For fixed small $λ=(t-V)/t>0$ and large $N$, $H_{\\mathrm{MS}}$ has four ground states split by $O(te^{-cL})$, gap $\\ge t\\min\\{g,aλN\\}$ above them (extending to edge qubits for any $U>0$), and a uniformly gapped quasi-local path to the $\\{4,6,8\\}$ reference liquid. Our isotropic foundation is an analytic theory of the general-rate Kenyon-Remila (KR) $\\{4,6,8\\}$-cycle RK Hamiltonian, proving an aspect-ratio-free torus gap, fourfold degeneracy and LTQO, gaps on fat parallelograms and infinite-volume Gibbs measures, open-ball perturbative stability, and strict-cone superselection completeness $\\mathrm{Rep}\\,D(\\mathbb{Z}_2)$ (excluding double-semion order). Along $(1,1,z)$ on even square tori, a weak-tangent two-scale buffer establishes on every $[z_0,1]\\subset(0,1]$ uniform KR and pure $4$-cycle liquid gaps, exponential LTQO, open non-RK tubes around the KR line, and an extensive $V<t$ pure-lozenge liquid phase, with iterated-limit ($L\\to\\infty$, $z\\downarrow 0$) asymptotic gap upper bounds $8πz^2$ (KR) and $8(1-π^{-1})^2 z^4\\log(1/z)$ (pure $4$-cycle).",
       "authors": [
         "Yuanda Xu"
       ],
       "published": "2026-12-01T16:52:28Z",
-      "updated": "2026-12-01T16:52:28Z",
+      "updated": "2026-12-07T13:31:28Z",
       "primary_category": "cond-mat.str-el",
       "categories": [
         "cond-mat.str-el",
@@ -3481,14 +3511,14 @@
     },
     {
       "id": "2611.39617",
-      "title": "Ruin Probabilities under Stochastic Premium Income and Clustered Claims",
-      "abstract": "We investigate ultimate ruin and survival probabilities in insurance risk models with stochastic premium income and clustered claim arrivals. Cluster sizes are represented by multiple iterated Poisson processes (MIPPs), which provide a flexible family of compound-Poisson counting processes. We first derive a renewal-type equation for the survival probability when both premium and claim counts are MIPP-driven, and establish an exponential lower bound through an adjustment-coefficient martingale. We then study the special cases of ordinary Poisson premium arrivals and compound-Poisson premium counts, including transform formulae under exponential aggregate premium assumptions. For models that combine a deterministic premium rate with stochastic premium payments, we obtain an integro-differential equation, a corresponding adjustment-coefficient bound, and a Laplace-transform representation. Finally, we examine three classes of models with bounded claim-cluster sizes and derive explicit survival functions for selected exponential-claim specifications. The examples illustrate how cluster-size distributions and the composition of premium income affect survival probabilities when the mean surplus drift is held fixed.",
+      "title": "Using Multiple Iterated Poisson Processes to Estimate Survival Probabilities under Stochastic Premium Income and Claim Clustering",
+      "abstract": "We investigate ultimate survival probabilities in insurance risk models with stochastic premium income and clustered claim arrivals. To describe cluster sizes, we use multiple iterated Poisson processes (MIPPs), a flexible family of compound-Poisson counting processes. When both premium and claim counts are governed by MIPPs, we obtain a renewal-type equation for the survival probability and establish an exponential lower bound using an adjustment-coefficient martingale. We next examine ordinary Poisson premium arrivals and compound-Poisson premium counts as special cases, deriving transform formulas for exponentially distributed aggregate premiums. For models with both a fixed premium rate and random premium payments, we obtain an integro-differential equation, a corresponding adjustment-coefficient bound, and a Laplace-transform representation. Finally, we examine three classes of models with bounded claim-cluster sizes and derive explicit survival functions for selected cases with exponentially distributed claim amounts. The examples illustrate that the cluster-size distribution and the composition of premium income can affect survival probabilities even when the mean surplus drift is held constant.",
       "authors": [
         "Dongdong Hu",
         "Hasanjan Sayit"
       ],
       "published": "2026-11-29T12:33:10Z",
-      "updated": "2026-11-29T12:33:10Z",
+      "updated": "2026-12-06T11:07:06Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
@@ -4365,13 +4395,13 @@
     {
       "id": "2611.40512",
       "title": "The random $k$-SAT threshold is at most the survey propagation prediction",
-      "abstract": "We prove that the random $3$-SAT threshold is at most $4.26678429403$. More generally, we prove that for every $k\\ge3$, the random $k$-SAT threshold is at most the value predicted by Survey Propagation. For all $k\\ge 3$ and $b \\ge 2$, we show how to compute an interval of width $10^{-b}$ containing this value in $O(k^2b^{10})$ bit operations.",
+      "abstract": "We prove that the random $3$-SAT threshold is at most $4.2667842940245$. More generally, for every $k\\ge3$, the random $k$-SAT threshold is at most the value predicted by survey propagation. For every $b\\ge2$, our deterministic algorithm encloses this prediction in a certified interval of width $10^{-b}$ using $O(b^4+k)$ bit operations up to logarithmic factors.",
       "authors": [
         "Dimitris Achlioptas",
         "Fedor Vorobyev"
       ],
       "published": "2026-11-30T05:56:43Z",
-      "updated": "2026-11-30T05:56:43Z",
+      "updated": "2026-12-06T20:56:08Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -4526,6 +4556,30 @@
       ],
       "abs_url": "https://arxiv.org/abs/2611.40129",
       "pdf_url": "https://arxiv.org/pdf/2611.40129",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-01",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.11102",
+      "title": "Ordering, Polarization and Priors",
+      "abstract": "Representation theory enters physics by representing symmetries as linear transformations. Yet operator ordering, the selection of irreducible sectors, and probabilistic interpretation are usually treated separately. We show that on a flat Kähler covariance cell they arise from one structure. Fronsdal's invariant equations determine the star exponential up to an ordering function on translations and a character on compact rotations. The weight labels the coadjoint orbit and fixes its Casimir data, hence its symplectic size. For the Heisenberg orbit its central component is $1/λ$, the inverse covariance-cell scale. On compact rotations, character freedom shifts the chosen normalization of the moment map and is read as the zero-point energy. The ordering function is the characteristic function of a statistical prior, while the star polarization selecting the irreducible sector uniquely fixes the Gaussian prior of the cell. Symmetrization corresponds to the point mass prior and is the only ordering covariant under the full symplectic group.",
+      "authors": [
+        "Carlos Alberto Alcalde"
+      ],
+      "published": "2026-11-29T22:07:41Z",
+      "updated": "2026-11-29T22:07:41Z",
+      "primary_category": "math-ph",
+      "categories": [
+        "math-ph",
+        "math.PR",
+        "physics.class-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.11102",
+      "pdf_url": "https://arxiv.org/pdf/2612.11102",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-12-01",
@@ -5614,14 +5668,14 @@
     {
       "id": "2611.37188",
       "title": "The $t$-spacing test for a spiked tensor",
-      "abstract": "We observe one symmetric tensor $Y=λ\\,e^{\\otimes k}+σW$ of odd order $k$ on $\\mathbb R^{d}$, with Gaussian noise $W$, and test $λ=0$. The observation does not determine the noise level $σ$, so a test that uses it needs external information. The $t$-spacing test of Azaïs, Dalmao, and De Castro needs none and is exact at every $σ$, $k$ and $d$, in closed form. We study its power. At every $λ$ we bound the probability that the test misses a signal of amplitude $λ$ by a noncentral Student distribution function. At fixed $(k,d)$ this probability decays exponentially in~$λ^{2}$ as $λ$ grows, and we identify the rate. The rate is below the lower bound we prove for the rate of the known-variance spacing test. It tends to this bound as~$d$ grows. As $d$ grows at fixed $k$, the power tends to one when $λ/σ$ is a large enough multiple of $\\sqrt d$. The test also returns an estimator of the direction~$e$, the maximiser of the profile likelihood. It is asymptotically minimax as $λ$ grows, with the sharp constant $(d-1)/(kλ^{2})$ for the risk $\\mathbb{E}\\sin^{2}\\angle(\\hat e,e)$: a Bayesian Cramér--Rao lower bound valid at every $λ$, and an upper bound with the same leading term.",
+      "abstract": "We observe one symmetric tensor $Y=λ\\,e^{\\otimes k}+σW$ of odd order $k$ on $\\mathbb R^{d}$, with Gaussian noise $W$, and test $λ=0$. The observation does not determine the noise level $σ$, so a test that uses it needs external information. The $t$-spacing test of Azaïs, Dalmao, and De Castro needs none and is exact at every $σ$, $k$ and $d$, in closed form. We study its power. At every $λ$ we bound the probability that the test misses a signal of amplitude $λ$, at signal-to-noise ratio $λ/σ$, by a noncentral Student distribution function. At fixed $(k,d)$ this probability decays exponentially in $(λ/σ)^{2}$ as $λ/σ$ grows, and we identify the rate. The rate is below the lower bound we prove for the rate of the known-variance spacing test. It tends to this bound as $d$ grows. As $d$ grows at fixed $k$, the power tends to one when $λ/σ$ is a large enough multiple of $\\sqrt d$. The test also returns an estimator of the direction $e$, the maximiser of the profile likelihood. It is asymptotically minimax as $λ/σ$ grows, with the sharp constant $(d-1)σ^{2}/(kλ^{2})$ for the risk $\\mathbb{E}\\sin^{2}\\angle(\\hat e,e)$: a Bayesian Cramér--Rao lower bound valid at every $λ$, and an upper bound with the same leading term.",
       "authors": [
         "Jean-Marc Azaïs",
         "Federico Dalmao",
         "Yohann De Castro"
       ],
       "published": "2026-11-27T10:18:02Z",
-      "updated": "2026-11-27T10:18:02Z",
+      "updated": "2026-12-07T13:44:17Z",
       "primary_category": "math.ST",
       "categories": [
         "math.ST",
