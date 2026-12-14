@@ -4,12 +4,12 @@
   "iso_year": 2026,
   "iso_week": 50,
   "category": "math.PR",
-  "complete": false,
+  "complete": true,
   "finalized": false,
   "data_through": "2026-12-11",
-  "total_submissions": 213,
-  "fetched": 213,
-  "generated_at": "2026-12-11T18:12:21Z",
+  "total_submissions": 214,
+  "fetched": 214,
+  "generated_at": "2026-12-14T17:27:20Z",
   "entries": [
     {
       "id": "2612.17217",
@@ -268,7 +268,7 @@
         "Andres Contreras-Hip"
       ],
       "published": "2026-12-04T19:14:46Z",
-      "updated": "2026-12-04T19:14:46Z",
+      "updated": "2026-12-10T20:04:41Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -1139,12 +1139,12 @@
     {
       "id": "2612.16909",
       "title": "Cohen-Lenstra statistics for determinantal 2-hypertrees",
-      "abstract": "We settle the conjecture of Kahle and Newman for every odd prime \\(p\\), establishing the Cohen--Lenstra limit law for the \\(p\\)-primary first homology of determinantal \\(2\\)-hypertrees. More generally, we determine when adjoining \\(u\\) triangles yields the Cohen--Lenstra law with parameter~\\(u\\) and when their boundary classes are jointly equidistributed given the hypertree.",
+      "abstract": "We settle the conjecture of Kahle and Newman for every odd prime $p$, establishing the Cohen-Lenstra limit law for the $p$-primary first homology of determinantal $2$-hypertrees. More generally, we determine when adjoining $u$ triangles yields the Cohen-Lenstra law with parameter $u$ and when their boundary classes are jointly equidistributed given the hypertree.",
       "authors": [
         "Jiwan Jung"
       ],
       "published": "2026-12-10T15:15:29Z",
-      "updated": "2026-12-10T15:15:29Z",
+      "updated": "2026-12-11T13:25:22Z",
       "primary_category": "math.CO",
       "categories": [
         "math.CO",
@@ -1152,6 +1152,28 @@
       ],
       "abs_url": "https://arxiv.org/abs/2612.16909",
       "pdf_url": "https://arxiv.org/pdf/2612.16909",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-11",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.17514",
+      "title": "The optimal stopping problem in a progressively enlarged filtration: before and after the random time",
+      "abstract": "Let $τ$ be a random time and $\\G$ the progressive enlargement of a filtration $\\F$ with $τ$. The $\\G$-optimal stopping problem is well understood when the reward is stopped at $τ$. We consider instead a general $\\G$-adapted reward on a finite or infinite horizon, which may keep evolving after $τ$. Using a canonical product space that carries the joint law of $(ω,τ(ω))$, we prove that, for an arbitrary random time and without any assumption on its Azéma supermartingale $G$, the $\\G$-Snell envelope coincides after $τ$ with the pull-back of a Snell envelope on the product space, and before $τ$ with $(U-\\widetilde A)/G$, where $U$ is the $\\F$-Snell envelope of an explicit $\\F$-reward that incorporates the value at default. We characterise the optimal stopping times, describe the minimal and maximal ones, give the semimartingale decomposition of the value process, and relax the integrability assumptions. When the reward is stopped at $τ$, we recover the main results of Choulli and Alsheyab. Under Jacod's absolute continuity hypothesis, all objects become $\\F$-observable through a measurable family of density-weighted $\\F$-Snell envelopes. In intensity models, the problem reduces to a family of reflected BSDEs after default and a single reflected BSDE before default, whose driver contains the value at default.",
+      "authors": [
+        "Badr Elmansouri"
+      ],
+      "published": "2026-12-10T13:49:02Z",
+      "updated": "2026-12-10T13:49:02Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.17514",
+      "pdf_url": "https://arxiv.org/pdf/2612.17514",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-12-11",
@@ -2083,13 +2105,13 @@
     },
     {
       "id": "2612.14138",
-      "title": "Slicing the hypercube requires $n^{8/9}$ hyperplanes",
-      "abstract": "We prove that every collection of hyperplanes slicing all edges of the $n$-dimensional hypercube has size $Ω(n^{8/9}/(\\log n)^C)$ for an absolute constant $C>0$. We construct a point on a face of the cube and round it to a vertex at which every incident edge of the face is unsliced.",
+      "title": "Slicing the hypercube requires $n^{1-o(1)}$ hyperplanes",
+      "abstract": "We prove that every collection of hyperplanes slicing all edges of the $n$-dimensional hypercube has size at least $n^{1-C/\\sqrt{\\log n}}$ for an absolute constant $C>0$ and all sufficiently large $n$. Given a family below this bound, we construct a point on a face of dimension $n-o(n)$ and round it to a vertex at which every incident edge of the face is unsliced.",
       "authors": [
         "Xinyuan Xie"
       ],
       "published": "2026-12-09T01:08:24Z",
-      "updated": "2026-12-09T01:08:24Z",
+      "updated": "2026-12-10T19:03:06Z",
       "primary_category": "math.CO",
       "categories": [
         "math.CO",
@@ -3029,13 +3051,13 @@
     {
       "id": "2612.12276",
       "title": "Invisible Hand Theorem at Walras's Bourse",
-      "abstract": "We present and study a model that gives a purely frequentist formulation of groping by Walras's auctioneer and applies to every aggregate economy of Debreu~(1959, §§~5.6--5.7). The sole primitive is Walras's bourse, a stochastic process of prices and reported imbalances satisfying Walras's law in expectation. The auctioneer's distribution-free groping rule determines which prices and reports the statistician observes. The statistician fits an economy to these observations using a single frequentist estimator that averages reported imbalances at nearby prices. We prove in the \\emph{Invisible Hand} theorem of the paper that, for every groping rule and every bourse with sufficient variation in prices (a \\emph{study}), the observed prices and the predictions have, almost surely, the same nonempty connected set of limit prices. Each limit price is a free-disposal equilibrium price of every aggregate economy consistent in expectation with either the original or the observed bourse. We also establish \\emph{frequentist invisibility}. Every price outside the common equilibrium set has a neighbourhood which, almost surely, the observed prices visit only finitely often. Every aggregate economy is consistent in expectation with some study, and every bourse admits infinitely many consistent aggregate economies.",
+      "abstract": "Léon Walras described tâtonnement as groping towards equilibrium without conscious direction amid the hustle and bustle of the bourse, where prices are criés au hasard (called out at random). Friedrich Hayek developed the informational dimension, with his thesis interpreted as stating that prices transmit information about aggregate relative scarcity and no more, and that the ever-changing economy cannot be evaluated or resampled at will. Modelling Walras's groping and Hayek's invisibility at the level of generality of classical general equilibrium theory has remained largely unresolved. It is perhaps the most important open problem in economics. In this paper we develop a stochastic model of Walras's bourse and prove an Invisible Hand theorem for that model that gives a purely frequentist formulation of groping by Walras's auctioneer and of Hayek's invisibility, and applies to every aggregate economy of Debreu (1959, Section 5.6). A coin-flip example involving two well-behaved economies with three commodities, randomised as in Green and Majumdar (1975), shows the generality of our result relative to the classical stability literature. We also use the Debreu-Sonnenschein-Mantel theorem to provide stronger invisibility results in a more specific setting of a disaggregated economy, where the disaggregation is not observed.",
       "authors": [
         "Rabee Tourky",
         "Nicholas Yannelis"
       ],
       "published": "2026-12-08T01:09:11Z",
-      "updated": "2026-12-08T01:09:11Z",
+      "updated": "2026-12-10T23:26:23Z",
       "primary_category": "math.ST",
       "categories": [
         "math.ST",
