@@ -7,9 +7,9 @@
   "complete": true,
   "finalized": false,
   "data_through": "2026-12-11",
-  "total_submissions": 214,
-  "fetched": 214,
-  "generated_at": "2026-12-14T17:27:20Z",
+  "total_submissions": 215,
+  "fetched": 215,
+  "generated_at": "2026-12-15T21:42:09Z",
   "entries": [
     {
       "id": "2612.17217",
@@ -1527,7 +1527,7 @@
         "Alexei Leahu"
       ],
       "published": "2026-12-09T20:24:21Z",
-      "updated": "2026-12-09T20:24:21Z",
+      "updated": "2026-12-12T22:57:38Z",
       "primary_category": "math.ST",
       "categories": [
         "math.ST",
@@ -2936,13 +2936,13 @@
     },
     {
       "id": "2612.12470",
-      "title": "A power improvement of the Hammersley--Welsh bound for square-lattice self-avoiding walks",
-      "abstract": "Let $c_n$ count nearest-neighbour self-avoiding walks of length $n$ from the origin of the square lattice, and let $μ$ be the connective constant. We prove that $\\log(c_n/μ^n)=o(n^{1/3})$ as $n\\to\\infty$ through all positive integers. The main estimate bounds the logarithm of the walk susceptibility by a constant times the square root of the expected height accumulated by a killed critical bridge renewal process. At an opened junction in the Hammersley--Welsh decomposition, neighbouring branches preserve their horizontal order at common renewal levels strictly below both remote ends, measured from the junction. The probability of satisfying this order constraint offsets a renewal factor in the count of middle bridges. An exponential tilt in the bridge height and qualitative sub-ballisticity then give the counting bound.",
+      "title": "Counting and displacement of square-lattice self-avoiding walks",
+      "abstract": "Let $c_n$ count $n$-step self-avoiding walks from the origin in the square lattice, and let $μ$ be the connective constant. We prove that $0\\le\\log(c_n/μ^n)\\le\\exp(C\\sqrt{\\log n})\\qquad(n\\ge2).$ The classical Hammersley--Welsh bound on this logarithmic correction is $O(\\sqrt n)$. Our bound is subpolynomial and holds at every length. The key is to count how many ways a bridge can be folded back on itself without creating an intersection. Reflecting the path between two possible folds creates a descent. The difficulty is to tell which descent we created. A second reflection bounds the number of possibilities. We obtain lower bounds for bridges and polygons at prescribed lengths and an error of at most $n^{-1/2+o(1)}$ in the two-step ratio limit. For each $0<γ<1$, the probability of diameter greater than $n\\exp(-c_γ\\sqrt{\\log n})$ is at most $\\exp(-n^γ)$ for all large $n$. For walks forbidding returns at time lags at most $k$, the growth constants satisfy $\\log(λ_k/λ_{k+2})\\le k^{-3/2+o(1)}$ along the even integers.",
       "authors": [
         "ZeHua Lu"
       ],
       "published": "2026-12-08T04:51:09Z",
-      "updated": "2026-12-08T04:51:09Z",
+      "updated": "2026-12-14T02:49:46Z",
       "primary_category": "math.CO",
       "categories": [
         "math.CO",
@@ -3207,7 +3207,7 @@
         "Oliver Riordan"
       ],
       "published": "2026-12-07T18:04:05Z",
-      "updated": "2026-12-07T18:04:05Z",
+      "updated": "2026-12-14T18:44:30Z",
       "primary_category": "math.CO",
       "categories": [
         "math.CO",
@@ -4809,13 +4809,13 @@
     },
     {
       "id": "2612.07517",
-      "title": "Allocating Restarts Across Instances: Tail Shape and the Value of Knowing the Optimum",
-      "abstract": "When a randomised heuristic is restarted on many instances and each keeps its best solution, how should a shared budget of restarts be split, and what is it worth to know each instance's optimal value, the floor? Without floor information, adaptation gains at most an exact ceiling: for independent restarts with known per-instance laws, no policy that does not know the floors beats a static split with per-instance stopping. For exponential outcomes on instances of equal scale this gain is zero; for uniform outcomes not knowing the floor costs exactly one third more. For smooth shapes such as Weibull and Gamma, learning the floor makes up for not knowing it only when the tail exponent is at least two, and then slowly; for general shapes, a Hellinger index of the floor bounds the loss from below. With floor information the optimality gap shrinks, and we give the price of an imperfect floor estimate and a guarded rule with a guaranteed worst case. On thirty-six datasets of stored restarts, rules derived from the theory gain little without floor information and much with it. In total cost the effect is small, because allocation acts only on the optimality gap.",
+      "title": "Allocating Restarts Across Instances: The No-Information Ceiling and the Value of Knowing the Optimum",
+      "abstract": "Randomised heuristics are restarted on many instances, each keeping its best solution. How should a shared restart budget be split, and when does adaptivity beat equal allocation? For independent restarts whose laws are known up to location, the best any policy can do without knowing the optimal values, however adaptive, is approached by a static budget split with per-instance stopping. This no-information ceiling needs only a finite mean; in a Weibull scale model it is bracketed by a heterogeneity part (scales differ) and a realisation part (draws reveal closeness to the optimum). For exponential outcomes of equal scale, equal allocation is exactly optimal at every integer budget, whereas knowing the optimal values halves the cost asymptotically; for uniform outcomes the unknown optimum costs exactly a factor 4/3 once u >= 2. We price imperfect estimates of the optimum exactly; our guarded rule, by default, is never worse than equal allocation of half the budget, whatever the estimate. Replays of stored runs (routing, job shops, black-box optimisation, 33 language-model pools; then TSP, assignment, MIPLIB, 104 hard job shops) place most adaptive gains where the theory predicts. For practice: invest in guarded estimates of the best value restarts reach, not in schedulers.",
       "authors": [
         "Jinhyung Bae"
       ],
       "published": "2026-12-04T14:02:57Z",
-      "updated": "2026-12-04T14:02:57Z",
+      "updated": "2026-12-13T12:49:41Z",
       "primary_category": "math.OC",
       "categories": [
         "math.OC",
@@ -5281,6 +5281,32 @@
       ],
       "abs_url": "https://arxiv.org/abs/2612.06473",
       "pdf_url": "https://arxiv.org/pdf/2612.06473",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-07",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.19121",
+      "title": "Applications of Number Theory in Cryptography",
+      "abstract": "We explore an application of the statistics of the nontrivial Riemann zeta zeros to cryptography. These zeros are closely tied to the distribution of the primes, and their normalized nearest-neighbor spacings appear to follow the eigenvalue statistics of the Gaussian Unitary Ensemble (GUE), a conjectured connection known as the Montgomery-Odlyzko law that is supported by extensive numerical evidence. We give a self-contained introduction to the relevant random matrix theory, including a maximum-entropy derivation of the Gaussian distribution and an explicit computation of the GUE eigenvalue distribution in the $2\\times 2$ case. We then propose an encryption scheme in which the secret key is the index $n$ of a zeta zero $a_N(n)$ and the challenge is to count the zeros in the interval $[α\\, a_N(n), β\\, a_N(n)]$ for public $1<α<β<2$. With the key, the answer requires a search of order $O(n)$; without it, we argue that an attacker succeeds with probability of order $N^{-1}$, where $N$ is the number of publicly tabulated zeros.",
+      "authors": [
+        "Navita Mishra",
+        "Razvan Teodorescu"
+      ],
+      "published": "2026-12-03T19:06:02Z",
+      "updated": "2026-12-03T19:06:02Z",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.IT",
+        "math.NT",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.19121",
+      "pdf_url": "https://arxiv.org/pdf/2612.19121",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-12-07",

@@ -9,7 +9,7 @@
   "data_through": "2026-12-04",
   "total_submissions": 246,
   "fetched": 246,
-  "generated_at": "2026-12-14T17:27:19Z",
+  "generated_at": "2026-12-15T21:42:07Z",
   "entries": [
     {
       "id": "2612.05323",
@@ -3905,12 +3905,12 @@
     {
       "id": "2611.41266",
       "title": "$G^{+}$ Method and Černý Conjecture",
-      "abstract": "We revisit and extend the $G^{+}$ method --- some results for the sum-positive matrices are improved; the $a$-sum-positive matrices are introduced, with theory and applications; some combinatorial problems are proposed. The Černý conjecture is a combinatorial conjecture for the synchronizable deterministic finite automata on the length of reset words. Besides this conjecture, we consider other two combinatorial conjectures, the extended Černý conjecture and more extended Černý conjecture --- the extended Černý conjecture holds if and only if the Černý conjecture holds. To prove the Černý conjecture for classes of automata, several methods are used, two of them being the compression method and extension method --- these two are submethods of the $ G^{+}$ method, and, to illustrate this thing, we give two examples.",
+      "abstract": "We revisit and extend the $G^{+}$ method --- some results for the sum-positive matrices are improved; the $a$-sum-positive matrices are introduced, with theory and applications; some combinatorial problems are proposed. The Černý conjecture is a combinatorial conjecture for the synchronizable deterministic finite automata on the length of reset words. Besides this conjecture, we consider other two combinatorial conjectures, the extended Černý conjecture and more extended Černý conjecture --- the extended Černý conjecture holds if and only if the Černý conjecture holds. To prove the Černý conjecture for classes of automata, there exist several methods, two of them being the compression method and extension method --- these two and, moreover, their generalizations we give are submethods of the $G^{+}$ method, and, to illustrate their generalizations, we give two examples.",
       "authors": [
         "Udrea Păun"
       ],
       "published": "2026-11-30T14:21:09Z",
-      "updated": "2026-12-01T10:22:42Z",
+      "updated": "2026-12-14T09:35:44Z",
       "primary_category": "math.CO",
       "categories": [
         "math.CO",
@@ -4467,14 +4467,14 @@
     {
       "id": "2611.40263",
       "title": "Asymptotic Variance and Quantitative Central Limit Theorem for Underdamped Langevin Dynamics on Riemannian Manifolds",
-      "abstract": "For the underdamped Langevin dynamics with the damping rate $γ$ on a complete Riemannian manifold, we study the convergence of the time averages of test functions of the position. We assume a Poincaré inequality with the constant $m$ and a lower bound $-K$ of the sum of the Ricci curvature and the Hessian of the potential, and we prove the following results. First, the semigroup decays in $L^2$ with a rate $λ$, which satisfies \\begin{equation*} λ\\geqslant \\frac{mγ}{γ^2 + 2 \\sqrt{\\frac{\\sqrt5 - 1}{2}} γ\\sqrt m + \\frac{3 + \\sqrt5}{2} m + K}. \\end{equation*} Second, we define the normalized variance $\\mathbb V(γ)$ as the largest ratio of the asymptotic variance to the variance of the test function. The normalized variance bounds the mean-square error of the time averages, and we bound $\\mathbb V(γ)$ from below and from above. Third, the mixing time $t_{\\mathrm{mix}}(γ)$ of the dynamics is equivalent to $\\mathbb V(γ) + γ^{-1}$ up to universal constants. Finally, we establish a quantitative central limit theorem: the Wasserstein-1 distance between the law of the normalized time average and its Gaussian limit decays at the rate $t^{-\\frac12}$ in the time $t$.",
+      "abstract": "For underdamped Langevin dynamics with damping rate $γ$ on a complete Riemannian manifold, we study time averages of position test functions under a Poincaré inequality with constant $m^{-1}$ and a curvature--Hessian lower bound $-K$. First, the semigroup decays in $L^2$ at a rate $λ$ satisfying \\begin{equation*} λ\\geqslant \\frac{mγ}{γ^2 + \\frac{4 + \\sqrt 7}{3} m + K} . \\end{equation*} Second, we introduce the normalized variance $\\mathbb V(γ)$, which bounds the mean-square error of time averages, and establish two-sided bounds on $\\mathbb V(γ)$. Third, the mixing time $t_{\\mathrm{mix}}(γ)$ is equivalent to $\\mathbb V(γ) + γ^{-1}$ up to universal constants. Finally, we prove a quantitative central limit theorem: the Wasserstein-1 distance between the normalized time average and its Gaussian limit decays as $t^{-\\frac12}$ with an explicit dimension-free coefficient in $m$, $K$ and $γ$, which for $K = 0$ is sharp including its logarithmic factor for small $γ$.",
       "authors": [
         "Xuda Ye",
         "Yuliang Wang",
         "Zhihan Zhang"
       ],
       "published": "2026-11-30T01:46:59Z",
-      "updated": "2026-11-30T01:46:59Z",
+      "updated": "2026-12-12T23:25:25Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
@@ -5263,12 +5263,12 @@
     {
       "id": "2611.38737",
       "title": "Sticky Walsh Diffusions with General Spinning Measures",
-      "abstract": "We study sticky Walsh diffusions with a general, possibly non-atomic, spinning measure and ray-dependent drift and diffusion coefficients. Stickiness is encoded by an occupation-time/local-time relation and the angular dynamics by a local-time splitting property, leading to an integral Wentzell boundary condition at the vertex. We characterize these diffusions through a de-stickifying time change and establish existence and uniqueness in distribution under suitable assumptions. Using the generalized Freidlin--Sheu formula, we establish the martingale identities associated with the integral Wentzell boundary condition and derive a local Dynkin formula. Under additional global regularity and uniform ellipticity assumptions, we identify the full infinitesimal-generator domain on a Banach space of uniformly tree-continuous functions vanishing at radial infinity and derive an explicit resolvent formula. We also study small-radius exits from the vertex, obtaining first-order asymptotics for the mean exit time and expected vertex occupation time. We derive an exact joint Laplace transform of the exit time, vertex occupation time, and outgoing direction. This shows that the vertex occupation time is exponentially distributed and independent of the outgoing direction, and yields an explicit scale-function formula for the angular exit distribution. As the exit radius $δ$ tends to zero, this distribution converges to the spinning measure in total variation at rate $O(δ)$, which is sharp in general. The normalized exit time and outgoing direction converge jointly to independent limits, with an exponential law of mean $η$ and the spinning measure, respectively.",
+      "abstract": "We study the characterization and local identification of sticky Walsh diffusions with arbitrary spinning measures and ray-dependent coefficients. A two-way time change relates them to non-sticky Walsh diffusions. Under suitable assumptions, a well-posed countable martingale problem for a Borel operator recovers the ray structure and local-time identities from Euclidean-continuous paths. Under stronger global regularity and uniform ellipticity assumptions, we identify the full generator domain through an integral Wentzell condition and derive an explicit resolvent on a Banach space of uniformly tree-continuous functions vanishing uniformly at radial infinity. For vertex exits at radius $δ$, we derive an exact joint Laplace transform of the exit and vertex occupation times, resolved by exit direction. Under suitable radial limits of diffusivities, the vertex and off-vertex times, normalized by $δ$ and $δ^2$, respectively, converge jointly with the exit direction. We identify the law of the limiting off-vertex time conditional on the other two coordinates. A radial limit of the drift-to-variance ratio yields the exact first-order angular correction in total variation. Conversely, exit times and directions alone suffice for local identification. Their joint transforms at a countable dense set of small radii and along any sequence of positive Laplace parameters tending to infinity uniquely determine the stickiness parameter, the spinning measure $ν$, and the local drift and variance on $ν$-almost every ray. Dense radial observations are necessary for injectivity in general, while inversion is discontinuous in uniform norms even for drifts common to all rays.",
       "authors": [
         "Wajdi Touhami"
       ],
       "published": "2026-11-28T11:00:10Z",
-      "updated": "2026-12-04T16:43:07Z",
+      "updated": "2026-12-13T08:48:34Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
