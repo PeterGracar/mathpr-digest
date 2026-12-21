@@ -7,9 +7,9 @@
   "complete": true,
   "finalized": false,
   "data_through": "2026-12-11",
-  "total_submissions": 215,
-  "fetched": 215,
-  "generated_at": "2026-12-17T08:27:55Z",
+  "total_submissions": 216,
+  "fetched": 216,
+  "generated_at": "2026-12-21T08:56:35Z",
   "entries": [
     {
       "id": "2612.17217",
@@ -619,7 +619,7 @@
         "Lucas D'Alimonte"
       ],
       "published": "2026-12-08T18:58:28Z",
-      "updated": "2026-12-08T18:58:28Z",
+      "updated": "2026-12-18T16:18:12Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -1167,7 +1167,7 @@
         "Badr Elmansouri"
       ],
       "published": "2026-12-10T13:49:02Z",
-      "updated": "2026-12-10T13:49:02Z",
+      "updated": "2026-12-18T18:04:08Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
@@ -1543,6 +1543,30 @@
       "bucket": "other"
     },
     {
+      "id": "2612.31210",
+      "title": "Pattern formation for weakly interacting particles in three dimensions",
+      "abstract": "Weakly interacting particles in the overdamped limit can form clusters of particles even when the interaction potential is everywhere repulsive. In two dimensions, it is well known that these clusters have a hexagonal symmetry. Here, we examine the structure formed by clusters in three dimensions. Our results are based on simulations using a regularized Dean-Kawasaki equation with a soft-core GEM-3 potential. We show that in three dimensions well below the critical diffusion coefficient, the clusters form an amorphous glassy structure. We then investigate the behavior of the system near the critical diffusion coefficient. Our simulations show hysteresis associated with a subcritical bifurcation as was seen in two dimensions. We observe a variety of structures, ranging from disordered configurations to polycrystals and single crystals. We use several structural order parameters from soft matter physics, computational condensed matter physics and atomistic materials science to categorize the different structures. We also show that noise induces nucleation above the deterministic stability limit. Finally, we develop a coarse-grained model for the evolution of cluster positions and masses that reproduces the full Dean-Kawasaki dynamics in most of the cases studied.",
+      "authors": [
+        "Ana Djurdjevac",
+        "John Bell"
+      ],
+      "published": "2026-12-09T19:27:27Z",
+      "updated": "2026-12-09T19:27:27Z",
+      "primary_category": "cond-mat.soft",
+      "categories": [
+        "cond-mat.soft",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.31210",
+      "pdf_url": "https://arxiv.org/pdf/2612.31210",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-11",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
       "id": "2612.14143",
       "title": "On the number of edges of the convex hull of a planar random walk without the general position assumption",
       "abstract": "We generalize the cyclic permutation lemma of Baxter to arbitrary planar vectors with nonzero sum. Using this generalization, we obtain an exact formula for the expected number of edges of the convex hull of a planar random walk in terms of probabilities associated with its partial sums. The formula requires only that the increments be independent and identically distributed. For the simple symmetric random walk on $\\mathbb{Z}^2$, we prove the asymptotic formula $\\mathbb{E}V_n=2\\ln n+c_0+O(\\frac{\\ln n}{\\sqrt{n}})$ as $n\\to\\infty$, where $V_n$ is the number of edges of the convex hull of the first $n+1$ partial sums and $c_0$ is given by a convergent series. The leading asymptotic term is the same as in the general position case.",
@@ -1669,12 +1693,12 @@
     {
       "id": "2612.15263",
       "title": "Backpressure transport in dynamic networks: a stability criterion and exact Ising-phase thresholds",
-      "abstract": "We study backpressure transport on countable graphs with bounded routing corridors, where an autonomous random environment determines which sites are open. Even on an open route, a particle must wait for the Poisson service clock at each departure site. A comparison flow with a uniform mean surplus yields a joint stationary law with uniformly bounded mean occupations if the time primitives of its centred local divergences are uniformly bounded in $L^1$ under the environment law. Independence of the service clocks from the environment controls correlations between occupations and route availability. Above the variational capacity, finite weighted cuts exclude stationarity and imply almost-sure linear accumulation in a stationary ergodic environment. For the square-lattice Ising heat bath, one-spin relaxation verifies the criterion in each pure phase at every finite inverse temperature above criticality. For small bounded i.i.d. vertex displacements with a density, matching comparison flows and recurrent finite cell patterns give exact thresholds almost surely for Euclidean routing and hop-count routing with horizontal priority on the resulting Delaunay triangulation. At equal inputs their low-temperature plus-phase limits are $μ/3$ and $μ/2$, respectively, where $μ$ is the service-clock rate at each site (the mean time between rings is $1/μ$). The normalised difference between the two pure-phase thresholds is bounded above and below by explicit multiples of the spontaneous magnetisation.",
+      "abstract": "We study backpressure transport on countable graphs of polynomial growth with uniformly bounded routing corridors. An autonomous random environment determines which sites are open. Even on open routes, particles wait for Poisson service clocks. A comparison flow with uniform mean surplus yields a joint stationary law with uniformly bounded mean occupations if the integrated conditional means of its centred divergences are bounded in $L^1$ uniformly over coordinates and time horizons. Above the variational capacity, finite cuts exclude stationarity. In a stationary ergodic environment some finite weighted sum of occupations then grows at least linearly almost surely. For the square-lattice Ising heat bath, one-spin relaxation verifies the criterion in each pure phase at every finite inverse temperature above criticality. For small bounded i.i.d. vertex displacements with a density, we obtain exact thresholds almost surely on the resulting Delaunay triangulation for Euclidean routing and hop-count routing with horizontal priority. At equal inputs their low-temperature plus-phase limits are $μ/3$ and $μ/2$, respectively, where $μ$ is the service-clock rate at each site. The normalised difference between the pure-phase thresholds is comparable to the spontaneous magnetisation uniformly in the input ratio. For a nontrivial phase mixture, we separate two errors in predicting the stationary threshold by averaging. As the spin update rate $κ$ increases, the phase persists and local configurations sampled at distinct service rings become independent conditional on that phase. For finitely many queue paths on a fixed time interval, starting from deterministic occupations, the total variation error is $O(1/κ)$. With both input rates positive, a three-queue event attains this order even from empty queues.",
       "authors": [
         "Elmira Yu. Kalimulina"
       ],
       "published": "2026-12-09T16:35:01Z",
-      "updated": "2026-12-09T16:35:01Z",
+      "updated": "2026-12-18T18:19:04Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -1993,7 +2017,7 @@
         "Bastien Dubail"
       ],
       "published": "2026-12-09T07:50:53Z",
-      "updated": "2026-12-09T07:50:53Z",
+      "updated": "2026-12-16T22:37:44Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -3149,12 +3173,12 @@
     {
       "id": "2612.09407",
       "title": "Graph reconstruction from the colours observed along a random walk",
-      "abstract": "We consider a simple random walk on an unknown connected simple graph with $n$ vertices. The vertices are coloured independently and uniformly at random with $m$ colours, independently of the walk. We prove that, as $n\\to\\infty$, the graph can be reconstructed up to isomorphism from the sequence of colours observed along the walk, with probability tending to one uniformly over all such graphs and all starting vertices, if and only if $m/n^{4/3}\\to\\infty$. This addresses a question raised by Benjamini, Kozma, Lovász, Romik and Tardos (2006).",
+      "abstract": "We consider a simple random walk on an unknown connected simple graph with $n$ vertices. The vertices are coloured independently and uniformly at random from a set of $m$ colours, independently of the walk. We prove that, as $n\\to\\infty$, the graph can be reconstructed up to isomorphism from the sequence of colours observed along the walk, with probability tending to one uniformly over all such graphs and all starting vertices, if and only if $m/n^{4/3}\\to\\infty$. This addresses a question raised by Benjamini, Kozma, Lovász, Romik and Tardos (2006).",
       "authors": [
         "Tuan-Minh Nguyen"
       ],
       "published": "2026-12-06T05:12:58Z",
-      "updated": "2026-12-06T05:12:58Z",
+      "updated": "2026-12-17T02:19:06Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -4057,7 +4081,7 @@
         "Zhiwen Zhang"
       ],
       "published": "2026-12-06T01:27:46Z",
-      "updated": "2026-12-06T01:27:46Z",
+      "updated": "2026-12-16T19:36:51Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
