@@ -9,7 +9,7 @@
   "data_through": "2026-12-18",
   "total_submissions": 271,
   "fetched": 271,
-  "generated_at": "2026-12-21T08:56:36Z",
+  "generated_at": "2026-12-22T08:55:54Z",
   "entries": [
     {
       "id": "2612.17574",
@@ -366,12 +366,12 @@
     {
       "id": "2612.26657",
       "title": "The sharp prophet secretary inequality",
-      "abstract": "In the prophet secretary problem, a player observes independent nonnegative random variables in uniformly random order and may stop at one of them. The player knows their laws and observes each variable's index and value. Assume the expected maximum is positive and finite. Let $c$ be the largest fraction of the expected maximum that the player can guarantee for every such instance. We prove that the guarantee remains $c$ if one variable is constant and all the others are identically distributed. For every fixed number of variables, the sharp guarantee is strictly larger. Together with the companion paper [9], this gives $c=0.7226353826795860626343151148$ to 28 decimal places. Replacing individual offers by a Poisson process can increase the player's reward even if the maximum has the same law. We first obtain a game attaining the infimum by allowing both individual offers and a Poisson process, as well as a running reward. In such a game optimality prescribes how often the player must select an offer of each value. We use this restriction to identify a constant offer and to show that all the other positive offers come from the process.",
+      "abstract": "In the prophet secretary problem, a player observes independent nonnegative random variables in uniformly random order and may stop at one of them. The player knows their laws and observes each variable's index and value. Assume the expected maximum is positive and finite. Let $c$ be the largest fraction of the expected maximum that the player can guarantee for every such instance. We prove that the guarantee remains $c$ if one variable is constant and all the others are identically distributed. For every fixed number of variables, the sharp guarantee is strictly larger. We obtain $c=0.7226353826795860626343151148$ to 28 decimal places. Replacing individual offers by a Poisson process can increase the player's reward even if the maximum has the same law. We first obtain a game attaining the infimum by allowing both individual offers and a Poisson process, as well as a running reward. In such a game optimality prescribes how often the player must select an offer of each value. We use this restriction to identify a constant offer and to show that all the other positive offers come from the process. For one constant and IID draws, the infimum is the same with Poisson arrivals. A rank rule gives the lower bound and a distribution with a rare large prize gives the upper bound. The Lean 4 formalization and earlier versions of this work are available on GitHub at https://github.com/NavneelSinghal/prophet-inequalities",
       "authors": [
         "Navneel Singhal"
       ],
       "published": "2026-12-16T14:30:03Z",
-      "updated": "2026-12-16T14:30:03Z",
+      "updated": "2026-12-19T09:11:44Z",
       "primary_category": "cs.DS",
       "categories": [
         "cs.DS",
@@ -880,31 +880,6 @@
       "matched_keywords": [
         "epidemic",
         "sis"
-      ],
-      "announced": "2026-12-14",
-      "own": false,
-      "coauthors": [],
-      "bucket": "medium"
-    },
-    {
-      "id": "2612.17585",
-      "title": "Matrix-Product Factorization of Random Graphs",
-      "abstract": "For every fixed $0<p<1$, the adjacency matrix of the random graph $G(n,p)$ is asymptotically almost surely not a product of two adjacency matrices of simple graphs. We prove that, under a bound on the spread of the degrees and in the absence of a large balanced complete bipartite subgraph, factorability forces every vertex degree to occur at least twice. A classical theorem of Bollobás on the uniqueness of the maximum degree then gives the result.",
-      "authors": [
-        "Mohammad Parsa Elahimanesh"
-      ],
-      "published": "2026-12-10T19:30:30Z",
-      "updated": "2026-12-10T19:30:30Z",
-      "primary_category": "math.CO",
-      "categories": [
-        "math.CO",
-        "math.PR"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.17585",
-      "pdf_url": "https://arxiv.org/pdf/2612.17585",
-      "score": 3,
-      "matched_keywords": [
-        "random graph"
       ],
       "announced": "2026-12-14",
       "own": false,
@@ -2238,12 +2213,12 @@
     {
       "id": "2612.26700",
       "title": "The sharp free-order prophet inequality",
-      "abstract": "Given independent nonnegative random variables with known laws, a player chooses their order and may stop at one of them. Assume the expected maximum is positive and finite. We prove that the best guaranteed fraction of this benchmark is the classical constant $Γ_\\star\\approx0.74544033$ for independent, identically distributed (IID) offers. For $n$ variables, some fixed order and stopping rule guarantee the larger fraction $Γ_\\star+3\\cdot10^{-8}/n$. We use the arrival-time construction of Peng and Tang. For continuous laws with positive densities, each variable is to be selected, conditional on its value, with a prescribed fraction of its probability of being the largest. The resulting inspection measures may have mass greater than one. We vary the speeds at which the acceptance regions grow, choosing them jointly by a fixed point argument so that a weighted average of the masses is arbitrarily close to the largest. At the IID constant the average tends to one for equally fast IID offers. Analytic and computer-assisted estimates give a strict margin for every finite family.",
+      "abstract": "Given independent nonnegative random variables with known laws, a player chooses their order and may stop at one of them. Assume the expected maximum is positive and finite. We prove that the best guaranteed fraction of this benchmark is the classical constant $Γ_\\star\\approx0.74544033$ for independent, identically distributed (IID) offers. For $n$ variables, some fixed order and stopping rule guarantee the larger fraction $Γ_\\star+3\\cdot10^{-8}/n$. We use the arrival-time construction of Peng and Tang. For continuous laws with positive densities, each variable is to be selected, conditional on its value, with a prescribed fraction of its probability of being the largest. The resulting inspection measures may have mass greater than one. We vary the speeds at which the acceptance regions grow, choosing them jointly by a fixed point argument so that a weighted average of the masses is arbitrarily close to the largest. At the IID constant the average tends to one for equally fast IID offers. Analytic and computer-assisted estimates give a strict margin for every finite family. The Lean 4 formalization and earlier versions of this work are available on GitHub at https://github.com/NavneelSinghal/prophet-inequalities",
       "authors": [
         "Navneel Singhal"
       ],
       "published": "2026-12-16T14:48:08Z",
-      "updated": "2026-12-16T14:48:08Z",
+      "updated": "2026-12-19T09:07:20Z",
       "primary_category": "cs.DS",
       "categories": [
         "cs.DS",
@@ -2974,7 +2949,7 @@
         "Truong Vu"
       ],
       "published": "2026-12-16T01:51:50Z",
-      "updated": "2026-12-16T01:51:50Z",
+      "updated": "2026-12-19T19:25:04Z",
       "primary_category": "math.AP",
       "categories": [
         "math.AP",
@@ -3550,7 +3525,7 @@
     },
     {
       "id": "2612.24152",
-      "title": "Sensitivity of Distributionally Robust Optimization in the Adapted Bures--Wasserstein Space",
+      "title": "Sensitivity of Multiperiod Optimization in the Adapted Bures-Wasserstein Space",
       "abstract": "We study the sensitivity of multiperiod stochastic optimization and optimal stopping problems to small perturbations of the underlying probabilistic model. In many applications, such perturbations should preserve structural properties of the reference model. For Gaussian processes in finite discrete time, endowed with the adapted Wasserstein distance, we derive explicit first-order expansions of the corresponding optimal values. Our analysis builds on the recently established geometry of the adapted Bures--Wasserstein space. The proof also employs a probabilistic compactification via randomized controls and stopping times, allowing us to circumvent the restrictive uniqueness assumptions on optimal controls imposed in earlier works.",
       "authors": [
         "Beatrice Acciaio",
@@ -3560,7 +3535,7 @@
         "Gudmund Pammer"
       ],
       "published": "2026-12-15T10:12:44Z",
-      "updated": "2026-12-15T10:12:44Z",
+      "updated": "2026-12-20T18:16:57Z",
       "primary_category": "math.OC",
       "categories": [
         "math.OC",
@@ -5188,6 +5163,7 @@
       "primary_category": "cond-mat.stat-mech",
       "categories": [
         "cond-mat.stat-mech",
+        "math-ph",
         "math.PR",
         "nlin.SI"
       ],
@@ -5818,12 +5794,12 @@
     {
       "id": "2612.19477",
       "title": "Infinite-dimensional integration by parts for conditioned diffusions and applications to barrier option Greeks",
-      "abstract": "We derive infinite-dimensional integration-by-parts formulae of arbitrary finite order for diffusion processes and diffusion bridges conditioned to stay in a time-dependent open set $G(t)\\subset\\mathbb R^d$. The first formula expresses the expectation of an $m$th-order directional derivative of a test functional as a limit of symmetric difference quotients involving $2^m$ path deformations. It requires no regularity of the boundary or of the diffusion coefficients. The second formula expresses the same expectation as the sum of a weighted interior term and boundary terms. Each boundary term is an integral over the time and position of a single contact with the boundary. We establish this formula under suitable assumptions in three cases involving covariance-preserving directions on smooth moving domains, spatially constant covariance with gradient-type drift, and one-dimensional diffusions between two curves of Sobolev regularity in time. For Brownian bridges in smooth fixed domains, the boundary term agrees with that of Hariya. For Brownian motion and Brownian bridges between two curves, we derive formulae of arbitrary finite order from the first-order formula of Funaki and Ishitani. At second order, we also give a formula with two explicit contact times. For contacts with different walls, the intervening path segment is Brownian house-moving, up to reflection. As an application, we compute Greeks of arbitrary finite order for barrier options in the Black--Scholes, positive Heston and shifted SABR models. For bounded Borel payoffs depending on the terminal log-price, the average log-price or the average price, the resulting formulae involve the payoff itself and recursively computed weights.",
+      "abstract": "We study two differentiation problems for diffusions confined to moving domains. For a diffusion or a diffusion bridge, we express the expectation of a path derivative of any finite order by symmetric differences. Under additional hypotheses we obtain an integration-by-parts formula in which each boundary term involves a single contact time and position. For covariance-preserving fields supported away from the endpoints, the geometric hypotheses may vary from one boundary patch to another. For Brownian paths between two curves we also give a second-order formula with two contact times. The segment joining opposite walls is a Brownian house-moving up to reflection. For parameter derivatives we construct noise directions that cancel the variation of a finite-dimensional observation. Under suitable integrability and boundary conditions, the weighted observation law is differentiable in total variation. We treat terminal observations on moving domains with corners. We then derive barrier option Greeks in the Black--Scholes, positive Heston and shifted SABR models for bounded Borel payoffs depending jointly on the terminal log-price, the average log-price and the average price. A numerical comparison illustrates the computation of Delta and Gamma.",
       "authors": [
         "Kensuke Ishitani"
       ],
       "published": "2026-12-11T23:14:40Z",
-      "updated": "2026-12-11T23:14:40Z",
+      "updated": "2026-12-18T23:21:59Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
@@ -6624,6 +6600,29 @@
       ],
       "abs_url": "https://arxiv.org/abs/2612.17706",
       "pdf_url": "https://arxiv.org/pdf/2612.17706",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-14",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.17585",
+      "title": "Matrix-Product Factorization of Random Graphs",
+      "abstract": "For every fixed $0<p<1$, the probability that the adjacency matrix of $G(n,p)$ is a product of two adjacency matrices of simple graphs is $\\exp(-Θ_p(n^2))$. We use commutativity of the factors to derive independent constraints on the edges. With high probability, the largest factorable induced subgraph has order $Θ_p(\\log n)$, and every induced subgraph on $k\\ge C_p\\log n$ vertices requires $Ω_p(k^2)$ edge edits to become factorable, for some constant $C_p>0$.",
+      "authors": [
+        "Mohammad Parsa Elahimanesh"
+      ],
+      "published": "2026-12-10T19:30:30Z",
+      "updated": "2026-12-19T21:05:14Z",
+      "primary_category": "math.CO",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.17585",
+      "pdf_url": "https://arxiv.org/pdf/2612.17585",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-12-14",
