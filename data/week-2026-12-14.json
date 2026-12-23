@@ -9,7 +9,7 @@
   "data_through": "2026-12-18",
   "total_submissions": 271,
   "fetched": 271,
-  "generated_at": "2026-12-22T08:55:54Z",
+  "generated_at": "2026-12-23T08:48:21Z",
   "entries": [
     {
       "id": "2612.17574",
@@ -2057,14 +2057,14 @@
     {
       "id": "2612.27027",
       "title": "Scaling relations for the three-dimensional Ising model",
-      "abstract": "We bound the FK one-arm probabilities for the critical Ising model on $\\mathbb{Z}^3$ without assuming the existence of critical exponents. If the two-point exponent $η$ exists, the free and wired one-arm exponents both exist and equal $(1+η)/2$. The critical isotherm exponent $δ$ then exists and equals $(5-η)/(1+η)$.",
+      "abstract": "For the critical Ising model on $\\mathbb{Z}^3$, we establish scaling relations without assuming the existence of critical exponents. In particular, if the two-point exponent $η$ exists, then the free and wired FK one-arm exponents $ρ_{\\mathrm{f}}, ρ_{\\mathrm{w}}$ and the critical isotherm exponent $δ$ exist and satisfy $ρ_{\\mathrm{f}} = ρ_{\\mathrm{w}} = (1+η)/2 = 3/(δ+1)$. We also prove a Gladkov-type three-point inequality for FK-Ising on locally finite graphs. Combining our results with recent estimates of Huang [Hexagon:2612.01421v1, Hexagon:2612.02399v2], we determine, up to multiplicative constants, the probability that a fixed number of prescribed points in $\\mathbb{Z}^3$ belong to the same critical FK cluster.",
       "authors": [
         "Xinyi Li",
         "Wenjiu Mei",
         "Aoteng Xia"
       ],
       "published": "2026-12-16T17:37:07Z",
-      "updated": "2026-12-16T17:37:07Z",
+      "updated": "2026-12-22T15:44:31Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -4390,7 +4390,7 @@
         "Leonard Ferdinand"
       ],
       "published": "2026-12-14T13:27:28Z",
-      "updated": "2026-12-14T13:27:28Z",
+      "updated": "2026-12-22T15:55:24Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -4768,12 +4768,12 @@
     {
       "id": "2612.21502",
       "title": "The Markov group conjecture and the Huijsmans-de Pagter problem",
-      "abstract": "We prove Kendall's conjecture that a Markov semigroup $T$ on $\\ell^1$ has a bounded generator whenever it extends to a strongly continuous group of bounded operators. More generally, we show that the generator is bounded if and only if $T(a)$ is bounded below on the zero-mass subspace for some $a > 0$. Our method extends this criterion to contraction semigroups over the reals and to positive semigroups. The key is a sharp bound on the exit rates of a Markov chain under a uniform separation condition on its laws with and without the first holding time. For Markov semigroups, the condition $\\|T(a)x\\| \\ge c\\|x\\|$ for every $x$ of zero mass, where $a > 0$ and $c \\in [1/\\mathrm{e},1]$, gives the sharp bound $2a^{-1}\\log(1/c)$ on the generator norm. The search for a logarithmic bound valid for all $c \\in (0,1]$ leads unexpectedly to a question of Huijsmans and de Pagter: if $P$ is a positive operator on a Banach lattice and $σ(P) = \\{1\\}$, must $P \\ge I$? We answer this question in the negative by constructing an irreducible stochastic matrix $P$ with $σ(P) = \\{1\\}$ and a zero diagonal entry. The compact operator $P - I$ generates a Markov semigroup with subexponential inverse growth, thus ruling out the proposed logarithmic bound.",
+      "abstract": "Let $T$ be a Markov semigroup on $\\ell^1$ with generator $A$. We prove that $A$ is bounded if and only if there exist $a > 0$ and $c \\in (0,1]$ such that $\\|T(a)x\\| \\ge c\\|x\\|$ for every vector $x$ of zero mass. This settles Kendall's Markov group conjecture, which asserts that $A$ is bounded whenever $T$ extends to a strongly continuous group. The same lower-bound criterion holds for real contraction semigroups and for positive semigroups. Our proof rests on a sharp bound on the exit rates of a Markov chain. We derive it by comparing the distributions of the chain at a fixed time with and without its first holding time. As a quantitative strengthening of Kendall's conjecture, we establish the two-sided estimate $\\log M \\le a\\|A\\| \\le M - 1$ for every Markov group $T$ and all $a > 0$, where $M = \\|T(-a)\\|$. This estimate remains valid for strongly continuous groups on real $\\ell^1$ that are contractive for positive times. In particular, $a\\|A\\| \\sim \\log M$ as $M \\to 1^+$. We show, however, that $M - 1$ cannot in general be replaced by $C\\log M$, even if $C$ depends on $T$. Our counterexample to this logarithmic upper bound also gives a negative answer to a long-standing question of Huijsmans and de Pagter. They asked whether a positive operator $P$ on a Banach lattice must dominate the identity if $σ(P) = \\{1\\}$. We construct an irreducible stochastic matrix $P$ on $\\mathbb{N}$ with spectrum $\\{1\\}$ and a zero diagonal entry. Thus $P$ dominates no positive multiple of $I$. The compact operator $A = P - I$ has norm two and spectrum $\\{0\\}$, and it generates a Markov group with $\\log M = o(a)$ as $a \\to +\\infty$.",
       "authors": [
         "Adam Gregosiewicz"
       ],
       "published": "2026-12-14T05:06:41Z",
-      "updated": "2026-12-14T05:06:41Z",
+      "updated": "2026-12-22T03:15:13Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -4848,7 +4848,8 @@
       "updated": "2026-12-14T01:11:15Z",
       "primary_category": "math.PR",
       "categories": [
-        "math.PR"
+        "math.PR",
+        "math.NA"
       ],
       "abs_url": "https://arxiv.org/abs/2612.21290",
       "pdf_url": "https://arxiv.org/pdf/2612.21290",
@@ -5945,7 +5946,7 @@
         "Yuanzheng Wang"
       ],
       "published": "2026-12-11T17:51:34Z",
-      "updated": "2026-12-11T17:51:34Z",
+      "updated": "2026-12-21T20:33:02Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -5973,7 +5974,7 @@
         "Yuanzheng Wang"
       ],
       "published": "2026-12-11T17:51:01Z",
-      "updated": "2026-12-11T17:51:01Z",
+      "updated": "2026-12-21T20:22:56Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
