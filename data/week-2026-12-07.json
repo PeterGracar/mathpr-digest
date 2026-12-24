@@ -5,11 +5,11 @@
   "iso_week": 50,
   "category": "math.PR",
   "complete": true,
-  "finalized": false,
+  "finalized": true,
   "data_through": "2026-12-11",
-  "total_submissions": 216,
-  "fetched": 216,
-  "generated_at": "2026-12-23T08:48:19Z",
+  "total_submissions": 213,
+  "fetched": 213,
+  "generated_at": "2026-12-24T08:53:01Z",
   "entries": [
     {
       "id": "2612.17217",
@@ -306,33 +306,6 @@
       "matched_keywords": [
         "percolation",
         "sir"
-      ],
-      "announced": "2026-12-08",
-      "own": false,
-      "coauthors": [],
-      "bucket": "high"
-    },
-    {
-      "id": "2612.09960",
-      "title": "The minimal spanning forest is disconnected in high dimensions",
-      "abstract": "We prove that the minimal spanning forest has infinitely many components almost surely on the nearest-neighbor lattice $\\mathbb Z^d$ for $d\\ge 11$ and on sufficiently spread-out lattices for $d\\ge 7$. In both settings, the probability that two vertices at distance $r$ belong to the same tree is of order $r^{6-d}$, and the probability that invasion percolation from one vertex visits the other is of order $r^{4-d}$. More generally, for the finite-range models considered here in $d>6$, these conclusions follow whenever the critical Bernoulli percolation two-point function is of order $r^{2-d}$. To prove the upper bound on forest connectivity, we condition on the first invasion and estimate where the second invasion first meets it. For the lower bound, we study the probability that both invasions enter a common critical cluster. As a corollary, within distance $r$ of the origin, the invasion has expected volume of order $r^4$, and the forest has a volume of order $r^6$.",
-      "authors": [
-        "Tianyi Bai",
-        "Chenlin Gu",
-        "Yuval Peres"
-      ],
-      "published": "2026-12-06T19:12:41Z",
-      "updated": "2026-12-06T19:12:41Z",
-      "primary_category": "math.PR",
-      "categories": [
-        "math.PR"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.09960",
-      "pdf_url": "https://arxiv.org/pdf/2612.09960",
-      "score": 6,
-      "matched_keywords": [
-        "connectivity",
-        "percolation"
       ],
       "announced": "2026-12-08",
       "own": false,
@@ -2885,31 +2858,6 @@
       "bucket": "other"
     },
     {
-      "id": "2612.12672",
-      "title": "Upper and Lower Bounds for Spearman's $ρ$ in Ratio-Type Separable Copulas",
-      "abstract": "We study the extremal values of Spearman's rank correlation $ρ$ for bivariate copulas $C_θ(u,v)=uv/[1-θf(u)g(v)]$, where $f,g\\in C^1([0,1])$ are nonincreasing, $f(0)=g(0)=1$ and $f(1)=g(1)=0$. For $θ>0$, an explicit generator envelope gives a dilogarithm formula and the sharp supremum $ρ^*=0.77839678\\ldots$. The extremal copula belongs to the uniform closure of the admissible class, and the supremum is attained when generators with finitely many nondifferentiability points are admitted, extending the Ali--Mikhail--Haq range. For $θ<0$, we study the unrestricted infimum $ρ_*$ and subclasses specified by the corner density. When $C_{uv}(1,1)=0$, the exact infimum is $ρ_0=3(1-π^2/8)$, with unique uniform limiting copula $H_1(u,v)=(uv)^2/[uv+(1-u)(1-v)]$ and a quantitative convergence estimate. An explicit analytic perturbation proves $ρ_*<ρ_0$. A rank-one determinant identity shows that no copula in the uniform closure of the negative-dependence class can coincide with the Fréchet--Hoeffding lower bound on all four vertices of a nondegenerate axis-parallel rectangle contained in $T=\\{(u,v)\\in(0,1)^2:u+v>1\\}$. The contact set in $T$ has zero area. Integrating the identity yields a universal lower bound, valid also for asymmetric generators. Combined with a smooth symmetric rational construction using degree-8 Bernstein polynomials, verified by exact integer and rational arithmetic, this gives $-0.91390719<ρ_*<-0.75430690$. Every admissible copula with $θ<0$ admits a perturbation strictly decreasing $ρ$, so the infimum is not attained. Finally, this infimum is unchanged if one restricts to copulas with strictly decreasing rational-coefficient polynomial generators and strictly positive density.",
-      "authors": [
-        "Farid El Ktaibi",
-        "Alessandro Portaluri",
-        "Nicola Sottocornola"
-      ],
-      "published": "2026-12-08T07:53:32Z",
-      "updated": "2026-12-08T07:53:32Z",
-      "primary_category": "math.ST",
-      "categories": [
-        "math.ST",
-        "math.PR"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.12672",
-      "pdf_url": "https://arxiv.org/pdf/2612.12672",
-      "score": 0,
-      "matched_keywords": [],
-      "announced": "2026-12-09",
-      "own": false,
-      "coauthors": [],
-      "bucket": "other"
-    },
-    {
       "id": "2612.13787",
       "title": "Conditional optimal transport with mean-variance constraints",
       "abstract": "We develop a constrained conditional Wasserstein gradient flow framework for training infinitely deep and wide residual neural networks, represented by mean-field neural ordinary differential equations. Motivated by parameter normalization in deep learning, we incorporate the mean-variance constraints of Carlen and Gangbo into the conditional optimal transport framework and study the resulting intrinsic geometry. We derive the associated nonlinear Fokker--Planck equation and prove its well-posedness. We establish chain rules, characterize the descending local slope of the free energy, and identify the solutions as constrained Wasserstein gradient flows. Exploiting the strong geodesic convexity of entropy under the moment constraints, we obtain a global Polyak--Lojasiewicz inequality and prove exponential convergence to the unique minimizer of the free energy under a quantitative condition. Finally, we verify our assumptions for three neural network architectures, including softmax attention with a bounded value matrix.",
@@ -3681,28 +3629,6 @@
       ],
       "abs_url": "https://arxiv.org/abs/2612.10307",
       "pdf_url": "https://arxiv.org/pdf/2612.10307",
-      "score": 0,
-      "matched_keywords": [],
-      "announced": "2026-12-08",
-      "own": false,
-      "coauthors": [],
-      "bucket": "other"
-    },
-    {
-      "id": "2612.11846",
-      "title": "Optimal self-normalized Cramér-type moderate deviation principles, improved optimal transport and weak dependence",
-      "abstract": "We prove a self-normalized Cramér moderate deviation estimate for the sum of weakly dependent observations with optimal $n^{-1/2}$ rate. Under a fourth moment and (stretched) exponential or faster decay of dependence, the relative error has the same order as in the classical theorem for independent observations, throughout a range growing as a power of the sample size. A key feature of our results is a novel, debiased long-run variance estimator. As an application, subject only to polynomial decay of weak dependence, we show convergence of the CLT with optimal rate for the Wasserstein distance $\\W_p$ for any $p \\geq 4$, given $p$ moments. This improved moment condition is in stark contrast to the classical $\\W_q$, $q \\leq p-2$ non self-normalized result. A concrete example demonstrates that in general, one cannot go beyond $q \\leq p$. For zero mean i.i.d. sequences, we show that $p \\geq 3$ suffices to control $\\W_q$ for any $q \\geq p$, and this result can be extended to $m$-dependent, weakly dependent functions with $m \\to \\infty$, if $p \\geq 4$.",
-      "authors": [
-        "Moritz Jirak"
-      ],
-      "published": "2026-12-07T00:19:18Z",
-      "updated": "2026-12-07T00:19:18Z",
-      "primary_category": "math.PR",
-      "categories": [
-        "math.PR"
-      ],
-      "abs_url": "https://arxiv.org/abs/2612.11846",
-      "pdf_url": "https://arxiv.org/pdf/2612.11846",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-12-08",

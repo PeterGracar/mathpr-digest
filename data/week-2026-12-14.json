@@ -9,7 +9,7 @@
   "data_through": "2026-12-18",
   "total_submissions": 271,
   "fetched": 271,
-  "generated_at": "2026-12-23T08:48:21Z",
+  "generated_at": "2026-12-24T08:53:03Z",
   "entries": [
     {
       "id": "2612.17574",
@@ -4837,7 +4837,7 @@
     {
       "id": "2612.21290",
       "title": "Singular Drifts and Multiplicative Fractional Noise: Euler and Milstein schemes",
-      "abstract": "We consider the strong convergence rate of the Euler scheme and Milstein scheme for the multiplicative fractional noise driven stochastic differential equations (SDEs) with Hölder continuous drift: $b\\in C^α$ with $α\\in(1-\\frac{1}{2H},1)$, $H\\in(\\frac{1}{2},\\infty)\\backslash\\mathbb N$, which aligns with the condition from \\cite{DG} for the strong well-posedness of the SDEs. For the Euler scheme we obtain the known optimal rate $n^{-\\min(2H-1,1)}$ and for the Milstein scheme we get rate $n^{-\\min(\\frac{1}{2}+αH,1)}$. This is the first work on quantifying the numerical approximation for multiplicative fractional noise driven SDEs with singular drift.",
+      "abstract": "We establish the first strong convergence rates for numerical schemes for stochastic differential equations (SDEs) driven by multiplicative fractional noise with singular drift. The drift is only Hölder continuous: $b\\in C^α$ with $α\\in(1-\\frac{1}{2H},1)$, $H\\in(\\frac{1}{2},\\infty)\\backslash\\mathbb N$, which aligns with the condition from \\cite{DG} for the strong well-posedness of the SDEs. In this setting the known results for regular coefficients and for additive noise do not indicate which rates to expect. For the Euler scheme we obtain the rate $n^{-\\min(2H-1,1)}$: it does not depend on $α$ and matches the optimal rate known for regular coefficients, so the singular drift costs nothing. For the Milstein scheme we obtain the rate $n^{-\\min(\\frac{1}{2}+αH,1)}$. A posteriori, this is the rate known for additive noise (there up to an arbitrarily small loss), where the noise is not discretized; it was not clear beforehand that the multiplicative noise would cost nothing.",
       "authors": [
         "Ke Song",
         "Chengcheng Ling",
@@ -4845,7 +4845,7 @@
         "Sheng Wang"
       ],
       "published": "2026-12-14T01:11:15Z",
-      "updated": "2026-12-14T01:11:15Z",
+      "updated": "2026-12-23T05:47:36Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -5795,12 +5795,12 @@
     {
       "id": "2612.19477",
       "title": "Infinite-dimensional integration by parts for conditioned diffusions and applications to barrier option Greeks",
-      "abstract": "We study two differentiation problems for diffusions confined to moving domains. For a diffusion or a diffusion bridge, we express the expectation of a path derivative of any finite order by symmetric differences. Under additional hypotheses we obtain an integration-by-parts formula in which each boundary term involves a single contact time and position. For covariance-preserving fields supported away from the endpoints, the geometric hypotheses may vary from one boundary patch to another. For Brownian paths between two curves we also give a second-order formula with two contact times. The segment joining opposite walls is a Brownian house-moving up to reflection. For parameter derivatives we construct noise directions that cancel the variation of a finite-dimensional observation. Under suitable integrability and boundary conditions, the weighted observation law is differentiable in total variation. We treat terminal observations on moving domains with corners. We then derive barrier option Greeks in the Black--Scholes, positive Heston and shifted SABR models for bounded Borel payoffs depending jointly on the terminal log-price, the average log-price and the average price. A numerical comparison illustrates the computation of Delta and Gamma.",
+      "abstract": "We study path and parameter differentiation for diffusions confined to moving domains. Under the stated hypotheses, for a diffusion or a diffusion bridge, we express the expectation of a path derivative of any finite order by symmetric differences. Under additional hypotheses we obtain an integration-by-parts formula in which each boundary term involves a single contact time and position. For covariance-preserving fields supported away from the endpoints, the geometric hypotheses may vary from one boundary patch to another. For Brownian paths between two curves we also give a second-order formula with two contact times. The segment joining opposite walls is a Brownian house-moving up to reflection. For parameter derivatives, we differentiate the free and killed laws in continuous time. Under common horizontal-form or constraint-coordinate hypotheses, we obtain derivatives of arbitrary finite order for observations at finitely many fixed positive times. We apply the compensated formula to three financial models.",
       "authors": [
         "Kensuke Ishitani"
       ],
       "published": "2026-12-11T23:14:40Z",
-      "updated": "2026-12-18T23:21:59Z",
+      "updated": "2026-12-23T00:40:30Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
