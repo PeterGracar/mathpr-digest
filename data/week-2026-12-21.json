@@ -7,9 +7,9 @@
   "complete": true,
   "finalized": false,
   "data_through": "2026-12-25",
-  "total_submissions": 276,
-  "fetched": 276,
-  "generated_at": "2026-12-28T09:50:36Z",
+  "total_submissions": 279,
+  "fetched": 279,
+  "generated_at": "2026-12-29T09:38:32Z",
   "entries": [
     {
       "id": "2612.39496",
@@ -788,12 +788,12 @@
     {
       "id": "2612.33035",
       "title": "Sharp tail bounds for adapted sums in terms of their compensators",
-      "abstract": "Let $S_t$ be a sum of adapted observations in $[0, 1]$ with predictable compensator $A_t$. We determine the suprema of $PP(S_n <= m, A_n >= a)$ and $PP(S_n >= m, A_n <= a)$ over all filtrations, horizons and predictable conditional means, at real cutoffs. Both strictly improve Freedman's 1973 exponential bounds at positive unequal thresholds. For indicators and count-dependent thresholds, the largest probability of crossing is a boundary-crossing probability for a unit-rate Poisson process, with a loss of order $\\frac{1}{n}$ at horizon $n$. Constant thresholds yield critical generalized Poisson and generalized negative binomial laws, and identical marginal probabilities preserve the limiting lower tail. The upper tail is the sequential allocation problem of Derman, Lieberman and Ross (1974). We prove that the limiting form of their conjectured policy is optimal over unbounded horizons and that the policy is optimal at a fixed horizon for small budgets, and we show that it is not optimal in general. We also give simultaneous confidence limits, show that the coverage of the one-sided binomial limit can approach zero under feedback, and solve the lower-tail problem at cutoff one under a cap on each conditional probability.",
+      "abstract": "Let $S_t$ be a sum of adapted observations in $[0, 1]$ with predictable compensator $A_t$. We determine the suprema of $\\mathbb{P}(S_n \\le m, A_n \\ge a)$ and $\\mathbb{P}(S_n \\ge m, A_n \\le a)$ over all filtrations, horizons and predictable conditional means, at real cutoffs. Both strictly improve Freedman's 1973 exponential bounds at positive unequal thresholds. For indicators and count-dependent thresholds, the largest probability of crossing is a boundary-crossing probability for a unit-rate Poisson process, with a loss of order $1/n$ at horizon $n$. Constant thresholds yield critical generalized Poisson and generalized negative binomial laws, and identical marginal probabilities preserve the limiting lower tail. The upper tail is the sequential allocation problem of Derman, Lieberman and Ross (1974). We prove that the limiting form of their conjectured policy is optimal over unbounded horizons and that the policy is optimal at a fixed horizon for small budgets, and we show that it is not optimal in general. We also give simultaneous confidence limits, show that the coverage of the one-sided binomial limit can approach zero under feedback, and solve the lower-tail problem at cutoff one under a cap on each conditional probability.",
       "authors": [
         "Jose Storopoli"
       ],
       "published": "2026-12-20T08:54:47Z",
-      "updated": "2026-12-20T08:54:47Z",
+      "updated": "2026-12-25T11:07:57Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -1146,6 +1146,29 @@
       "bucket": "other"
     },
     {
+      "id": "2612.43453",
+      "title": "Certified Structural Reliability Theory- Part I: Mathematical Foundation",
+      "abstract": "This study calls for a shift in what a reliability analysis is expected to deliver. Classical reliability methods have generally been organized around a single question: how can the failure probability be computed as accurately and efficiently as possible? Over the past decades, many efficient algorithms have been developed in answer to this question. Yet these methods often yield different failure probabilities for the same problem, with no basis for deciding which is correct. We therefore provide the mathematical basis for a fundamental shift; from efficiently estimating a single value to certifying what limited information can guarantee. Central to this shift is the structural certificate: an explicit bound on the discrepancy between the computational model and the true performance function. This study establishes the mathematical foundations of reliability certification and shows that, from finite evaluations alone, no algorithm can guarantee a nontrivial deterministic interval for the true failure probability over an unrestricted class of performance functions. Given a valid structural certificate, the input space is partitioned into certainly safe, certainly failed, and ambiguous regions, yielding a guaranteed interval that contains the true failure probability. When needed, targeted sampling within the ambiguity region refines the numerical reliability interval at the standard Monte Carlo rate. The framework also establishes probabilistic reliability guarantees, extending the analysis beyond rigorous pointwise error bounds to black-box settings in which only input-output data are available. As an illustration, we certify the classical FORM and SORM approximations. Rather than relying on a point estimate whose accuracy rests on unverified assumptions, the framework provides a reliability interval justified by the available evidence and the stated certification assumptions.",
+      "authors": [
+        "Mohsen Rashki"
+      ],
+      "published": "2026-12-24T18:10:05Z",
+      "updated": "2026-12-24T18:10:05Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.43453",
+      "pdf_url": "https://arxiv.org/pdf/2612.43453",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-25",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
       "id": "2612.41302",
       "title": "Asymptotics of Norms of Random Rectangular Matrices",
       "abstract": "Let $A$ be an $m\\times n$ random matrix with i.i.d.\\ centered entries, and suppose that $m/n\\toγ\\in(0,\\infty)$. We study the expected operator norm of $A$ from $\\ell_r^n$ to $\\ell_{s_*}^m$, where $s_*$ is the Hölder conjugate of $s$. For Gaussian entries, we determine the exact leading constant for every $1<r,s\\leq\\infty$ and every $γ\\in(0,\\infty)$. When $1<\\min(r,s)<2$, we obtain a simple variational formula for the limiting constant under mild moment assumptions. The expected norm can be approximated using only a bounded number of columns of $A$ when $r<s$, or rows when $s<r$. On the critical line $1<r=s<2$, the larger of these two lower bounds is asymptotically sharp, leading to a discontinuity in the limiting constant across the diagonal when $γ\\neq1$. When $r,s\\geq2$, we derive a variational formula for the Gaussian limiting constant via a Hamilton-Jacobi equation associated with a bipartite spin glass. We also show that the operator norm can be nearly attained by a pair of delocalized vectors. For $r,s>2$, we prove universality under a finite fourth moment assumption on the standardized entries. Surprisingly, universality can fail when exactly one exponent equals $2$, as illustrated by the Hopfield neural network model.",
@@ -1181,7 +1204,8 @@
       "updated": "2026-12-24T16:57:37Z",
       "primary_category": "math.PR",
       "categories": [
-        "math.PR"
+        "math.PR",
+        "math-ph"
       ],
       "abs_url": "https://arxiv.org/abs/2612.41254",
       "pdf_url": "https://arxiv.org/pdf/2612.41254",
@@ -1330,13 +1354,36 @@
         "Ya. M. Khusanbaev"
       ],
       "published": "2026-12-24T11:49:38Z",
-      "updated": "2026-12-24T11:49:38Z",
+      "updated": "2026-12-26T15:45:24Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
       ],
       "abs_url": "https://arxiv.org/abs/2612.40840",
       "pdf_url": "https://arxiv.org/pdf/2612.40840",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-25",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.41464",
+      "title": "Elliptic Ginibre ensembles under half-plane and index constraints",
+      "abstract": "We study the elliptic Ginibre ensemble conditioned to have all its eigenvalues in a half-plane $\\{\\Re z\\le a\\}$. For every ellipticity $ρ\\in(-1,1)$ and every $a$ we determine the equilibrium measure and the large deviation rate explicitly. In the intermediate regime the measure has a planar part of constant density and a singular part on the wall, and the rate has two transitions of order $7/2$. We also prove large deviations when at most $cN$ eigenvalues, $c<\\frac12$, lie in the right half-plane, and we show that the limiting measure carries mass exactly $c$ there. For a rank-one perturbation of the matrix we compute the correction of order $N$ to the probability of confinement. Finally, we treat real elliptic matrices, with applications to the stability of large random systems, and describe the crossover to the Hermitian case as $ρ\\to1$.",
+      "authors": [
+        "Mohamed Bouali"
+      ],
+      "published": "2026-12-24T11:35:44Z",
+      "updated": "2026-12-24T11:35:44Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41464",
+      "pdf_url": "https://arxiv.org/pdf/2612.41464",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-12-25",
@@ -1791,12 +1838,12 @@
     {
       "id": "2612.38780",
       "title": "Improving de Caen's Bound for Turán Systems via Poisson Insertion",
-      "abstract": "In 1983 de Caen established a general lower bound for Turán systems. We improve its leading constant for every fixed uniformity $r \\geq 3$. Let $T(n,a+1,r)$ denote the minimum number of edges in an $r$-uniform hypergraph on $n$ vertices with independence number at most $a$, and write $T(n,a+1,r)=(t_*(r)+o(1))n^r a^{1-r}$ as $a\\to\\infty$ and $n/a\\to\\infty$. De Caen's bound gives $t_*(r)\\geq 1/r$. We prove $t_*(r)\\geq 1/[r(1-\\varepsilon_r)]$, where $\\varepsilon_r=(4r)^{-6(r-1)}/[8(r-1)!]$, and for triples the stronger bound $t_*(3)\\geq 12500/35907>0.34812$. Our approach studies a Poisson sample conditioned to contain no forbidden edge. An exact differential identity decomposes the decrease of a normalized insertion failure probability into two nonnegative contributions, a repair deficit and the residual variance after linear regression on the sample size. By examining a typical forbidden edge, we show that either large codegrees suppress insertion or disjoint obstructions force a positive repair deficit. This yields the general improvement without any assumption on the codegrees of the original hypergraph. For triples, a second-order insertion identity further exploits the variance term. We also determine the limiting insertion probability in the dilute-codegree regime for subcritical activity. The finite bounds, including the rational certificate for triples, are formally verified in Lean 4.",
+      "abstract": "In 1983 de Caen established a general lower bound for Turán systems. We improve its leading constant for every fixed uniformity $r\\geq 3$. Let $T(n,a+1,r)$ denote the minimum number of edges in an $r$-uniform hypergraph on $n$ vertices with independence number at most $a$, and write $T(n,a+1,r)=(t_*(r)+o(1))n^r a^{1-r}$ as $a\\to\\infty$ and $n/a\\to\\infty$. De Caen's bound gives $t_*(r)\\geq 1/r$. We prove $t_*(r)\\geq 1/[r(1-\\varepsilon_r)]$, where $\\varepsilon_r=(4r)^{-6(r-1)}/[8(r-1)!]$, and for triples the stronger bound $t_*(3)\\geq 40/111>0.36036$. Our approach studies a Poisson sample conditioned to contain no forbidden edge. An exact differential identity decomposes the decrease of a normalized insertion failure probability into two nonnegative contributions, a repair deficit and the residual variance after linear regression on the sample size. By examining a typical forbidden edge, we show that either large codegrees suppress insertion or disjoint obstructions force a positive repair deficit. This yields the general improvement without any assumption on the codegrees of the original hypergraph. For triples, a second-order insertion identity further exploits the variance term, and the matching estimate is applied to a random thinning of the link of the root whose retention probabilities depend on the three pair codegrees. We also determine the limiting mean insertion probability in the dilute-codegree regime, with a linear rate in the capped codegree moment that is uniform up to the critical activity and cannot be improved. The general finite bound and the weaker constant $12500/35907$ for triples, including its rational certificate, are formally verified in Lean 4.",
       "authors": [
         "Jae Oh Woo"
       ],
       "published": "2026-12-23T10:25:32Z",
-      "updated": "2026-12-23T10:25:32Z",
+      "updated": "2026-12-26T00:07:15Z",
       "primary_category": "math.CO",
       "categories": [
         "math.CO",
@@ -2030,6 +2077,28 @@
       ],
       "abs_url": "https://arxiv.org/abs/2612.39570",
       "pdf_url": "https://arxiv.org/pdf/2612.39570",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-24",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.41518",
+      "title": "Returns Are Free: Population gain, relative-entropy loss and first-entry probability in Markov jump processes",
+      "abstract": "For a finite continuous-time Markov chain relaxing towards its stationary law $π$ from an arbitrary initial law $p_0$, we prove that the gain of the population of any state $a$ over a time window $[0,t]$ obeys $(p_t(a)-p_0(a))_+^2 \\le 2\\,Σ(t)\\,\\Pr_{p_0}(X_0\\ne a,\\ τ_a\\le t)$, where $Σ(t)=D(p_0\\|π)-D(p_t\\|π)$ is the non-adiabatic (Hatano-Sasa) entropy production and $τ_a$ the first time the chain is at $a$. No detailed balance is assumed, the deviation from equilibrium is arbitrary, and the constant 2 cannot be improved. A one-line speed-limit argument gives the same inequality with the probability of first entry replaced by the expected number of entries into $a$; our result says that returns to $a$ cost nothing: only the mass that reaches $a$ for the first time limits what $a$ can gain. As a corollary the growth $g$ of the largest population excess satisfies $g\\le\\sqrt{2Σ(1-p_0(a))}\\le\\sqrt{2Σ}$ at any distance from equilibrium, which extends a near-equilibrium result of our earlier work. The constant $\\sqrt2$ here is also sharp, even near equilibrium: on rings with one slow state, completed by a frozen reservoir, the leader growth comes arbitrarily close to $\\sqrt{2Σ}$. The proof combines a renewal decomposition of the population of $a$, a comparison lemma, and a dissipation estimate on a lifted chain that records whether $a$ has been visited, in which the reference law is a non-stationary solution. We compare the bound with thermokinetic relations: when the edges at $a$ satisfy detailed balance, these give a bound that is tighter at short times, while ours is tighter at long times by a factor growing linearly in $t$.",
+      "authors": [
+        "Dima Gretsky"
+      ],
+      "published": "2026-12-23T17:28:22Z",
+      "updated": "2026-12-23T17:28:22Z",
+      "primary_category": "math.PR",
+      "categories": [
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.41518",
+      "pdf_url": "https://arxiv.org/pdf/2612.41518",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-12-24",
@@ -2556,7 +2625,7 @@
         "Truong Vu"
       ],
       "published": "2026-12-23T06:42:14Z",
-      "updated": "2026-12-23T06:42:14Z",
+      "updated": "2026-12-25T16:59:45Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR",
@@ -3377,12 +3446,12 @@
     {
       "id": "2612.36888",
       "title": "The arcsine laws play rock-paper-scissors",
-      "abstract": "Toss a fair coin $n$ times and write down four numbers: how many tosses end with heads ahead, the toss at which the lead of heads peaks, and the same two numbers for tails. By a theorem of Sparre Andersen the four have exactly the same distribution, and the arcsine law is their common scaling limit. Yet if two of them are compared and the larger one wins, they beat each other in a cycle, like rock-paper-scissors, while the two diagonal match-ups are exactly fair. We prove, with the help of a computer, that this happens for every $n \\ge 3$, and that in each match-up of the cycle the favourite's chance of winning exceeds its chance of losing by at least $\\frac{1}{16}$. For $n \\ge 2500$ we compute the probabilities, and beyond that we bound the distance to the Brownian limit by a contour integral. In the limit the two winning probabilities are explicit double integrals, and we prove $0.5573 < p_1 < 0.5591$ and $0.5464 < p_2 < 0.5479$. The last zero of the Brownian path also has the arcsine law. It beats the time spent positive with probability $1 - \\frac{1}π$ and the time of the maximum with probability $2 - 2 \\log 2$. We do not know a combinatorial proof of the cycle, or closed forms for $p_1$ and $p_2$.",
+      "abstract": "Toss a fair coin $n$ times and write down four numbers: how many tosses end with heads ahead, the toss at which the lead of heads peaks, and the same two numbers for tails. By a theorem of Sparre Andersen the four have exactly the same distribution, and the arcsine law is their common scaling limit. Yet if two of them are compared and the larger one wins, they beat each other in a cycle, like rock-paper-scissors, while the two diagonal match-ups are exactly fair. We prove, with the help of a computer, that this happens for every $n \\ge 3$, and that in each match-up of the cycle the favourite's chance of winning exceeds its chance of losing by at least $\\frac{1}{16}$. For $n \\le 2500$ we compute the probabilities, and beyond that we bound the distance to the Brownian limit by a contour integral. In the limit the two winning probabilities are explicit double integrals, and we prove $0.5573 < p_1 < 0.5591$ and $0.5464 < p_2 < 0.5479$. We also prove by hand that $p_1$ and $p_2$ exceed $\\frac{1}{2}$, which gives the cycle for all large $n$ without a computer. The two estimates in this proof are checked in Lean 4. The last zero of the Brownian path also has the arcsine law. It beats the time spent positive with probability $1 - \\frac{1}π$ and the time of the maximum with probability $2 - 2 \\log 2$. We do not know a combinatorial proof of the cycle for every $n \\ge 3$, or closed forms for $p_1$ and $p_2$.",
       "authors": [
         "Jose Storopoli"
       ],
       "published": "2026-12-22T12:10:03Z",
-      "updated": "2026-12-22T12:10:03Z",
+      "updated": "2026-12-27T09:34:06Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
@@ -5271,7 +5340,7 @@
         "Jon Warren"
       ],
       "published": "2026-12-20T12:11:04Z",
-      "updated": "2026-12-20T12:11:04Z",
+      "updated": "2026-12-27T12:56:37Z",
       "primary_category": "math.PR",
       "categories": [
         "math.PR"
