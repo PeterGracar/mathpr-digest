@@ -7,9 +7,9 @@
   "complete": true,
   "finalized": false,
   "data_through": "2026-12-25",
-  "total_submissions": 279,
-  "fetched": 279,
-  "generated_at": "2026-12-30T09:21:17Z",
+  "total_submissions": 281,
+  "fetched": 281,
+  "generated_at": "2026-12-31T09:27:35Z",
   "entries": [
     {
       "id": "2612.39496",
@@ -548,6 +548,33 @@
       "score": 3,
       "matched_keywords": [
         "particle system"
+      ],
+      "announced": "2026-12-24",
+      "own": false,
+      "coauthors": [],
+      "bucket": "medium"
+    },
+    {
+      "id": "2612.47264",
+      "title": "A Threshold-Triggered Stochastic Model for the Evaluation of Control Policies",
+      "abstract": "We develop a stochastic susceptible--infectious--removed model for exploring threshold-triggered policies by modeling the epidemic as a continuous-time Markov chain with hysteretic threshold control. Interventions are initiated when the infectious count exceeds an upper activation level $u_A$ and are withdrawn once it falls to a lower de-activation level $l_A$. The binary control state yields a sparse infinitesimal generator with a block structure. Using this structure, we derive numerically stable, element-wise formulas for the Laplace--Stieltjes transforms and moments of the extinction time, as well as the generating functions and point-mass distributions of the total number of infections. These recursions do not require the construction of the full generator, which reduces the memory and computational requirements of the analysis. An application to the 2024--2025 measles outbreak in Ireland, with parameters estimated from weekly notification data, illustrates how threshold placement affects expected outbreak size and epidemic duration: earlier activation and stricter measures reduce the expected number of infections but prolong the epidemic.",
+      "authors": [
+        "Vasileios E. Papageorgiou",
+        "Antonis Economou"
+      ],
+      "published": "2026-12-23T17:32:11Z",
+      "updated": "2026-12-23T17:32:11Z",
+      "primary_category": "q-bio.PE",
+      "categories": [
+        "q-bio.PE",
+        "math.OC",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.47264",
+      "pdf_url": "https://arxiv.org/pdf/2612.47264",
+      "score": 3,
+      "matched_keywords": [
+        "epidemic"
       ],
       "announced": "2026-12-24",
       "own": false,
@@ -1138,6 +1165,29 @@
       ],
       "abs_url": "https://arxiv.org/abs/2612.41390",
       "pdf_url": "https://arxiv.org/pdf/2612.41390",
+      "score": 0,
+      "matched_keywords": [],
+      "announced": "2026-12-25",
+      "own": false,
+      "coauthors": [],
+      "bucket": "other"
+    },
+    {
+      "id": "2612.48667",
+      "title": "Certified Structural Reliability Theory- Part II: Certification Mechanisms",
+      "abstract": "Part I of this series develops the theory that determines what a reliability analysis can and cannot claim. It establishes the mathematical foundations for shifting structural reliability analysis from algorithmic efficiency alone to certificate-based analysis. In that analysis, a justified certificate bounds (deterministically or probabilistically) the discrepancy between a computational model and the true performance function. Consequently, a certified reliability analysis generally produces a probability interval rather than a single probability estimate. Part II translates this theory into practice. It introduces a systematic workflow that converts engineering knowledge into an admissible class of performance functions, derives certificates from available evidence, and establishes (deterministic or probabilistic) guaranteed failure-probability bounds. Six general certification mechanisms are developed to cover a wide range of engineering problems that support a library of certified methods for reliability analysis. We also show how different certification mechanisms can be combined into deterministic, probabilistic, or hybrid schemes, and introduce the concept of anchoring: using evaluated points to constrain the admissible performance functions and thereby reduce the width of deterministic failure-probability bound. In this respect, anchoring plays a role in deterministic certification analogous to that of sampling in probabilistic certification or active learning in surrogate-based reliability analysis. Together, these contributions provide a comprehensive yet extensible framework for reliability analysis with guaranteed failure-probability bounds across engineering domains.",
+      "authors": [
+        "Mohsen Rashki"
+      ],
+      "published": "2026-12-24T18:24:56Z",
+      "updated": "2026-12-24T18:24:56Z",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "math.PR"
+      ],
+      "abs_url": "https://arxiv.org/abs/2612.48667",
+      "pdf_url": "https://arxiv.org/pdf/2612.48667",
       "score": 0,
       "matched_keywords": [],
       "announced": "2026-12-25",
